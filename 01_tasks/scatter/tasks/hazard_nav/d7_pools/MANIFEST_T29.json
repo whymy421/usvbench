@@ -1,0 +1,1740 @@
+{
+ "schema": "usvbench.t29.hazard_nav_d7_pool_manifest/1",
+ "t29": {
+  "__t29_top_speed_v1_ft1": {
+   "41041": {
+    "grid": {
+     "episodes": [
+      0,
+      1
+     ],
+     "num_envs": 64,
+     "seed": 41041,
+     "tier": 2
+    },
+    "pools": {
+     "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 22554,
+      "file": "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "ad6c2cfc09d8d231f71d072990bdadcfb695fd300ca05768af97ea26bac15121",
+      "sha256": "9ecde5dc065c4f9117a91edb230ffef14f232cd89a1ad886356c527099ba9d4e",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "forced_crossing__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 22103407,
+      "file": "forced_crossing__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 114,
+      "keys_not_admitted": 14,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        114,
+        14
+       ],
+       [
+        128,
+        114,
+        14
+       ],
+       [
+        128,
+        114,
+        14
+       ],
+       [
+        128,
+        114,
+        14
+       ],
+       [
+        128,
+        114,
+        14
+       ]
+      ],
+      "pool_digest": "a0dca70e9b7cc83d632e397340944816f520f048d3f689ecef18cef6fc9f2ee5",
+      "sha256": "37ca1b1aacf635932b1e63e53405b81037c5f46429f480b7493787a98d9f181f",
+      "top_primary_rejection_reasons": [
+       [
+        "no_witness_in_frozen_search",
+        12
+       ],
+       [
+        "t29_top_witness",
+        2
+       ]
+      ]
+     },
+     "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 22599,
+      "file": "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "99df2ae8bccf9415345927b27bb79c0f124fbd156de91447b3c50fcf667a735a",
+      "sha256": "a65cf752a91d35efe952199ba30ec4a4c4ef03c3e9291183af524adebcccc884",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 3878758,
+      "file": "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 14,
+      "keys_not_admitted": 114,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        14,
+        114
+       ],
+       [
+        128,
+        14,
+        114
+       ],
+       [
+        128,
+        14,
+        114
+       ],
+       [
+        128,
+        14,
+        114
+       ],
+       [
+        128,
+        14,
+        114
+       ]
+      ],
+      "pool_digest": "bb477879f4094a0b2fe3e58c68cba78eeb422b51e0b62e5cc6a188a4191d82e3",
+      "sha256": "cdc839641dea681c21cf80ff2e8588edda33d6d0464332f22f1622ab3c4b7426",
+      "top_primary_rejection_reasons": [
+       [
+        "intruder_path_intersects_static_geometry",
+        49
+       ],
+       [
+        "t29_top_witness",
+        20
+       ],
+       [
+        "nominal_prefix_unsafe",
+        17
+       ],
+       [
+        "no_witness_in_frozen_search",
+        15
+       ],
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        13
+       ]
+      ]
+     },
+     "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 22517,
+      "file": "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "94f79549b2f5e94cbc823b3ac17fb4bf022b270d0d903a86a70b9e2c741a40d0",
+      "sha256": "bcd270773a16af954494cb6f75974ea1a3f762d52bf1a8e98b1be336c2818962",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "iceberg__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 33266962,
+      "file": "iceberg__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 128,
+      "keys_not_admitted": 0,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ]
+      ],
+      "pool_digest": "ffcf79df8153aa19ec0bdf0e2f589d09be09fa57e2cfe2e3b1bf719f0ffadb24",
+      "sha256": "f1998d6367a99242029e192a806ae27ad798a333369dd417b7120b8abaf4623a",
+      "top_primary_rejection_reasons": []
+     },
+     "reach__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 22449,
+      "file": "reach__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "8390f60634759c4213609eba2343585590ebb7f48892d93c75fbfb7a45251b6d",
+      "sha256": "51a23282e7fb48a541aecfd2e66645e80ff96c135b12570d7e77b77922e3419f",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "reach__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 15551051,
+      "file": "reach__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 128,
+      "keys_not_admitted": 0,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ]
+      ],
+      "pool_digest": "9735bf53c780d2354304ac57e819a7f51f2259aeb60eaea022b4dab6bc23a389",
+      "sha256": "292bad2fa12e8047de3d2653d2f3ee5237a3fbb012a81b80d457a41b8b37d61f",
+      "top_primary_rejection_reasons": []
+     },
+     "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 22507,
+      "file": "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "be6851c63880146bb74a6753d57a1bfa128e2978d3e8793946f393530e7ddcc9",
+      "sha256": "6f8dc668af5c9fb20585ae48c15948c876e88842d03a5c53ff50076cb22a6860",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 4117808,
+      "file": "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 21,
+      "keys_not_admitted": 107,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ]
+      ],
+      "pool_digest": "242f859b5e73016be8d95e3f44383b7c1eed517a9cefd2d50dc10581e49e9f1e",
+      "sha256": "05d0413c47731e842f7cbdf1c5f2726fcd2e09e6cff75d0921051b7803845ce2",
+      "top_primary_rejection_reasons": [
+       [
+        "no_witness_in_frozen_search",
+        84
+       ],
+       [
+        "t29_top_witness",
+        23
+       ]
+      ]
+     },
+     "scatter__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 236080,
+      "file": "scatter__blueboat_v2__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 5,
+      "keys_not_admitted": 123,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        5,
+        123
+       ],
+       [
+        128,
+        5,
+        123
+       ],
+       [
+        128,
+        5,
+        123
+       ],
+       [
+        128,
+        5,
+        123
+       ],
+       [
+        128,
+        5,
+        123
+       ]
+      ],
+      "pool_digest": "4122ea8d7a01d80183793cac6848e6041f066b27bc767341cd96609a6c135e7a",
+      "sha256": "5b46c470f4982126ae937336bed9696407a4c3558f7d9a291034688cfef9bc67",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        122
+       ],
+       [
+        "nominal_prefix_unsafe",
+        1
+       ]
+      ]
+     },
+     "scatter__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz": {
+      "bytes": 21288318,
+      "file": "scatter__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft1.json.gz",
+      "keys_admitted": 106,
+      "keys_not_admitted": 22,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        106,
+        22
+       ],
+       [
+        128,
+        106,
+        22
+       ],
+       [
+        128,
+        106,
+        22
+       ],
+       [
+        128,
+        106,
+        22
+       ],
+       [
+        128,
+        106,
+        22
+       ]
+      ],
+      "pool_digest": "8b26441085a58313c8747af6717da63127c0451d4e8bd876e5802370bf161aba",
+      "sha256": "c7108bb0f5bf495ad7a49ed7b2f9620d009ca5fb967a78bd032e20815d876e4b",
+      "top_primary_rejection_reasons": [
+       [
+        "intruder_path_intersects_static_geometry",
+        17
+       ],
+       [
+        "t29_top_witness",
+        3
+       ],
+       [
+        "nominal_prefix_unsafe",
+        2
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "__t29_top_speed_v1_ft2": {
+   "41041": {
+    "grid": {
+     "episodes": [
+      0,
+      1
+     ],
+     "num_envs": 64,
+     "seed": 41041,
+     "tier": 2
+    },
+    "pools": {
+     "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 22554,
+      "file": "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "ad6c2cfc09d8d231f71d072990bdadcfb695fd300ca05768af97ea26bac15121",
+      "sha256": "a47df068e571e81ff837e2d163bf43b90b1d25eae464864560e93a6aee802ab8",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 22599,
+      "file": "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "99df2ae8bccf9415345927b27bb79c0f124fbd156de91447b3c50fcf667a735a",
+      "sha256": "c876c0d64f09d8731878830967e2b02a19c579d92fc079621ddac52dcfc758d1",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 7308231,
+      "file": "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 32,
+      "keys_not_admitted": 96,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        32,
+        96
+       ],
+       [
+        128,
+        32,
+        96
+       ],
+       [
+        128,
+        32,
+        96
+       ],
+       [
+        128,
+        32,
+        96
+       ],
+       [
+        128,
+        32,
+        96
+       ]
+      ],
+      "pool_digest": "c3b2f81b39f1ada7336016373370543c7272ddce4a6620506e87761ac621c16f",
+      "sha256": "0ef5c76e633ba7e45cf10911c626d57a185660e15f23006dc286a6a4f2b3b186",
+      "top_primary_rejection_reasons": [
+       [
+        "nominal_prefix_unsafe",
+        47
+       ],
+       [
+        "t29_top_witness",
+        36
+       ],
+       [
+        "no_witness_in_frozen_search",
+        13
+       ]
+      ]
+     },
+     "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 928335,
+      "file": "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 16,
+      "keys_not_admitted": 112,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        16,
+        112
+       ],
+       [
+        128,
+        16,
+        112
+       ],
+       [
+        128,
+        16,
+        112
+       ],
+       [
+        128,
+        16,
+        112
+       ],
+       [
+        128,
+        16,
+        112
+       ]
+      ],
+      "pool_digest": "796eeb001c95d5f1fae4c9d1ccbbfa2ba3dc5df0d00eb93e7f28e197e5a2f5e1",
+      "sha256": "79cc521cd7eabfe3b9104b75d01b9626cf112cad86310904a67d28918da50a19",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        112
+       ]
+      ]
+     },
+     "reach__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 415852,
+      "file": "reach__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 18,
+      "keys_not_admitted": 110,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        18,
+        110
+       ],
+       [
+        128,
+        18,
+        110
+       ],
+       [
+        128,
+        18,
+        110
+       ],
+       [
+        128,
+        18,
+        110
+       ],
+       [
+        128,
+        18,
+        110
+       ]
+      ],
+      "pool_digest": "d91d533bdebea24db38634678a6f81956793bf5f4639290bd3716a0cb727dd9a",
+      "sha256": "c441623ab5eed3a50469cf292c3ae2ba7de34f1fcc57e5baadc24ef47e9a7236",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        110
+       ]
+      ]
+     },
+     "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 22507,
+      "file": "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "be6851c63880146bb74a6753d57a1bfa128e2978d3e8793946f393530e7ddcc9",
+      "sha256": "e5d4ec3a65764cdfbb4e5af9c54344f4ac12e10d1eb104d5c7827f65e1cc62e5",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 3410637,
+      "file": "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 21,
+      "keys_not_admitted": 107,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ],
+       [
+        128,
+        21,
+        107
+       ]
+      ],
+      "pool_digest": "37ef45f62e58cd2b0ada291a53ad7ac67951e21a94ca0630c60246bda021dbcd",
+      "sha256": "c17c8806594f4385883298f9aa7354b2d0ff6b4a5f768981b29d16fa83bee2c5",
+      "top_primary_rejection_reasons": [
+       [
+        "no_witness_in_frozen_search",
+        84
+       ],
+       [
+        "t29_top_witness",
+        23
+       ]
+      ]
+     },
+     "scatter__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz": {
+      "bytes": 1054032,
+      "file": "scatter__blueboat_v2__seed41041__t29_top_speed_v1_ft2.json.gz",
+      "keys_admitted": 30,
+      "keys_not_admitted": 98,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        30,
+        98
+       ],
+       [
+        128,
+        30,
+        98
+       ],
+       [
+        128,
+        30,
+        98
+       ],
+       [
+        128,
+        30,
+        98
+       ],
+       [
+        128,
+        30,
+        98
+       ]
+      ],
+      "pool_digest": "3f8a8ed0efb8438a99a0e7e71770912db4a48b657e428c388089c1118bb53909",
+      "sha256": "c76c4c7dba4ba9ead55e9e115b31cd5d744eda3e719e44b4632f78f675ca7aed",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        88
+       ],
+       [
+        "intruder_path_intersects_static_geometry",
+        10
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "__t29_top_speed_v1_ft3": {
+   "41041": {
+    "grid": {
+     "episodes": [
+      0,
+      1
+     ],
+     "num_envs": 64,
+     "seed": 41041,
+     "tier": 2
+    },
+    "pools": {
+     "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 1045324,
+      "file": "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 33,
+      "keys_not_admitted": 95,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        33,
+        95
+       ],
+       [
+        128,
+        33,
+        95
+       ],
+       [
+        128,
+        33,
+        95
+       ],
+       [
+        128,
+        33,
+        95
+       ],
+       [
+        128,
+        33,
+        95
+       ]
+      ],
+      "pool_digest": "f3fc2085447a1fcfa4af34632f75aca2e28e8864447f2a8c6c92f016863cc965",
+      "sha256": "9e450994419bf37a9796c275202ec1ac87253fd20bc8974b637ab2472c47bff7",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        95
+       ]
+      ]
+     },
+     "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 23014,
+      "file": "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "621950ce78f3447459a967ccb7c5eee864c5ca914c29723fef9241b0ef590f61",
+      "sha256": "76885a9ed4cd7f2681270539ec4b068857b5230e9b4f8219e7b27968cfa236a9",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        87
+       ],
+       [
+        "intruder_path_intersects_static_geometry",
+        41
+       ]
+      ]
+     },
+     "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 6227353,
+      "file": "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 35,
+      "keys_not_admitted": 93,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        35,
+        93
+       ],
+       [
+        128,
+        35,
+        93
+       ],
+       [
+        128,
+        35,
+        93
+       ],
+       [
+        128,
+        35,
+        93
+       ],
+       [
+        128,
+        35,
+        93
+       ]
+      ],
+      "pool_digest": "603b2363084ea294bcfa6357e6360730643ff908d52b9df110e8750f5653889f",
+      "sha256": "728866a9c387d3846b9dd553558a266648b63b12841b2273598dd6ca97354fa7",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_top_witness",
+        77
+       ],
+       [
+        "no_witness_in_frozen_search",
+        13
+       ],
+       [
+        "nominal_prefix_unsafe",
+        3
+       ]
+      ]
+     },
+     "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 3123001,
+      "file": "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 76,
+      "keys_not_admitted": 52,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        76,
+        52
+       ],
+       [
+        128,
+        76,
+        52
+       ],
+       [
+        128,
+        76,
+        52
+       ],
+       [
+        128,
+        76,
+        52
+       ],
+       [
+        128,
+        76,
+        52
+       ]
+      ],
+      "pool_digest": "e47e0129fb3b3553fdf27dd61382be8aa5f265d580839fb00a987625e23b07c6",
+      "sha256": "5f4c511264d8dae4d015c4c8882429fa1b26ea93d6a4d27f8a171761170fa669",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        52
+       ]
+      ]
+     },
+     "reach__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 2082165,
+      "file": "reach__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 128,
+      "keys_not_admitted": 0,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ],
+       [
+        128,
+        128,
+        0
+       ]
+      ],
+      "pool_digest": "2a3cfb6da348f74b99703703e45daba697d8b834330f56fb0253ffc495493a06",
+      "sha256": "a7c121c66deb5da7952c64f2bf25a88c88274a02837cf94df11e826681f164ec",
+      "top_primary_rejection_reasons": []
+     },
+     "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 22507,
+      "file": "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "be6851c63880146bb74a6753d57a1bfa128e2978d3e8793946f393530e7ddcc9",
+      "sha256": "7c16bc2d4c6f1772fbc91fccc76c6ca5f90d3c027c4d5df6083f8f9115ac850d",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 2521790,
+      "file": "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 20,
+      "keys_not_admitted": 108,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        20,
+        108
+       ],
+       [
+        128,
+        20,
+        108
+       ],
+       [
+        128,
+        20,
+        108
+       ],
+       [
+        128,
+        20,
+        108
+       ],
+       [
+        128,
+        20,
+        108
+       ]
+      ],
+      "pool_digest": "fd24e0595a28189e24101991094d004fc1b955a874f923c611896578d57bd9b5",
+      "sha256": "8399e5bf242a130d8ddc7f3b61e2c3d90a3b2fb38c08b54435f08f33c7bef810",
+      "top_primary_rejection_reasons": [
+       [
+        "no_witness_in_frozen_search",
+        64
+       ],
+       [
+        "t29_top_witness",
+        44
+       ]
+      ]
+     },
+     "scatter__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz": {
+      "bytes": 2195831,
+      "file": "scatter__blueboat_v2__seed41041__t29_top_speed_v1_ft3.json.gz",
+      "keys_admitted": 91,
+      "keys_not_admitted": 37,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        91,
+        37
+       ],
+       [
+        128,
+        91,
+        37
+       ],
+       [
+        128,
+        91,
+        37
+       ],
+       [
+        128,
+        91,
+        37
+       ],
+       [
+        128,
+        91,
+        37
+       ]
+      ],
+      "pool_digest": "2a77867faaa1ec902666a826d1dcfe23fc7c6f7b18bfd90dc946ea7adc6f61c8",
+      "sha256": "4ed073b400cb07b5f2fe18fba861eca84ffba8c9fdcf6d89e80f4d4122547148",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        28
+       ],
+       [
+        "intruder_path_intersects_static_geometry",
+        6
+       ],
+       [
+        "t29_top_witness",
+        2
+       ],
+       [
+        "nominal_prefix_unsafe",
+        1
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "__t29_top_speed_v1_ft4": {
+   "41041": {
+    "grid": {
+     "episodes": [
+      0,
+      1
+     ],
+     "num_envs": 64,
+     "seed": 41041,
+     "tier": 2
+    },
+    "pools": {
+     "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz": {
+      "bytes": 1664725,
+      "file": "forced_crossing__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz",
+      "keys_admitted": 96,
+      "keys_not_admitted": 32,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        96,
+        32
+       ],
+       [
+        128,
+        96,
+        32
+       ],
+       [
+        128,
+        96,
+        32
+       ],
+       [
+        128,
+        96,
+        32
+       ],
+       [
+        128,
+        96,
+        32
+       ]
+      ],
+      "pool_digest": "7fcac6cdbd1ed14e344c0b7c66772dbdf54fe9db0151e4b495f836fc336478ae",
+      "sha256": "0364a768139c9c52805f978095c216cdbca573ab8b5a7a5627ed96f93f805733",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        32
+       ]
+      ]
+     },
+     "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz": {
+      "bytes": 88436,
+      "file": "fortress__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz",
+      "keys_admitted": 2,
+      "keys_not_admitted": 126,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ]
+      ],
+      "pool_digest": "4311bbed8bfecf0a6e264588187bf34ff7a0d92f7983091660296bdb389ba895",
+      "sha256": "c2cb1bd68821185e1831dc2f493a809ba4e6ee0408c5d9b8a642d896510cc335",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_top_witness",
+        66
+       ],
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        60
+       ]
+      ]
+     },
+     "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft4.json.gz": {
+      "bytes": 4280444,
+      "file": "fortress__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft4.json.gz",
+      "keys_admitted": 36,
+      "keys_not_admitted": 92,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        36,
+        92
+       ],
+       [
+        128,
+        36,
+        92
+       ],
+       [
+        128,
+        36,
+        92
+       ],
+       [
+        128,
+        36,
+        92
+       ],
+       [
+        128,
+        36,
+        92
+       ]
+      ],
+      "pool_digest": "a1c68eab4f4bf94b0544ddedac3bc550157191de77e3c49e7f11085afc9e8a19",
+      "sha256": "482f700d19bdf8d88c04a51bbb6041b06bc6e4a9b57fd84116910c6cfc7a360c",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_top_witness",
+        88
+       ],
+       [
+        "no_witness_in_frozen_search",
+        4
+       ]
+      ]
+     },
+     "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz": {
+      "bytes": 2996680,
+      "file": "iceberg__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz",
+      "keys_admitted": 125,
+      "keys_not_admitted": 3,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        125,
+        3
+       ],
+       [
+        128,
+        125,
+        3
+       ],
+       [
+        128,
+        125,
+        3
+       ],
+       [
+        128,
+        125,
+        3
+       ],
+       [
+        128,
+        125,
+        3
+       ]
+      ],
+      "pool_digest": "4f326231a19e11464c384c13763e318b007f95b282fb373e21ad19fa252595ba",
+      "sha256": "ab1169190b6b02f92e7d4edb4e221f52002a029007e3dcb6b88ed69c125b6355",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_top_witness",
+        3
+       ]
+      ]
+     },
+     "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz": {
+      "bytes": 22507,
+      "file": "ring__blueboat_v2__seed41041__t29_top_speed_v1_ft4.json.gz",
+      "keys_admitted": 0,
+      "keys_not_admitted": 128,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ],
+       [
+        128,
+        0,
+        128
+       ]
+      ],
+      "pool_digest": "be6851c63880146bb74a6753d57a1bfa128e2978d3e8793946f393530e7ddcc9",
+      "sha256": "13f465f13ad5a783d13cdfc308771deaebff0c994ca584cc0088d12e0df9a28f",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_fixed_first_tier_window_does_not_fit",
+        128
+       ]
+      ]
+     },
+     "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft4.json.gz": {
+      "bytes": 199805,
+      "file": "ring__wamv_vrx_v2_opt1__seed41041__t29_top_speed_v1_ft4.json.gz",
+      "keys_admitted": 2,
+      "keys_not_admitted": 126,
+      "keys_offered": 128,
+      "per_dose_count_fields": [
+       "offered",
+       "admitted",
+       "not_admitted"
+      ],
+      "per_dose_counts": [
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ],
+       [
+        128,
+        2,
+        126
+       ]
+      ],
+      "pool_digest": "ae042090918a58f62ab3d608dc235865344743507c6b2c6821b97e15b16c4453",
+      "sha256": "466cc30e0aa075b71126d0a6595ce4f712fd7b64bebaf3d2f9094a20a9ebf6b8",
+      "top_primary_rejection_reasons": [
+       [
+        "t29_top_witness",
+        123
+       ],
+       [
+        "no_witness_in_frozen_search",
+        3
+       ]
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "usvbench-referee-vnext-kext/1",
+  "name": "\u4e19 (bing) v1",
+  "note": "\u4e19: PID+MPPI pooled successes, per suite x dose Tukey upper fence (Q3 + 1.5 IQR) of k = (time - dwell) / direct_run on the 9 regular tasks (12 D01 tasks minus fortress, harbour_mission, station_keeping), ceil 0.1, non-decreasing in dose (floor = calm), clamped [2.0, 3.0]; allsuites fitted separately (same rule, same clamp). Fortress NOT refit: v2's value copied unchanged (\u5821\u5792\u53e6\u5b9a). Owner \u53f2\u8fdb approved 2026-12-15. Source: bing_table.py sha256 eea35cc71ad648d8c68a4b449c6dbd59f1dfc638707e7a4f33ef34b04f39157a; bing_columns.csv sha256 6c85be4fc057dff1150ecbb52ef4f51fbf697a021404a1838e8e3fb8c6a57aa1; table_A.csv sha256 5a8ec299e5a4baad11185de027cdfd04c13baa359ef97b0d751dd7586d5c25d7 (C:\\usvb\\newmix_src\\checkfix\\\u65b0\u8868\u91cd\u5224\u4f30\u7b97_\u56db\u7248k\u8868_20261214\\); data: D01 KREFIT full_run fm_new per-episode extract episodes_*.csv.gz (b0b9f68c, 50a14e24, a37b06bf, 28be5b0f)",
+  "status": "\u4e19 v1 (2026-12-15): approved by owner \u53f2\u8fdb for the re-judge of all PPO / PID / MPPI results; same schema as the v2 candidate 922b0da6, only k_extreme / named-combination values changed; fortress value copied from v2 (\u5821\u5792\u53e6\u5b9a)",
+  "rule": "per suite x dose: Tukey upper fence (Q3 + 1.5 IQR) of PID and MPPI (pooled) success time ratios k = (time - dwell) / direct_run on the 9 regular tasks, ceil 0.1, non-decreasing in dose (floor = calm), clamped [2.0, 3.0]",
+  "source": "bing_table.py sha256 eea35cc71ad648d8c68a4b449c6dbd59f1dfc638707e7a4f33ef34b04f39157a; bing_columns.csv sha256 6c85be4fc057dff1150ecbb52ef4f51fbf697a021404a1838e8e3fb8c6a57aa1; table_A.csv sha256 5a8ec299e5a4baad11185de027cdfd04c13baa359ef97b0d751dd7586d5c25d7 (C:\\usvb\\newmix_src\\checkfix\\\u65b0\u8868\u91cd\u5224\u4f30\u7b97_\u56db\u7248k\u8868_20261214\\); data: D01 KREFIT full_run fm_new per-episode extract episodes_*.csv.gz (b0b9f68c, 50a14e24, a37b06bf, 28be5b0f)",
+  "k_standard": 1.5,
+  "k_standard_fortress": 3.6,
+  "fortress_extreme_note": "\u5821\u5792\u53e6\u5b9a: v2 value 3.9 copied unchanged (v2 note: max of the per-vessel MPPI calm Tukey fences on D01 fortress (bb 3.845 (64 successes), wamv 3.633 (63 successes)) rounded up to 0.1; single overall value (owner 2026-12-09); v1 5.4 only as a labelled comparison)",
+  "k_extreme_fortress_calm": 3.9,
+  "k_extreme": {
+    "calm": {
+      "0": 2.0
+    },
+    "waves": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "wind": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "current": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.7,
+      "4": 3.0
+    },
+    "actuator.cap": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.5,
+      "4": 3.0
+    },
+    "actuator.gain": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.6
+    },
+    "actuator.lag": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "actuator.resistance": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.2,
+      "4": 2.6
+    },
+    "perception.noise": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "perception.bias": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "perception.latency": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.1
+    },
+    "perception.dropout": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "dynamic": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "appearing": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.1,
+      "4": 2.1
+    }
+  },
+  "k_extreme_named_combinations": {
+    "allsuites": 2.0
+  },
+  "not_refit_no_d01_data": [],
+  "named_combination_components": {
+    "allsuites": [
+      "actuator.cap_D1",
+      "actuator.gain_D1",
+      "actuator.lag_D1",
+      "actuator.resistance_D1",
+      "current_D1",
+      "perception.bias_D1",
+      "perception.dropout_D1",
+      "perception.latency_D1",
+      "perception.noise_D1",
+      "waves_D1",
+      "wind_D1"
+    ]
+  },
+  "named_combination_rule": "an episode whose recorded referee_vnext.components, sorted, equal a list in named_combination_components gets that name in k_extreme(combinations=...): its k is max(component values, calm, named value[, fortress]). The allsuites value is the pooled PID+MPPI Tukey fence of the D01 regular-9 allsuites_no_intruder successes, clamped [2.0, 3.0]"
+}

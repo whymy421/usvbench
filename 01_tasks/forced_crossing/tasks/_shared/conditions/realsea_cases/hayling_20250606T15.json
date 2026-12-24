@@ -1,0 +1,538 @@
+{
+ "case_id": "hayling_20250606T15",
+ "derived": {
+  "current": {
+   "flow_to_compass_deg": 74.02546571566968,
+   "rule": "mean of the instantaneous fields at T and T+1 h (window centre), NC 56 s.9",
+   "speed_mps": 0.4051450357588008,
+   "u_east_mps": 0.38949999999999996,
+   "v_north_mps": 0.1115
+  },
+  "directions": {
+   "current_offset_ccw_deg": -36.52546571566967,
+   "current_to_compass_deg": 74.02546571566968,
+   "rule": "the replay keeps the MEASURED angles between waves, wind and current; the mean wave propagation direction takes the shared compass-8 stratum relative to the task axis (balanced over episodes, as the main table); offsets are counter-clockwise (simulator convention) = minus the clockwise compass difference",
+   "wave_to_compass_deg": 37.5,
+   "wind_offset_ccw_deg": -21.166788947245095,
+   "wind_to_compass_deg": 58.666788947245095
+  },
+  "waves": {
+   "dirp_from_deg_magnetic": 217.49999999999997,
+   "dnv_gamma": 5.0,
+   "dnv_phi_tp_over_sqrt_hs": 3.476169780833161,
+   "hm0_m": 0.985,
+   "spread_deg": 22.0,
+   "spreading_half_width_deg": 38.10511776651529,
+   "spreading_rule": "uniform +/-a, a = sqrt(3) x measured spread SD",
+   "tp_s": 3.45,
+   "tz_s_measured": 3.1500000000000004
+  },
+  "wind": {
+   "dir_from_deg": 238.6667889472451,
+   "gust_factor_hour": 1.1629632545912216,
+   "gust_intensity": 0.06740729342380244,
+   "gust_rule": "mean over the six 10-min records of (max 3-s gust / 10-min mean); OU intensity I solved from E[(1 + I max3s) / (1 + I mean600s)] = gust factor, unit OU tau 2 s at 1 Hz, 20000 realisations, seed 20261102",
+   "journal_ladder_gust_intensity": 0.15,
+   "mean_mps_at_anemometer": 13.4,
+   "ou_mean_max3s_unit": 2.4180381644848463,
+   "u10_factor_log_z0_2e-4": 1.030767800054051,
+   "u10_mps": 13.812288520724284
+  }
+ },
+ "label": "rough day",
+ "label_zh": "\u5927\u98ce\u5929",
+ "missing": [
+  "The measured spectrum used is the CCO REAL-TIME spectrum (web table view, 64 bands 0.025-0.58 Hz; not the QC product); the QC .spt files need a CCO login. Directional moments per frequency are not used (the replay keeps the parametric spreading). The table is scaled to the QC Hm0 (shape only); the real-time Hm0 is ~5 % higher.",
+  "A tide-station (or tidal-diamond) current series at the replay site: none downloaded; the current here is the Copernicus NWS model at the 1.5 km cell off Hayling (a lower bound in the harbour mouth, NC 56 s.10).",
+  "Wind direction reference (true vs magnetic) of the CCO met stations is not stated in MetStation_CCO_Metadata.pdf (UNVERIFIED); waves are magnetic (DWR metadata p.27). Declination near Portsmouth in 2025 is about 1 deg or less (UNVERIFIED), below the hourly scatter of the records."
+ ],
+ "records": {
+  "current": [
+   {
+    "speed_mps": 0.3661598011797581,
+    "time_gmt": "2025-06-06T14:00:00",
+    "u_east_mps": 0.363,
+    "v_north_mps": 0.048
+   },
+   {
+    "speed_mps": 0.4281413318052813,
+    "time_gmt": "2025-06-06T15:00:00",
+    "u_east_mps": 0.419,
+    "v_north_mps": 0.088
+   },
+   {
+    "speed_mps": 0.3844801685392889,
+    "time_gmt": "2025-06-06T16:00:00",
+    "u_east_mps": 0.36,
+    "v_north_mps": 0.135
+   },
+   {
+    "speed_mps": 0.275109069279804,
+    "time_gmt": "2025-06-06T17:00:00",
+    "u_east_mps": 0.198,
+    "v_north_mps": 0.191
+   }
+  ],
+  "waves": [
+   {
+    "dirp_from_deg_magnetic": 214.0,
+    "hmax_m": 1.85,
+    "hs_m": 0.97,
+    "spread_deg": 15.0,
+    "start_gmt": "2025-06-06T15:00:00",
+    "tp_s": 3.7,
+    "tz_s": 3.2
+   },
+   {
+    "dirp_from_deg_magnetic": 221.0,
+    "hmax_m": 1.33,
+    "hs_m": 1.0,
+    "spread_deg": 29.0,
+    "start_gmt": "2025-06-06T15:30:00",
+    "tp_s": 3.2,
+    "tz_s": 3.1
+   }
+  ],
+  "wind_lymington": [
+   {
+    "dir_from_deg": 235.0,
+    "gust_factor": 1.1578947368421053,
+    "gust_mps": 15.4,
+    "mean_mps": 13.3,
+    "start_gmt": "2025-06-06T15:00:00"
+   },
+   {
+    "dir_from_deg": 237.0,
+    "gust_factor": 1.1777777777777778,
+    "gust_mps": 15.9,
+    "mean_mps": 13.5,
+    "start_gmt": "2025-06-06T15:10:00"
+   },
+   {
+    "dir_from_deg": 239.0,
+    "gust_factor": 1.1544117647058822,
+    "gust_mps": 15.7,
+    "mean_mps": 13.6,
+    "start_gmt": "2025-06-06T15:20:00"
+   },
+   {
+    "dir_from_deg": 239.0,
+    "gust_factor": 1.1353383458646615,
+    "gust_mps": 15.1,
+    "mean_mps": 13.3,
+    "start_gmt": "2025-06-06T15:30:00"
+   },
+   {
+    "dir_from_deg": 240.0,
+    "gust_factor": 1.162962962962963,
+    "gust_mps": 15.7,
+    "mean_mps": 13.5,
+    "start_gmt": "2025-06-06T15:40:00"
+   },
+   {
+    "dir_from_deg": 242.0,
+    "gust_factor": 1.1893939393939394,
+    "gust_mps": 15.7,
+    "mean_mps": 13.2,
+    "start_gmt": "2025-06-06T15:50:00"
+   }
+  ],
+  "wind_sandown": [
+   {
+    "dir_from_deg": 243.0,
+    "flag": 0,
+    "gust_mps": 16.3,
+    "mean_mps": 10.0,
+    "start_gmt": "2025-06-06T15:00:00"
+   },
+   {
+    "dir_from_deg": 236.0,
+    "flag": 0,
+    "gust_mps": 14.4,
+    "mean_mps": 9.5,
+    "start_gmt": "2025-06-06T15:10:00"
+   },
+   {
+    "dir_from_deg": 235.0,
+    "flag": 0,
+    "gust_mps": 13.5,
+    "mean_mps": 9.2,
+    "start_gmt": "2025-06-06T15:20:00"
+   },
+   {
+    "dir_from_deg": 238.0,
+    "flag": 0,
+    "gust_mps": 15.9,
+    "mean_mps": 10.0,
+    "start_gmt": "2025-06-06T15:30:00"
+   },
+   {
+    "dir_from_deg": 238.0,
+    "flag": 0,
+    "gust_mps": 14.5,
+    "mean_mps": 9.8,
+    "start_gmt": "2025-06-06T15:40:00"
+   },
+   {
+    "dir_from_deg": 238.0,
+    "flag": 0,
+    "gust_mps": 15.7,
+    "mean_mps": 9.1,
+    "start_gmt": "2025-06-06T15:50:00"
+   }
+  ]
+ },
+ "schema": "usvbench.realsea_case/1",
+ "schema3": {
+  "current": {
+   "direction_mode": "strata",
+   "direction_offset_rad": -0.637489638,
+   "enabled": true,
+   "speed_mps": 0.405145
+  },
+  "waves": {
+   "band_max_over_fp": 4.0,
+   "band_min_over_fp": 0.2,
+   "band_policy": "raise_to_vessel",
+   "direction_mode": "strata",
+   "enabled": true,
+   "gamma": 1.0,
+   "hs_m": 0.985,
+   "n_components": 1024,
+   "recurrence_min_s": 480.0,
+   "spectrum": "realsea_table_v1",
+   "spectrum_case": "hayling_20250606T15",
+   "spectrum_sha256": "8ca44acf8511bcdaedb52dbd18f6625f95e9775ccfb48423c89690748d1e6fbc",
+   "spectrum_tail": "f-5",
+   "spreading_rad": 0.665059767,
+   "steepness_rule": "dnv_rp_c205_3_5_4",
+   "tp_s": 3.45
+  },
+  "wind": {
+   "direction_mode": "strata",
+   "direction_offset_rad": -0.369430159,
+   "enabled": true,
+   "gust_correlation_time_s": 2.0,
+   "gust_intensity": 0.067407,
+   "reference": "u10",
+   "u10_mps": 13.812289
+  }
+ },
+ "selection_rule": "NC 56 sections 8/9 rough rule, owner lock 2026-10-30",
+ "site": "Hayling Island, outside Portsmouth / Langstone / Chichester harbour entrances (UK)",
+ "sources": {
+  "current": {
+   "cell": [
+    50.71622085571289,
+    -0.9696965217590332
+   ],
+   "file": "Copernicus_currents/cur_Hayling_2025.nc",
+   "kind": "MODEL (Copernicus NWS cmems_mod_nws_phy-cur_anfc_1.5km-2D_PT1H-i)",
+   "sha256": "ac0ce6d4cbec76b75c28bcf04c7d8033d299853881db205205b37363075d7cc0"
+  },
+  "waves": {
+   "file": "HaylingIsland_CCO/extract_2025/HgI_waves2025.txt",
+   "kind": "MEASURED",
+   "licence": "OGL v3; copyright New Forest DC; ack. Channel Coastal Observatory",
+   "sha256": "74c4e86dad5819e659fcc0b52bc9da00d498e18ccbedff73f19dc83d0aa48e83"
+  },
+  "wind": {
+   "anemometer_m_od": 7.24,
+   "file": "CCO_met/Lymington_met_2025/Lym_met2025.txt",
+   "kind": "MEASURED",
+   "sha256": "5ed47b892b1938a69aa7e65e545a73e280557c7c2c9bf842e0c09cc2e4d8bd72"
+  },
+  "wind_crosscheck": {
+   "anemometer_m_od": 11.38,
+   "file": "CCO_met/SandownPier_met_2025/SdP_met2025.txt",
+   "kind": "MEASURED",
+   "sha256": "39cf3af1051ff3e20255fc8ede9ae59db8125c7ddc0ae8e9f2747632475449b4"
+  }
+ },
+ "spectrum": {
+  "measured": {
+   "file": "spectrum_hayling_20250606T15.txt",
+   "file_sha256": "afbcc1e8d7ac53c4d5bf58205beaa208c19db7fc75046acb6dd102e548a32b2b",
+   "kind": "CCO real-time spectrum (web table view, not QC), mean of the two half-hour records of the case hour; 64 bands 0.025-0.58 Hz",
+   "raw_table_hm0_m": 1.0615069802654746,
+   "raw_table_tz_buoy_band_s": 3.2659174943683826,
+   "raw_table_tz_full_s": 2.8518914597721436,
+   "scale_factor_on_S": 0.8610467905546527
+  },
+  "note": "buoy band for Tz assumed 0.025-0.58 Hz (Datawell DWR MkIII, UNVERIFIED for CCO processing); a large Tz misfit means the real spectrum is not JONSWAP-shaped",
+  "source": "measured spectral SHAPE from spectrum_hayling_20250606T15.txt (CCO real-time, not QC; mean of the two half-hour records), every S multiplied by 0.861047 so that 4 sqrt(m0) with the f^-5 tail = the QC hour-mean Hm0 0.9850 m (raw table Hm0 1.0615 m)",
+  "status": "MEASURED",
+  "table": [
+   [
+    0.025,
+    0.0
+   ],
+   [
+    0.03,
+    0.0
+   ],
+   [
+    0.035,
+    0.00134323
+   ],
+   [
+    0.04,
+    0.00337014
+   ],
+   [
+    0.045,
+    0.00409944
+   ],
+   [
+    0.05,
+    0.00294564
+   ],
+   [
+    0.055,
+    0.00268647
+   ],
+   [
+    0.06,
+    0.00226197
+   ],
+   [
+    0.065,
+    0.00153266
+   ],
+   [
+    0.07,
+    0.00205015
+   ],
+   [
+    0.075,
+    0.0020269
+   ],
+   [
+    0.08,
+    0.00136648
+   ],
+   [
+    0.085,
+    0.00179098
+   ],
+   [
+    0.09,
+    0.00131998
+   ],
+   [
+    0.095,
+    0.00315746
+   ],
+   [
+    0.1,
+    0.00584392
+   ],
+   [
+    0.11,
+    0.00629167
+   ],
+   [
+    0.12,
+    0.00775459
+   ],
+   [
+    0.13,
+    0.0114786
+   ],
+   [
+    0.14,
+    0.0125136
+   ],
+   [
+    0.15,
+    0.0229977
+   ],
+   [
+    0.16,
+    0.0403142
+   ],
+   [
+    0.17,
+    0.0703363
+   ],
+   [
+    0.18,
+    0.144868
+   ],
+   [
+    0.19,
+    0.193239
+   ],
+   [
+    0.2,
+    0.227171
+   ],
+   [
+    0.21,
+    0.23753
+   ],
+   [
+    0.22,
+    0.313786
+   ],
+   [
+    0.23,
+    0.265204
+   ],
+   [
+    0.24,
+    0.31891
+   ],
+   [
+    0.25,
+    0.306627
+   ],
+   [
+    0.26,
+    0.286641
+   ],
+   [
+    0.27,
+    0.365556
+   ],
+   [
+    0.28,
+    0.302919
+   ],
+   [
+    0.29,
+    0.273754
+   ],
+   [
+    0.3,
+    0.204506
+   ],
+   [
+    0.31,
+    0.213429
+   ],
+   [
+    0.32,
+    0.248871
+   ],
+   [
+    0.33,
+    0.188115
+   ],
+   [
+    0.34,
+    0.156876
+   ],
+   [
+    0.35,
+    0.146002
+   ],
+   [
+    0.36,
+    0.139138
+   ],
+   [
+    0.37,
+    0.115644
+   ],
+   [
+    0.38,
+    0.0836817
+   ],
+   [
+    0.39,
+    0.0890787
+   ],
+   [
+    0.4,
+    0.0736247
+   ],
+   [
+    0.41,
+    0.0770301
+   ],
+   [
+    0.42,
+    0.0654843
+   ],
+   [
+    0.43,
+    0.0622244
+   ],
+   [
+    0.44,
+    0.0476727
+   ],
+   [
+    0.45,
+    0.0527606
+   ],
+   [
+    0.46,
+    0.0379446
+   ],
+   [
+    0.47,
+    0.0347587
+   ],
+   [
+    0.48,
+    0.0349972
+   ],
+   [
+    0.49,
+    0.0330461
+   ],
+   [
+    0.5,
+    0.0276267
+   ],
+   [
+    0.51,
+    0.0273821
+   ],
+   [
+    0.52,
+    0.0281812
+   ],
+   [
+    0.53,
+    0.0337031
+   ],
+   [
+    0.54,
+    0.0310571
+   ],
+   [
+    0.55,
+    0.02123
+   ],
+   [
+    0.56,
+    0.0246466
+   ],
+   [
+    0.57,
+    0.0215882
+   ],
+   [
+    0.58,
+    0.0210905
+   ]
+  ],
+  "table_hm0_m": 0.985000178897083,
+  "table_sha256": "8ca44acf8511bcdaedb52dbd18f6625f95e9775ccfb48423c89690748d1e6fbc",
+  "table_tz_buoy_band_s": 3.265917603206339,
+  "table_tz_full_s": 2.8518913318866783,
+  "tail": "f-5",
+  "tz_measured_s": 3.1500000000000004,
+  "units": [
+   "Hz",
+   "m^2/Hz"
+  ]
+ },
+ "window_gmt": [
+  "2025-06-06T15:00:00",
+  "2025-06-06T16:00:00"
+ ]
+}

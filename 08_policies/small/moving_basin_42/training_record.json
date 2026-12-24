@@ -1,0 +1,6423 @@
+{
+ "agent_config": {
+  "base_config_sha256": "6ecdc3b8c3612d27949efce797058fa3946ba39f450a61a52a303a340bbc26ed",
+  "config": {
+   "agent": {
+    "class": "PPO",
+    "clip_predicted_values": false,
+    "discount_factor": 0.9996586925424357,
+    "entropy_loss_scale": 0.01,
+    "experiment": {
+     "checkpoint_interval": 320,
+     "directory": "<LOCAL>/g77/newmix/runs/MWM-BB-42M2/skrl",
+     "experiment_name": "ppo_moving_basin_blueboat_s42_mixture",
+     "wandb": false,
+     "wandb_kwargs": {
+      "project": "usvbench"
+     },
+     "write_interval": 160
+    },
+    "grad_norm_clip": 1.0,
+    "kl_threshold": 0.0,
+    "lambda": 0.99,
+    "learning_epochs": 8,
+    "learning_rate": 0.0005,
+    "learning_rate_scheduler": "KLAdaptiveLR",
+    "learning_rate_scheduler_kwargs": {
+     "kl_threshold": 0.008
+    },
+    "learning_starts": 0,
+    "mini_batches": 8,
+    "random_timesteps": 0,
+    "ratio_clip": 0.2,
+    "rewards_shaper_scale": 0.02,
+    "rollouts": 32,
+    "state_preprocessor": "RunningStandardScaler",
+    "state_preprocessor_kwargs": null,
+    "time_limit_bootstrap": false,
+    "value_clip": 0.2,
+    "value_loss_scale": 2.0,
+    "value_preprocessor": "RunningStandardScaler",
+    "value_preprocessor_kwargs": null
+   },
+   "memory": {
+    "class": "RandomMemory",
+    "memory_size": -1
+   },
+   "models": {
+    "policy": {
+     "class": "GaussianMixin",
+     "clip_actions": true,
+     "clip_log_std": true,
+     "initial_log_std": -1.9,
+     "max_log_std": 2.0,
+     "min_log_std": -20.0,
+     "network": [
+      {
+       "activations": "elu",
+       "input": "OBSERVATIONS",
+       "layers": [
+        128,
+        128,
+        64
+       ],
+       "name": "net"
+      }
+     ],
+     "output": "ACTIONS"
+    },
+    "separate": false,
+    "value": {
+     "class": "DeterministicMixin",
+     "clip_actions": false,
+     "network": [
+      {
+       "activations": "elu",
+       "input": "OBSERVATIONS",
+       "layers": [
+        128,
+        128,
+        64
+       ],
+       "name": "net"
+      }
+     ],
+     "output": "ONE"
+    }
+   },
+   "seed": 42,
+   "trainer": {
+    "class": "SequentialTrainer",
+    "close_environment_at_exit": false,
+    "environment_info": "log",
+    "timesteps": 16000
+   }
+  },
+  "entry_point": "hazard_nav.agents:skrl_ppo_cfg.yaml",
+  "overrides": [
+   {
+    "path": "seed",
+    "value": 42
+   },
+   {
+    "path": "trainer.timesteps",
+    "value": 16000
+   },
+   {
+    "path": "trainer.close_environment_at_exit",
+    "value": false
+   },
+   {
+    "path": "agent.experiment.directory",
+    "value": "<LOCAL>/g77/newmix/runs/MWM-BB-42M2/skrl"
+   },
+   {
+    "path": "agent.experiment.experiment_name",
+    "value": "ppo_moving_basin_blueboat_s42_mixture"
+   },
+   {
+    "path": "agent.experiment.checkpoint_interval",
+    "value": 320
+   },
+   {
+    "path": "agent.experiment.write_interval",
+    "value": 160
+   },
+   {
+    "path": "agent.experiment.wandb",
+    "value": false
+   }
+  ],
+  "ppo_final": {
+   "checkpoint_every": 320,
+   "lr_floor": null,
+   "lr_mode": {
+    "lr": null,
+    "mode": "kl"
+   },
+   "validation_rule": "v2.6.4: every periodic checkpoint (every 2 percent of the budget) is evaluated by the protocol evaluator (calm, 64 x 1) on the validation seed: campaign runs (purpose training) on the selection namespace block selection-02 (seed 11002) only; training-smoke runs on selection-02 or the diagnostic seed 42; seeds of the final_test / pilot / calibration namespaces are never used for selection; best = highest successes, tie -> the later checkpoint; the final checkpoint is evaluated and reported too",
+   "version": "v264-ppo-final-v1"
+  },
+  "sha256": "2c3865e660c39e972b422ba4aa6418bbe21435d2ece80db7c30d65fe71ab125a",
+  "yaml_path": "tasks/hazard_nav/agents/skrl_ppo_cfg.yaml",
+  "yaml_sha256": "5e9ed52f3e3dbecd0a6c0c4b2327cfc282116061334558aeb46d4938b5fcafd8"
+ },
+ "arm": "mixture",
+ "budget_timesteps": 16000,
+ "candidate_index": 0,
+ "carrier_family": "hazard_nav",
+ "checkpoints": [
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_320.pt",
+   "sha256": "267c7561c5aa9a2475386a613884158537b44b270b752bebb7177067d3fd3c7d",
+   "timestep": 320
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_640.pt",
+   "sha256": "7d240cd25b2439261d8842878db8ae6948026e61cf89774b0eb2a6bb38ab90b5",
+   "timestep": 640
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_960.pt",
+   "sha256": "ab3569cd646cff35f359dda9a349e07ba0221bbd9326e5ce49bc1bf531d9aad8",
+   "timestep": 960
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_1280.pt",
+   "sha256": "5fe9f657144d8b8d22a85ece4114765301dcce1e836f19dbbba51e69626b5102",
+   "timestep": 1280
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_1600.pt",
+   "sha256": "c3773db1a4264d74f5d8da353caa943bb1ecb9c2bc6d4a14cf73184a66a21d66",
+   "timestep": 1600
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_1920.pt",
+   "sha256": "bd1a1275a8c32fb33f584e125556731b0dcd3812c3c9aadb3952f77fd08bf114",
+   "timestep": 1920
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_2240.pt",
+   "sha256": "41418c7717a3a09c45582040c476709edf8df8fcfd9bff0c55f990a8aee51c9d",
+   "timestep": 2240
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_2560.pt",
+   "sha256": "4a2d6fb0a5e4cb4059f039b34b9232dd2ba93ec385067af755c2dea503719dd5",
+   "timestep": 2560
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_2880.pt",
+   "sha256": "de07ea4eb5ab9831b04924d5329796eb1cb81a0924acbffc1c8e42612edb7df6",
+   "timestep": 2880
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_3200.pt",
+   "sha256": "e34cda4d0bf7ae3b7d0c97e8f6cc0b917c5d1cf5438527fb76df77a4fa2055ce",
+   "timestep": 3200
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_3520.pt",
+   "sha256": "53fcf71abb0ee25a21ab32277072d44433156bad119bbdda9a76eec1189a289d",
+   "timestep": 3520
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_3840.pt",
+   "sha256": "ab561088260bbaeccd28b414a1cbeba22d2c60db4cb7427a59771c289ebf1c02",
+   "timestep": 3840
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_4160.pt",
+   "sha256": "9aa85430cfb35472d87702ddbc023c8628a29dd26376fafaddcb61effdf42524",
+   "timestep": 4160
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_4480.pt",
+   "sha256": "ac3493b74ba184b246853e00a79c344761d6bf8c189f158101159708a3f4bab5",
+   "timestep": 4480
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_4800.pt",
+   "sha256": "217fccf72301264e790b760a5c89223e6c1e900f4d024e6b7c60a7ba4b27502d",
+   "timestep": 4800
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_5120.pt",
+   "sha256": "bb9bbc26822ba9f17259bee21ec6984f8b9e9a709ac80e0af46d845786e4f8ca",
+   "timestep": 5120
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_5440.pt",
+   "sha256": "537aaf3c8e60ade4fd1e142b6fb9eca24743b1587f7220fd1b9d80e6f97eaac0",
+   "timestep": 5440
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_5760.pt",
+   "sha256": "616ca10780ed4339d3616ea82fe28c071a435c2c3055f85998101560a68c194e",
+   "timestep": 5760
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_6080.pt",
+   "sha256": "70c60f7bd69d6cebd92f3868232748d0702f2534a8a5cff645b89e2acc983be0",
+   "timestep": 6080
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_6400.pt",
+   "sha256": "d0890359bbaf0e812c6e41feeee25ac3134484c5e35fd6883ad4c7c9dc7abdc1",
+   "timestep": 6400
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_6720.pt",
+   "sha256": "09da240d35ba2409cdeceb235a79eab0e6f940a3c2facd967c00a75af014e208",
+   "timestep": 6720
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_7040.pt",
+   "sha256": "683ac462a3591b7ee363217d06f398b5ce3947d1705f57e2c83d0e75cd73cd97",
+   "timestep": 7040
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_7360.pt",
+   "sha256": "748ff0ecd73b60f550538bb6de76e9c6ca2bdb52b0d7c0bb07c52d50aecc17d2",
+   "timestep": 7360
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_7680.pt",
+   "sha256": "7e11561dc1ac0a654faf158d8fbcd02795f619923810734a23956615fdc1dcbd",
+   "timestep": 7680
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_8000.pt",
+   "sha256": "734803281e99a64a8b7c2f8c4cd6672625001ff3d33221715e685d32051cdfca",
+   "timestep": 8000
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_8320.pt",
+   "sha256": "54a43a6c46f2fb59a43923590e95759bf0b378c12bb67f2bd20cee3889cd70aa",
+   "timestep": 8320
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_8640.pt",
+   "sha256": "742b52e4092f700072faea4f977a0252883684e421d4a03dd4d1390e3901f29e",
+   "timestep": 8640
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_8960.pt",
+   "sha256": "499179677a69e60f5af49751a06f2fb1000057c67c2865433e243f8cf78cdc3c",
+   "timestep": 8960
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_9280.pt",
+   "sha256": "239d82cabce5e1f15475d3856cea1c613b7bd65dd0a4a13e6af6f38714126de6",
+   "timestep": 9280
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_9600.pt",
+   "sha256": "d0cd28bb544d3c6fdba50a028fc02729ba508ec31c88ea846c44f36a8dfb3967",
+   "timestep": 9600
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_9920.pt",
+   "sha256": "cb92b7459e7accdb7402c650cc01767669ff9a3c3a673a8f6cc169344013b908",
+   "timestep": 9920
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_10240.pt",
+   "sha256": "e4d48a0c2a005687be3d149ed6cbbefa9c23390f44b1663437d46516c52dd03d",
+   "timestep": 10240
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_10560.pt",
+   "sha256": "efdb96d3efea14ad405f608425501e85385040cc4b72a199c2dfc576343ccf87",
+   "timestep": 10560
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_10880.pt",
+   "sha256": "5ea679c4ab6ccd65ca1475ae173f59f642c4998e99afc4fe020a0fb782d87402",
+   "timestep": 10880
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_11200.pt",
+   "sha256": "1a2fc3dd13f2bfb77b76264ba20ea9e3a2a5f5c3a0fff33a1fb270f68741449b",
+   "timestep": 11200
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_11520.pt",
+   "sha256": "fe7cf87211b9b5013a8b944220c739ea52f6ae9f6a624d1fd8781242bf0f0372",
+   "timestep": 11520
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_11840.pt",
+   "sha256": "5e7c8493fc19808904c0254797d5133b6c3bd17662a9bba0c65c23eca82ea5fa",
+   "timestep": 11840
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_12160.pt",
+   "sha256": "6872daabfa2a837a75c938f4a4026b37ecbc96abd573a96be326bed34d5d2c5c",
+   "timestep": 12160
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_12480.pt",
+   "sha256": "5fbb6463944629e8c931acd82f202bde72a3d70b0d21cd11977f541baab7568a",
+   "timestep": 12480
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_12800.pt",
+   "sha256": "87caa4e5efaa589d3fe800477f83f63c24ee7581e9e26bf6b38abbb1c64ffc41",
+   "timestep": 12800
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_13120.pt",
+   "sha256": "e6362ab9389082b7f652fd4941873cceeafc7edca91dea6afcd7fc08b505617b",
+   "timestep": 13120
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_13440.pt",
+   "sha256": "7028c2faabc28d6dfd39e2769e5f7f8309a9590afb4c40b88dbeb072f5e94e4b",
+   "timestep": 13440
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_13760.pt",
+   "sha256": "e293a78fb5cd15c1320caff8710e34630309d8dc3d447f61aef9a6f3b15731d5",
+   "timestep": 13760
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_14080.pt",
+   "sha256": "d02240163a0f11afab28006b2f04abde9d7a643ab417b27ddc7d05f9f111b9f3",
+   "timestep": 14080
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_14400.pt",
+   "sha256": "d283d443e603e45314c6e7865e9f50a475ca5c588ffe216aacbe391e1570d76f",
+   "timestep": 14400
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_14720.pt",
+   "sha256": "7fcae8fc2b0351e2f825d33c8db9937bfba49cea94fc07966876113fd2569a45",
+   "timestep": 14720
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_15040.pt",
+   "sha256": "4023a488ec0867a34c633f735642f9bc6578a97ade9c6aa8b510412bdc2f9a81",
+   "timestep": 15040
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_15360.pt",
+   "sha256": "3994ac5d6b9c8bf3c47c2da34105fe70384debefa499492bb8a9aa19aa1a4381",
+   "timestep": 15360
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_15680.pt",
+   "sha256": "37f269eefef31fd5db226ee0c11a213637f3db55f062b75e91189da28578c604",
+   "timestep": 15680
+  },
+  {
+   "path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_16000.pt",
+   "sha256": "6b79a939d0a5e6774a57b52349a6b66ff2d17b243763f8ee1a0f4943fe7d0a77",
+   "timestep": 16000
+  }
+ ],
+ "code_tree_sha256": "1d0c6e330cf572be0a4142ad7ec2b12bde0f9a3914af985df68da5841c8372ca",
+ "completed_timesteps": 16000,
+ "concurrency": 1,
+ "divergence": null,
+ "divergence_checks": {
+  "agent_state": "models, optimizer and preprocessor state after every update and after any trainer exception",
+  "appearing_trigger_speed": {
+   "examples": [],
+   "outside_envelope": 0,
+   "rule": "J19 (v2.6.1): an appearing trigger whose pose speed lies outside the vessel envelope is recorded in the episode's stamp and counted here; never an infrastructure failure",
+   "stamps_seen": 0
+  },
+  "heartbeats_skipped": 0,
+  "loss_values_checked": 1500,
+  "observation_check": "all rows every step into a device-side flag, read at every step with a terminating row and at every iteration end (rollouts env steps); actions checked before every env.step",
+  "updates_checked": 500
+ },
+ "final_checkpoint": {
+  "path": "final.pt",
+  "sha256": "6b79a939d0a5e6774a57b52349a6b66ff2d17b243763f8ee1a0f4943fe7d0a77",
+  "source_path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_16000.pt",
+  "source_sha256": "6b79a939d0a5e6774a57b52349a6b66ff2d17b243763f8ee1a0f4943fe7d0a77"
+ },
+ "finished_utc": "2026-12-17T09:08:56Z",
+ "hazard_admission": {
+  "keys": [
+   [
+    "dynamic",
+    6,
+    0,
+    true,
+    8.298443,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    0,
+    true,
+    2.263355,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    0,
+    true,
+    1.4076,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    0,
+    true,
+    0.95742,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    1,
+    true,
+    1.237683,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    1,
+    true,
+    1.564754,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    1,
+    true,
+    5.730215,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    2,
+    true,
+    1.429452,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    2,
+    true,
+    1.48367,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    2,
+    true,
+    1.532055,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    2,
+    true,
+    2.081493,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    2,
+    true,
+    0.869186,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    2,
+    true,
+    1.609096,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    2,
+    true,
+    1.508859,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    2,
+    true,
+    1.713282,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    2,
+    true,
+    32.277417,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    3,
+    true,
+    2.027788,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    2,
+    true,
+    33.50303,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    3,
+    true,
+    34.124594,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    5,
+    true,
+    1.377677,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    3,
+    true,
+    1.641505,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    2,
+    true,
+    35.467752,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    3,
+    true,
+    1.607267,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    3,
+    true,
+    32.301822,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    6,
+    true,
+    2.377207,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    4,
+    true,
+    1.004408,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    4,
+    true,
+    1.883275,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    4,
+    true,
+    1.593932,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    3,
+    true,
+    1.622371,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    4,
+    true,
+    1.865157,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    4,
+    true,
+    1.689574,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    4,
+    true,
+    1.301848,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    5,
+    true,
+    0.979924,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    6,
+    true,
+    32.264434,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    5,
+    true,
+    2.10216,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    7,
+    true,
+    2.468578,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    6,
+    true,
+    33.069056,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    7,
+    true,
+    1.13282,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    8,
+    true,
+    1.126235,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    6,
+    true,
+    22.93526,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    6,
+    true,
+    1.573004,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    7,
+    true,
+    0.959156,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    10,
+    true,
+    2.225183,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    8,
+    true,
+    1.549118,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    8,
+    true,
+    1.012206,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    8,
+    true,
+    31.679405,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    6,
+    true,
+    43.631159,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    7,
+    true,
+    1.061553,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    6,
+    true,
+    2.359683,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    7,
+    true,
+    23.302701,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    9,
+    true,
+    2.097503,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    9,
+    true,
+    45.618318,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    8,
+    true,
+    1.190988,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    8,
+    true,
+    31.870594,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    8,
+    true,
+    32.775424,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    8,
+    true,
+    0.957078,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    8,
+    true,
+    1.995815,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    7,
+    true,
+    2.023501,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    9,
+    true,
+    33.089667,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    9,
+    true,
+    1.464941,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    8,
+    true,
+    1.948841,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    8,
+    true,
+    1.652372,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    8,
+    true,
+    1.09927,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    12,
+    true,
+    1.580672,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    10,
+    true,
+    71.940991,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    11,
+    true,
+    0.902971,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    9,
+    true,
+    2.033833,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    10,
+    true,
+    0.851784,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    11,
+    true,
+    1.638297,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    8,
+    true,
+    1.924245,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    10,
+    true,
+    1.524475,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    11,
+    true,
+    22.958078,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    11,
+    true,
+    71.003858,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    10,
+    true,
+    0.877294,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    11,
+    true,
+    2.10696,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    10,
+    true,
+    1.624937,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    9,
+    true,
+    1.531643,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    10,
+    true,
+    1.418649,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    10,
+    true,
+    33.050388,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    9,
+    true,
+    31.991349,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    11,
+    true,
+    33.694626,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    9,
+    true,
+    1.331525,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    11,
+    true,
+    1.004377,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    11,
+    true,
+    1.800509,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    10,
+    true,
+    2.151321,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    14,
+    true,
+    1.983284,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    13,
+    true,
+    1.626476,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    12,
+    true,
+    1.479168,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    12,
+    true,
+    1.160636,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    12,
+    true,
+    1.214024,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    14,
+    true,
+    1.428237,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    17,
+    true,
+    18.742307,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    14,
+    true,
+    2.310883,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    12,
+    true,
+    1.305524,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    12,
+    true,
+    1.113841,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    13,
+    true,
+    18.644431,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    14,
+    true,
+    43.463575,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    15,
+    true,
+    33.667377,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    14,
+    true,
+    0.841113,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    16,
+    true,
+    33.744403,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    14,
+    true,
+    1.974113,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    16,
+    true,
+    1.630733,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    16,
+    true,
+    1.3872,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    17,
+    true,
+    1.321171,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    14,
+    true,
+    1.422359,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    16,
+    true,
+    1.566963,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    16,
+    true,
+    1.002925,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    16,
+    true,
+    32.507936,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    17,
+    true,
+    32.808433,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    18,
+    true,
+    1.607006,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    17,
+    true,
+    32.722042,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    18,
+    true,
+    2.237916,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    16,
+    true,
+    2.442824,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    20,
+    true,
+    1.162781,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    21,
+    true,
+    70.168014,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    16,
+    true,
+    1.555585,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    17,
+    true,
+    1.798771,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    16,
+    true,
+    36.100104,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    19,
+    true,
+    34.495816,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    19,
+    true,
+    1.345359,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    17,
+    true,
+    0.985615,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    18,
+    true,
+    33.544022,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    18,
+    true,
+    1.081575,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    19,
+    true,
+    0.939368,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    18,
+    true,
+    1.050386,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    18,
+    true,
+    6.074311,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    22,
+    true,
+    2.29531,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    18,
+    true,
+    34.679868,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    17,
+    true,
+    0.906511,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    21,
+    true,
+    1.099764,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    17,
+    true,
+    1.791473,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    23,
+    true,
+    1.096428,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    20,
+    true,
+    1.708838,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    22,
+    true,
+    0.85432,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    20,
+    true,
+    1.160448,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    20,
+    true,
+    1.937172,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    20,
+    true,
+    1.002778,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    19,
+    true,
+    0.923366,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    23,
+    true,
+    0.967917,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    21,
+    true,
+    35.210601,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    20,
+    true,
+    1.431546,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    21,
+    true,
+    1.473772,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    22,
+    true,
+    1.375713,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    22,
+    true,
+    33.580427,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    21,
+    true,
+    2.416248,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    20,
+    true,
+    33.720993,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    22,
+    true,
+    1.80425,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    21,
+    true,
+    24.387361,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    20,
+    true,
+    69.200735,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    22,
+    true,
+    1.634815,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    22,
+    true,
+    36.258648,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    25,
+    true,
+    1.415999,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    21,
+    true,
+    33.888816,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    22,
+    true,
+    2.256333,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    24,
+    true,
+    6.017527,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    22,
+    true,
+    1.405396,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    25,
+    true,
+    32.484872,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    23,
+    true,
+    33.646553,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    25,
+    true,
+    2.047117,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    23,
+    true,
+    1.176075,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    24,
+    true,
+    33.145027,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    25,
+    true,
+    1.088011,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    30,
+    true,
+    1.907846,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    26,
+    true,
+    2.375808,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    23,
+    true,
+    1.902048,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    22,
+    true,
+    2.465445,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    24,
+    true,
+    2.150168,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    24,
+    true,
+    7.836551,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    24,
+    true,
+    1.77871,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    22,
+    true,
+    32.741931,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    26,
+    true,
+    1.172465,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    26,
+    true,
+    33.125881,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    28,
+    true,
+    1.378662,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    28,
+    true,
+    1.364638,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    26,
+    true,
+    1.862511,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    29,
+    true,
+    1.00827,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    27,
+    true,
+    1.262717,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    26,
+    true,
+    1.51674,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    26,
+    true,
+    0.983878,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    27,
+    true,
+    1.53827,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    25,
+    true,
+    32.437141,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    26,
+    true,
+    2.004408,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    25,
+    true,
+    1.909295,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    28,
+    true,
+    33.195724,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    33,
+    true,
+    1.698953,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    27,
+    true,
+    1.010178,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    27,
+    true,
+    2.162938,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    32,
+    true,
+    1.183226,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    28,
+    true,
+    2.253591,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    29,
+    true,
+    0.893351,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    25,
+    true,
+    2.444704,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    29,
+    true,
+    0.88371,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    29,
+    true,
+    1.556518,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    32,
+    true,
+    34.252618,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    29,
+    true,
+    43.249557,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    31,
+    true,
+    41.378351,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    31,
+    true,
+    0.854161,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    29,
+    true,
+    1.295244,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    27,
+    true,
+    34.279168,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    30,
+    true,
+    2.095079,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    33,
+    true,
+    2.070303,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    30,
+    true,
+    2.093069,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    31,
+    true,
+    1.552904,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    31,
+    true,
+    32.605346,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    29,
+    true,
+    1.352243,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    27,
+    true,
+    1.420613,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    33,
+    true,
+    2.514056,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    32,
+    true,
+    33.155075,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    36,
+    true,
+    1.032092,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    32,
+    true,
+    0.874287,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    35,
+    true,
+    0.95948,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    34,
+    true,
+    1.763604,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    31,
+    true,
+    0.89148,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    31,
+    true,
+    1.686726,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    30,
+    true,
+    1.530132,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    33,
+    true,
+    6.063554,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    38,
+    true,
+    70.492924,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    34,
+    true,
+    0.829354,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    33,
+    true,
+    1.021209,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    36,
+    true,
+    70.044796,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    35,
+    true,
+    0.894661,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    31,
+    true,
+    2.534686,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    31,
+    true,
+    2.712512,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    33,
+    true,
+    31.635575,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    31,
+    true,
+    1.596398,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    36,
+    true,
+    0.884052,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    33,
+    true,
+    2.352362,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    35,
+    true,
+    32.109781,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    32,
+    true,
+    2.07756,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    39,
+    true,
+    0.920526,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    35,
+    true,
+    76.767558,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    42,
+    true,
+    2.147241,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    41,
+    true,
+    0.868869,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    38,
+    true,
+    0.978167,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    34,
+    true,
+    1.469404,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    34,
+    true,
+    1.814753,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    35,
+    true,
+    1.41736,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    39,
+    true,
+    1.758715,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    35,
+    true,
+    23.416731,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    33,
+    true,
+    2.307493,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    40,
+    true,
+    0.975827,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    38,
+    true,
+    0.898797,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    36,
+    true,
+    1.654261,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    35,
+    true,
+    1.546204,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    35,
+    true,
+    7.540393,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    36,
+    true,
+    2.049877,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    34,
+    true,
+    0.94417,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    36,
+    true,
+    1.414523,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    35,
+    true,
+    1.256401,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    38,
+    true,
+    34.252483,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    40,
+    true,
+    1.840137,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    37,
+    true,
+    1.512918,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    40,
+    true,
+    34.073255,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    39,
+    true,
+    1.358929,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    40,
+    true,
+    1.835057,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    38,
+    true,
+    2.017148,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    39,
+    true,
+    1.773224,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    40,
+    true,
+    1.914823,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    41,
+    true,
+    1.416156,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    40,
+    true,
+    2.383505,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    37,
+    true,
+    35.086313,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    43,
+    true,
+    1.665528,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    41,
+    true,
+    1.00345,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    44,
+    true,
+    2.185397,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    43,
+    true,
+    1.451971,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    42,
+    true,
+    0.979791,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    40,
+    true,
+    0.882972,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    37,
+    true,
+    1.856883,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    45,
+    true,
+    1.118703,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    43,
+    true,
+    1.177497,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    42,
+    true,
+    32.301214,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    39,
+    true,
+    1.047508,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    41,
+    true,
+    1.389787,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    38,
+    true,
+    0.847779,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    40,
+    true,
+    1.540203,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    44,
+    true,
+    2.029028,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    44,
+    true,
+    0.912434,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    45,
+    true,
+    32.463998,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    40,
+    true,
+    1.661168,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    40,
+    true,
+    0.903212,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    43,
+    true,
+    0.899101,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    44,
+    true,
+    2.25871,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    41,
+    true,
+    2.009578,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    45,
+    true,
+    1.596725,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    45,
+    true,
+    1.750016,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    41,
+    true,
+    1.914487,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    40,
+    true,
+    1.317983,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    44,
+    true,
+    2.154876,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    44,
+    true,
+    70.126958,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    45,
+    true,
+    0.857745,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    45,
+    true,
+    70.55431,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    46,
+    true,
+    1.018371,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    41,
+    true,
+    33.16523,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    41,
+    true,
+    1.202143,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    43,
+    true,
+    33.26901,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    42,
+    true,
+    1.743955,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    50,
+    true,
+    1.321574,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    52,
+    true,
+    1.054402,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    47,
+    true,
+    1.200593,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    44,
+    true,
+    1.18128,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    46,
+    true,
+    1.314351,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    44,
+    true,
+    34.560573,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    45,
+    true,
+    1.499076,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    47,
+    true,
+    0.975439,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    49,
+    true,
+    0.99715,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    48,
+    true,
+    1.034127,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    42,
+    true,
+    32.746719,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    45,
+    true,
+    1.728407,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    39,
+    true,
+    1.507785,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    49,
+    true,
+    1.557943,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    48,
+    true,
+    1.485165,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    44,
+    true,
+    1.562416,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    48,
+    true,
+    7.668995,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    49,
+    true,
+    1.362954,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    54,
+    true,
+    1.426706,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    46,
+    true,
+    1.59109,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    47,
+    true,
+    0.87982,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    52,
+    true,
+    2.213538,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    46,
+    true,
+    2.011939,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    48,
+    true,
+    1.311916,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    44,
+    true,
+    68.790193,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    48,
+    true,
+    1.704261,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    50,
+    true,
+    6.039666,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    53,
+    true,
+    33.079614,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    52,
+    true,
+    1.31773,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    54,
+    true,
+    1.139908,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    53,
+    true,
+    7.865174,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    49,
+    true,
+    1.119262,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    57,
+    true,
+    0.965343,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    52,
+    true,
+    43.696613,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    51,
+    true,
+    1.619328,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    51,
+    true,
+    1.42292,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    54,
+    true,
+    1.741962,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    47,
+    true,
+    1.023151,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    51,
+    true,
+    33.154145,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    47,
+    true,
+    0.857485,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    52,
+    true,
+    2.423084,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    48,
+    true,
+    31.704095,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    53,
+    true,
+    1.580275,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    51,
+    true,
+    2.285802,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    53,
+    true,
+    32.74436,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    53,
+    true,
+    33.493952,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    48,
+    true,
+    1.065682,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    49,
+    true,
+    1.124024,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    55,
+    true,
+    1.503286,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    56,
+    true,
+    5.90455,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    57,
+    true,
+    1.936569,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    58,
+    true,
+    1.076373,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    50,
+    true,
+    0.997865,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    53,
+    true,
+    1.052661,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    51,
+    true,
+    1.092957,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    52,
+    true,
+    2.074618,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    52,
+    true,
+    2.513171,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    55,
+    true,
+    1.896775,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    57,
+    true,
+    0.926562,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    53,
+    true,
+    1.429415,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    60,
+    true,
+    44.825323,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    55,
+    true,
+    1.501248,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    55,
+    true,
+    0.984552,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    59,
+    true,
+    33.007933,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    58,
+    true,
+    1.001926,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    59,
+    true,
+    0.998787,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    56,
+    true,
+    1.589841,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    59,
+    true,
+    1.521401,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    58,
+    true,
+    1.672776,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    58,
+    true,
+    1.532738,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    58,
+    true,
+    7.685619,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    59,
+    true,
+    34.018322,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    63,
+    true,
+    1.58525,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    54,
+    true,
+    1.046075,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    57,
+    true,
+    2.053849,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    58,
+    true,
+    13.299211,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    57,
+    true,
+    72.230513,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    61,
+    true,
+    1.676965,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    60,
+    true,
+    1.942429,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    63,
+    true,
+    1.087134,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    61,
+    true,
+    1.751391,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    59,
+    true,
+    1.863583,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    61,
+    true,
+    22.633706,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    59,
+    true,
+    1.508842,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    63,
+    true,
+    2.527044,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    64,
+    true,
+    2.296109,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    59,
+    true,
+    2.661716,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    60,
+    true,
+    0.88251,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    63,
+    true,
+    1.45293,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    56,
+    true,
+    28.893135,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    61,
+    true,
+    2.054914,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    67,
+    true,
+    31.876685,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    60,
+    true,
+    31.660115,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    68,
+    true,
+    2.306755,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    63,
+    true,
+    2.17562,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    63,
+    true,
+    1.735518,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    58,
+    true,
+    1.907056,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    56,
+    true,
+    33.450001,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    53,
+    true,
+    0.939889,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    59,
+    true,
+    1.283933,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    61,
+    true,
+    2.029724,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    54,
+    true,
+    0.987079,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    64,
+    true,
+    32.775781,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    70,
+    true,
+    0.897861,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    66,
+    true,
+    1.492071,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    60,
+    true,
+    2.027892,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    60,
+    true,
+    36.217134,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    59,
+    true,
+    1.971998,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    57,
+    true,
+    1.717864,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    64,
+    true,
+    1.823758,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    63,
+    true,
+    1.793591,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    69,
+    true,
+    1.99463,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    66,
+    true,
+    33.651022,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    61,
+    true,
+    34.968015,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    64,
+    true,
+    2.131597,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    59,
+    true,
+    1.668365,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    63,
+    true,
+    1.395931,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    59,
+    true,
+    1.578641,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    65,
+    true,
+    0.901392,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    63,
+    true,
+    0.911268,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    64,
+    true,
+    32.331163,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    60,
+    true,
+    43.963272,
+    "sync"
+   ],
+   [
+    "dynamic",
+    26,
+    62,
+    true,
+    24.665521,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    66,
+    true,
+    1.296111,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    65,
+    true,
+    1.356661,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    70,
+    true,
+    1.662959,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    63,
+    true,
+    1.608438,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    69,
+    true,
+    32.561038,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    66,
+    true,
+    2.131284,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    68,
+    true,
+    32.467603,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    65,
+    true,
+    2.036293,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    65,
+    true,
+    2.001565,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    64,
+    true,
+    1.071056,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    63,
+    true,
+    0.972227,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    69,
+    true,
+    1.046155,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    66,
+    true,
+    0.99921,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    61,
+    true,
+    33.136678,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    63,
+    true,
+    32.82147,
+    "sync"
+   ],
+   [
+    "dynamic",
+    17,
+    68,
+    true,
+    1.247437,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    66,
+    true,
+    2.248845,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    65,
+    true,
+    71.768997,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    75,
+    true,
+    2.006048,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    66,
+    true,
+    1.590095,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    66,
+    true,
+    1.538389,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    68,
+    true,
+    2.657115,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    67,
+    true,
+    2.445723,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    67,
+    true,
+    1.492161,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    68,
+    true,
+    1.757591,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    63,
+    true,
+    1.015224,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    66,
+    true,
+    1.936863,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    68,
+    true,
+    1.033909,
+    "sync"
+   ],
+   [
+    "dynamic",
+    2,
+    69,
+    true,
+    1.698047,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    65,
+    true,
+    12.328602,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    73,
+    true,
+    0.929866,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    74,
+    true,
+    69.40525,
+    "sync"
+   ],
+   [
+    "dynamic",
+    36,
+    67,
+    true,
+    1.41633,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    74,
+    true,
+    0.850489,
+    "sync"
+   ],
+   [
+    "dynamic",
+    47,
+    69,
+    true,
+    1.666273,
+    "sync"
+   ],
+   [
+    "dynamic",
+    63,
+    73,
+    true,
+    69.000976,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    63,
+    true,
+    0.876134,
+    "sync"
+   ],
+   [
+    "dynamic",
+    7,
+    72,
+    true,
+    1.762388,
+    "sync"
+   ],
+   [
+    "dynamic",
+    52,
+    67,
+    true,
+    0.900955,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    68,
+    true,
+    1.212959,
+    "sync"
+   ],
+   [
+    "dynamic",
+    18,
+    73,
+    true,
+    1.907043,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    69,
+    true,
+    3.437324,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    72,
+    true,
+    43.491388,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    75,
+    true,
+    67.940569,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    69,
+    true,
+    72.983237,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    64,
+    true,
+    1.55097,
+    "sync"
+   ],
+   [
+    "dynamic",
+    4,
+    67,
+    true,
+    1.834556,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    72,
+    true,
+    1.06753,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    65,
+    true,
+    6.526749,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    74,
+    true,
+    1.948919,
+    "sync"
+   ],
+   [
+    "dynamic",
+    42,
+    72,
+    true,
+    1.913606,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    69,
+    true,
+    32.308812,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    65,
+    true,
+    2.669792,
+    "sync"
+   ],
+   [
+    "dynamic",
+    13,
+    67,
+    true,
+    0.838651,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    73,
+    true,
+    1.167808,
+    "sync"
+   ],
+   [
+    "dynamic",
+    6,
+    68,
+    true,
+    69.339647,
+    "sync"
+   ],
+   [
+    "dynamic",
+    62,
+    71,
+    true,
+    0.928959,
+    "sync"
+   ],
+   [
+    "dynamic",
+    20,
+    70,
+    true,
+    1.481381,
+    "sync"
+   ],
+   [
+    "dynamic",
+    32,
+    76,
+    true,
+    1.243228,
+    "sync"
+   ],
+   [
+    "dynamic",
+    46,
+    73,
+    true,
+    0.926448,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    74,
+    true,
+    1.707306,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    70,
+    true,
+    1.578595,
+    "sync"
+   ],
+   [
+    "dynamic",
+    11,
+    73,
+    true,
+    19.076675,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    84,
+    true,
+    43.047246,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    81,
+    true,
+    33.346426,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    82,
+    true,
+    68.242088,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    76,
+    true,
+    0.92353,
+    "sync"
+   ],
+   [
+    "dynamic",
+    16,
+    86,
+    true,
+    1.451517,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    77,
+    true,
+    1.402586,
+    "sync"
+   ],
+   [
+    "dynamic",
+    43,
+    68,
+    true,
+    1.812959,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    76,
+    true,
+    1.497801,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    78,
+    true,
+    33.868153,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    81,
+    true,
+    1.686763,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    76,
+    true,
+    33.216676,
+    "sync"
+   ],
+   [
+    "dynamic",
+    40,
+    74,
+    true,
+    1.605461,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    70,
+    true,
+    0.886238,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    70,
+    true,
+    2.021102,
+    "sync"
+   ],
+   [
+    "dynamic",
+    0,
+    76,
+    true,
+    1.246642,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    80,
+    true,
+    1.102974,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    78,
+    true,
+    0.889887,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    80,
+    true,
+    13.086755,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    74,
+    true,
+    1.126943,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    75,
+    true,
+    1.512298,
+    "sync"
+   ],
+   [
+    "dynamic",
+    19,
+    79,
+    true,
+    33.125577,
+    "sync"
+   ],
+   [
+    "dynamic",
+    10,
+    70,
+    true,
+    2.014194,
+    "sync"
+   ],
+   [
+    "dynamic",
+    51,
+    81,
+    true,
+    1.32286,
+    "sync"
+   ],
+   [
+    "dynamic",
+    14,
+    73,
+    true,
+    2.47625,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    82,
+    true,
+    1.915526,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    76,
+    true,
+    0.943769,
+    "sync"
+   ],
+   [
+    "dynamic",
+    41,
+    78,
+    true,
+    0.880248,
+    "sync"
+   ],
+   [
+    "dynamic",
+    58,
+    79,
+    true,
+    1.091328,
+    "sync"
+   ],
+   [
+    "dynamic",
+    9,
+    76,
+    true,
+    74.831857,
+    "sync"
+   ],
+   [
+    "dynamic",
+    34,
+    74,
+    true,
+    1.855512,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    84,
+    true,
+    0.930489,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    81,
+    true,
+    1.778337,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    78,
+    true,
+    1.25199,
+    "sync"
+   ],
+   [
+    "dynamic",
+    31,
+    83,
+    true,
+    33.035913,
+    "sync"
+   ],
+   [
+    "dynamic",
+    8,
+    73,
+    true,
+    1.016371,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    78,
+    true,
+    5.945775,
+    "sync"
+   ],
+   [
+    "dynamic",
+    23,
+    86,
+    true,
+    1.584204,
+    "sync"
+   ],
+   [
+    "dynamic",
+    59,
+    78,
+    true,
+    1.698754,
+    "sync"
+   ],
+   [
+    "dynamic",
+    37,
+    77,
+    true,
+    33.960221,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    82,
+    true,
+    69.702385,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    80,
+    true,
+    1.088417,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    83,
+    true,
+    1.158324,
+    "sync"
+   ],
+   [
+    "dynamic",
+    27,
+    82,
+    true,
+    0.850479,
+    "sync"
+   ],
+   [
+    "dynamic",
+    24,
+    86,
+    true,
+    1.340391,
+    "sync"
+   ],
+   [
+    "dynamic",
+    53,
+    81,
+    true,
+    1.627875,
+    "sync"
+   ],
+   [
+    "dynamic",
+    60,
+    80,
+    true,
+    0.862646,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    79,
+    true,
+    2.328471,
+    "sync"
+   ],
+   [
+    "dynamic",
+    50,
+    81,
+    true,
+    0.873947,
+    "sync"
+   ],
+   [
+    "dynamic",
+    54,
+    81,
+    true,
+    33.465689,
+    "sync"
+   ],
+   [
+    "dynamic",
+    35,
+    76,
+    true,
+    1.659194,
+    "sync"
+   ],
+   [
+    "dynamic",
+    12,
+    74,
+    true,
+    1.366811,
+    "sync"
+   ],
+   [
+    "dynamic",
+    57,
+    89,
+    true,
+    2.263164,
+    "sync"
+   ],
+   [
+    "dynamic",
+    61,
+    80,
+    true,
+    2.100566,
+    "sync"
+   ],
+   [
+    "dynamic",
+    45,
+    88,
+    true,
+    2.140183,
+    "sync"
+   ],
+   [
+    "dynamic",
+    15,
+    86,
+    true,
+    1.543972,
+    "sync"
+   ],
+   [
+    "dynamic",
+    49,
+    85,
+    true,
+    0.951806,
+    "sync"
+   ],
+   [
+    "dynamic",
+    48,
+    93,
+    true,
+    0.944409,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    83,
+    true,
+    1.604787,
+    "sync"
+   ],
+   [
+    "dynamic",
+    25,
+    84,
+    true,
+    33.742331,
+    "sync"
+   ],
+   [
+    "dynamic",
+    29,
+    76,
+    true,
+    1.818603,
+    "sync"
+   ],
+   [
+    "dynamic",
+    22,
+    87,
+    true,
+    1.034941,
+    "sync"
+   ],
+   [
+    "dynamic",
+    21,
+    86,
+    true,
+    33.309711,
+    "sync"
+   ],
+   [
+    "dynamic",
+    55,
+    87,
+    true,
+    34.011154,
+    "sync"
+   ],
+   [
+    "dynamic",
+    28,
+    87,
+    true,
+    0.934817,
+    "sync"
+   ],
+   [
+    "dynamic",
+    39,
+    88,
+    true,
+    1.424838,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    86,
+    true,
+    1.534058,
+    "sync"
+   ],
+   [
+    "dynamic",
+    56,
+    87,
+    true,
+    1.345813,
+    "sync"
+   ],
+   [
+    "dynamic",
+    44,
+    85,
+    true,
+    1.510714,
+    "sync"
+   ],
+   [
+    "dynamic",
+    1,
+    84,
+    true,
+    1.357142,
+    "sync"
+   ],
+   [
+    "dynamic",
+    33,
+    87,
+    true,
+    1.385797,
+    "sync"
+   ],
+   [
+    "dynamic",
+    38,
+    90,
+    true,
+    2.040665,
+    "sync"
+   ],
+   [
+    "dynamic",
+    30,
+    82,
+    true,
+    35.587753,
+    "sync"
+   ],
+   [
+    "dynamic",
+    5,
+    85,
+    true,
+    0.872181,
+    "sync"
+   ],
+   [
+    "dynamic",
+    3,
+    87,
+    true,
+    1.662156,
+    "sync"
+   ]
+  ],
+  "prefetch": false,
+  "rule": "training only (G19b, IMPLEMENTATION_PLAN P3): a key whose mixture component is not this suite runs the family's D24 beyond-grid D0 object (no admission); a component key is admitted once on its E5 layout under the suite's evaluation admission code and runs its D1 assignment, or the D16 not-admitted D0 object",
+  "schema": "usvbench.training_admission_log/1",
+  "suites": {
+   "dynamic": {
+    "admission_wall_s_max": 76.76755750738084,
+    "admission_wall_s_mean": 10.014696942819885,
+    "admission_wall_s_total": 5568.171500207856,
+    "admitted": 556,
+    "blocking_wall_s_total": 5568.183284070343,
+    "by_dose": {
+     "D1": {
+      "admitted": 280,
+      "not_admitted": 0,
+      "served": 280
+     },
+     "D2": {
+      "admitted": 276,
+      "not_admitted": 0,
+      "served": 276
+     }
+    },
+    "d0_keys_served": 4993,
+    "keys_served_d1": 556,
+    "not_admitted": 0,
+    "not_admitted_reasons": {},
+    "prefetched_served": 0
+   }
+  }
+ },
+ "host": {
+  "cpu": "x86_64",
+  "driver": "595.71.05",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "hostname_sha256": "eb8bf4c9e637379f1d15287060faa9769344e889facb1bd87cb7439f77ae0d2d",
+  "os": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "python": "3.11.15"
+ },
+ "host_class": "rental_4090",
+ "init_checkpoint": {
+  "exploratory": true,
+  "g46_init_holds": "the LOADED source state (warm start): g46_init/agent_0.pt is saved after the load, so it is the source checkpoint's modules, not an untrained agent",
+  "input_widths": {
+   "policy": 44,
+   "state_preprocessor": 44,
+   "value": 44
+  },
+  "log_std_key": "log_std_parameter",
+  "log_std_loaded": [
+   -1.987200379371643,
+   -2.026263952255249
+  ],
+  "mode": "warm_start_all_modules",
+  "modules_loaded": [
+   "policy",
+   "value",
+   "optimizer",
+   "state_preprocessor",
+   "value_preprocessor"
+  ],
+  "obs_width": 44,
+  "optimizer_initial_lr_loaded": 0.0005,
+  "optimizer_lr_loaded": 4.38957475994513e-05,
+  "optimizer_param_count": 11,
+  "path": "<LOCAL>/g77/newmix/tools/init/final.pt",
+  "rule": "warm start: all five skrl checkpoint modules (policy, value, optimizer, state_preprocessor, value_preprocessor) of the source run's final checkpoint are loaded into the freshly built agent before any trainer fix is installed; the optimizer's saved learning rate continues under the yaml KLAdaptiveLR; the value head and the learned log-std are kept as loaded; results are exploratory",
+  "run": {
+   "g46_init": {
+    "equals_source": true,
+    "holds": "the LOADED source state (warm start): g46_init/agent_0.pt is saved after the load, so it is the source checkpoint's modules, not an untrained agent",
+    "path": "g46_init/agent_0.pt",
+    "sha256": "e6b2d53aa5493c5925ae562b6f0b581b26e1363eb88c3f85605b64d383675494"
+   },
+   "layout_checked": true,
+   "loaded": true,
+   "loader": "load_state_dict per checkpoint module (skrl agent.load without its eval() switch)",
+   "log_std_after_load": [
+    -1.987200379371643,
+    -2.026263952255249
+   ],
+   "modules_loaded": [
+    "policy",
+    "value",
+    "optimizer",
+    "state_preprocessor",
+    "value_preprocessor"
+   ],
+   "obs_dim_checked": 44,
+   "optimizer_lr_after_load": 4.38957475994513e-05,
+   "post_load_equal": true,
+   "shared_policy_value": true,
+   "state_preprocessor_count_after_load": 3686401.0,
+   "training_flags_kept": {
+    "policy": false,
+    "state_preprocessor": true,
+    "value": false,
+    "value_preprocessor": true
+   }
+  },
+  "sha256": "c261595bf12141792b63f6e404fb0ffc0866ac78a68254644cf21008f1be4ae5",
+  "source_code_tree_sha256": "1d0c6e330cf572be0a4142ad7ec2b12bde0f9a3914af985df68da5841c8372ca",
+  "source_final_path": "skrl/ppo_moving_basin_blueboat_s42_mixture/checkpoints/agent_16000.pt",
+  "source_final_timestep": 16000,
+  "source_journal_id": "Isaac-USV-HazardMovingBasin-BlueBoat-Journal-Direct-v1",
+  "source_record_path": "<LOCAL>/g77/newmix/tools/init/training_record.json",
+  "source_record_sha256": "b2b25b0eda631bf0e2d4c57dcd4ff04d438824036ca8d762ad1bfbaea8e22c48",
+  "source_release_id": "g77s32a11dev-1d0c6e330cf5",
+  "source_run": "init",
+  "source_status": "completed",
+  "source_training_seed": 42,
+  "source_vessel": "blueboat",
+  "state_preprocessor_count_loaded": 3686401.0,
+  "std_loaded": [
+   0.13707865697954716,
+   0.13182711466269842
+  ],
+  "value_preprocessor_count_loaded": 7372801.0,
+  "version": "warm-start-v1"
+ },
+ "iterations": 500,
+ "journal_id": "Isaac-USV-HazardMovingBasin-BlueBoat-Journal-Direct-v1",
+ "log_digests": {
+  "heartbeat.json": "2b43ae634c7583f1a88fe73ce03a0611f52036976079169ed1fbb8ebdc75b1a0",
+  "ppo_fix.json": "222b44c8f3481c448823f53bb8e6f235c0668b1d9454dbc2ba940d4f39494e05",
+  "progress.log": "8ad0384c4d5ea251a7d14e92e64574e24064a11d65a9b44d03961079ec40456f",
+  "skrl/ppo_moving_basin_blueboat_s42_mixture/events.out.tfevents.1797476619.<RENTED>.2409.0": "208ddbbfd0368aa87780ae29dfcaf69b8746418a4cbfa8f90fde398d40edab37"
+ },
+ "mixture": {
+  "appearing_wired": true,
+  "assigned_episode_starts_by_level": {
+   "actuator.cap@D1": 69,
+   "actuator.cap@D2": 73,
+   "actuator.gain@D1": 68,
+   "actuator.gain@D2": 70,
+   "actuator.lag@D1": 71,
+   "actuator.lag@D2": 68,
+   "actuator.resistance@D1": 69,
+   "actuator.resistance@D2": 70,
+   "appearing@D1": 274,
+   "appearing@D2": 280,
+   "calm@D0": 1668,
+   "current@D1": 277,
+   "current@D2": 275,
+   "dynamic@D1": 280,
+   "dynamic@D2": 276,
+   "perception.bias@D1": 66,
+   "perception.bias@D2": 70,
+   "perception.dropout@D1": 71,
+   "perception.dropout@D2": 76,
+   "perception.latency@D1": 70,
+   "perception.latency@D2": 67,
+   "perception.noise@D1": 69,
+   "perception.noise@D2": 71,
+   "waves@D1": 273,
+   "waves@D2": 276,
+   "wind@D1": 274,
+   "wind@D2": 278
+  },
+  "block_length": 20,
+  "calm_slots": 6,
+  "combinations": "none (at most one component per episode)",
+  "hazard_rule": "state_anchored_v4",
+  "mixture_mode": {
+   "decision": "MW-P2 (\u4f5c\u8005 12-11, share \u603b\u7ba1 12-11): moving basin v2 ladder L1 = the dynamic D1 slot, L2 = the dynamic D2 slot; each block 6 calm, 7 D1, 7 D2, one slot per category (6 suites + the ladder)",
+   "default_calm_slots": 6,
+   "exceptions_calm_rule": null,
+   "level_weights": {
+    "actuator.cap@D1": "1/80",
+    "actuator.cap@D2": "1/80",
+    "actuator.gain@D1": "1/80",
+    "actuator.gain@D2": "1/80",
+    "actuator.lag@D1": "1/80",
+    "actuator.lag@D2": "1/80",
+    "actuator.resistance@D1": "1/80",
+    "actuator.resistance@D2": "1/80",
+    "appearing@D1": "1/20",
+    "appearing@D2": "1/20",
+    "calm@D0": "3/10",
+    "current@D1": "1/20",
+    "current@D2": "1/20",
+    "dynamic@D1": "1/20",
+    "dynamic@D2": "1/20",
+    "perception.bias@D1": "1/80",
+    "perception.bias@D2": "1/80",
+    "perception.dropout@D1": "1/80",
+    "perception.dropout@D2": "1/80",
+    "perception.latency@D1": "1/80",
+    "perception.latency@D2": "1/80",
+    "perception.noise@D1": "1/80",
+    "perception.noise@D2": "1/80",
+    "waves@D1": "1/20",
+    "waves@D2": "1/20",
+    "wind@D1": "1/20",
+    "wind@D2": "1/20"
+   },
+   "slot_doses": {
+    "actuator": [
+     1,
+     2
+    ],
+    "appearing": [
+     1,
+     2
+    ],
+    "current": [
+     1,
+     2
+    ],
+    "dynamic": [
+     1,
+     2
+    ],
+    "perception": [
+     1,
+     2
+    ],
+    "waves": [
+     1,
+     2
+    ],
+    "wind": [
+     1,
+     2
+    ]
+   },
+   "slot_levels": [
+    1,
+    2
+   ],
+   "slot_preset_names": {
+    "D1": [
+     "journal.waves.D1",
+     "journal.wind.D1",
+     "journal.current.D1",
+     "journal.actuator.cap.D1",
+     "journal.actuator.gain.D1",
+     "journal.actuator.lag.D1",
+     "journal.actuator.resistance.D1",
+     "journal.perception.noise.D1",
+     "journal.perception.bias.D1",
+     "journal.perception.latency.D1",
+     "journal.perception.dropout.D1",
+     "dynamic=D1",
+     "appearing=D1"
+    ],
+    "D2": [
+     "journal.waves.D2",
+     "journal.wind.D2",
+     "journal.current.D2",
+     "journal.actuator.cap.D2",
+     "journal.actuator.gain.D2",
+     "journal.actuator.lag.D2",
+     "journal.actuator.resistance.D2",
+     "journal.perception.noise.D2",
+     "journal.perception.bias.D2",
+     "journal.perception.latency.D2",
+     "journal.perception.dropout.D2",
+     "dynamic=D2",
+     "appearing=D2"
+    ]
+   },
+   "slot_presets": {
+    "D2": {
+     "actuator.cap": {
+      "axis": "cap",
+      "level": 2,
+      "preset": "journal.actuator.cap.D2",
+      "provenance": "C7 STRATEGY.md:199 available fraction of BOTH per-motor forward and reverse limits; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "thrust_cap": 0.75
+       }
+      }
+     },
+     "actuator.gain": {
+      "axis": "gain",
+      "level": 2,
+      "preset": "journal.actuator.gain.D2",
+      "provenance": "C7 STRATEGY.md:201 one-sided delivered-thrust gain, healthy motor exactly 1, failing side balanced over scenario-ordinal pairs; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "motor_gain_one_sided": 0.85
+       }
+      }
+     },
+     "actuator.lag": {
+      "axis": "lag",
+      "level": 2,
+      "preset": "journal.actuator.lag.D2",
+      "provenance": "C7 STRATEGY.md:200 additional first-order time constant (s), cascaded after the nominal motor pole; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "additional_lag_s": 0.1,
+        "enabled": true
+       }
+      }
+     },
+     "actuator.resistance": {
+      "axis": "resistance",
+      "level": 2,
+      "preset": "journal.actuator.resistance.D2",
+      "provenance": "C7 STRATEGY.md:198 multiplier on surge/sway/yaw damping (fouling mechanism, Schultz 2007); heave/roll/pitch unchanged; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "resistance_scale": 1.25
+       }
+      }
+     },
+     "appearing": {
+      "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+      "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+      "level": 2,
+      "placement": "predict2s_v1 (training: online 2 s predictor)",
+      "release_rule": "predict2s_backstop_v1",
+      "rule": "state_anchored_v4",
+      "source": "tasks/_shared/conditions/sa_hazard/core.py HEADWAY_RATIOS[2]",
+      "suite": "appearing",
+      "values": {
+       "headway_ratio": 3.0
+      }
+     },
+     "current": {
+      "axis": "speed",
+      "level": 2,
+      "preset": "journal.current.D2",
+      "provenance": "C7 STRATEGY.md:181 ladder 0/0.25/0.50/1.00/1.50 m/s (0.49/0.97/1.94/2.92 kn), sheltered/coastal test magnitudes linked to NOAA current information; uniform water velocity (CONTEXT_R3 decision 10).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "current",
+      "values": {
+       "current": {
+        "direction_mode": "strata",
+        "enabled": true,
+        "speed_mps": 0.5
+       }
+      }
+     },
+     "dynamic": {
+      "ladder_version": "owner_4level_v2_20261126",
+      "level": 2,
+      "rule": "moving_basin_v2 ladder L2",
+      "source": "tasks/_shared/moving_basin_v2.py PINNED_LADDER['blueboat_v2'][2]",
+      "suite": "dynamic",
+      "values": {
+       "mu": 0.20613572599450503
+      }
+     },
+     "perception.bias": {
+      "axis": "bias",
+      "level": 2,
+      "preset": "journal.perception.bias.D2",
+      "provenance": "C7 STRATEGY.md:215 fixed position-bias magnitude (m) with scenario-balanced direction (compass-8 strata relative to the task axis).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "pos_bias_m": 0.2
+       }
+      }
+     },
+     "perception.dropout": {
+      "axis": "dropout",
+      "level": 2,
+      "preset": "journal.perception.dropout.D2",
+      "provenance": "C7 STRATEGY.md:217 one contiguous outage (s) holding the last estimate; start at the task's critical phase (station keeping) or, every other task, at f x T_ref with T_ref = reference route length / reference speed and f keyed uniform in [0.40, 0.60] (G28 rule, owner decision 2026-10-04).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "outage_s": 0.3
+       }
+      }
+     },
+     "perception.latency": {
+      "axis": "latency",
+      "level": 2,
+      "preset": "journal.perception.latency.D2",
+      "provenance": "C7 STRATEGY.md:216 added latency (s), applied consistently to every observed estimate group; ArduPilot EKF2 delay anchor.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "latency_s": 0.1
+       }
+      }
+     },
+     "perception.noise": {
+      "axis": "noise",
+      "level": 2,
+      "preset": "journal.perception.noise.D2",
+      "provenance": "C7 STRATEGY.md:214 per-axis position-estimate noise sigma (m), correlation time 0.2 s (stationary Gauss-Markov); u-blox F9P anchor (CEP = 1.177 sigma).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "pos_noise_correlation_s": 0.2,
+        "pos_noise_sigma_m": 0.1
+       }
+      }
+     },
+     "waves": {
+      "axis": "hs_ladder_A",
+      "level": 2,
+      "preset": "journal.waves.D2",
+      "provenance": "Ladder A (owner decision 2026-10-01, B1 / D-1): D9 DOSE_DESIGN.md section 5 / wave_presets_v2.py:41-42,168-176 and CONTEXT_R3 decision 8; JONSWAP gamma 3.3, uniform spreading +/-45 deg (DNV cos^4 variance), band [0.2, 4.0] fp raised to the vessel requirement, 1024 components; anchors WMO 2/3, UFC 4-152-07, BlueBoat 1 m.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "waves",
+      "values": {
+       "waves": {
+        "band_max_over_fp": 4.0,
+        "band_min_over_fp": 0.2,
+        "band_policy": "raise_to_vessel",
+        "direction_mode": "strata",
+        "enabled": true,
+        "gamma": 3.3,
+        "hs_m": 0.25,
+        "n_components": 1024,
+        "recurrence_min_s": 480.0,
+        "spreading_rad": 0.7853981633974483,
+        "steepness_rule": "dnv_rp_c205_3_5_4",
+        "tp_s": 4.0
+       }
+      }
+     },
+     "wind": {
+      "axis": "u10",
+      "level": 2,
+      "preset": "journal.wind.D2",
+      "provenance": "C7 STRATEGY.md:180 ladder 0/3/6/9/12 m/s re-based to U10 (CONTEXT_R3 decision 9, PENDING): neutral log profile z0 = 2e-4 m to the vessel lateral-centroid height (D5 registry); gusts C7:180 SD = 15 % of the mean, correlation time 2 s (proposed test parameters, not measured climatology); Beaufort 0/2/4/5/6 anchor (Met Office). D0 = module OFF.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "wind",
+      "values": {
+       "wind": {
+        "direction_mode": "strata",
+        "enabled": true,
+        "gust_correlation_time_s": 2.0,
+        "gust_intensity": 0.15,
+        "reference": "u10",
+        "u10_mps": 6.0
+       }
+      }
+     }
+    }
+   },
+   "slot_rule": "slot dose = max(slot level, J10 training level): D1 slot = the suite's training dose (D1, or D2 where D1 does not exist by design), D2 slot = the evaluation D2 preset; nothing trains above D2",
+   "slot_tokens": {
+    "D1": [
+     "waves=D1",
+     "wind=D1",
+     "current=D1",
+     "actuator=D1",
+     "perception=D1",
+     "dynamic=D1",
+     "appearing=D1"
+    ],
+    "D2": [
+     "waves=D2",
+     "wind=D2",
+     "current=D2",
+     "actuator=D2",
+     "perception=D2",
+     "dynamic=D2",
+     "appearing=D2"
+    ]
+   }
+  },
+  "mixture_sha256": "3eae388439d9e7ee37dae32ccfd7e7f5a4e889a42274c93a743ff8aac1453aca",
+  "mode": "d1_d2",
+  "preset_names": [
+   "journal.waves.D1",
+   "journal.wind.D1",
+   "journal.current.D1",
+   "journal.actuator.cap.D1",
+   "journal.actuator.gain.D1",
+   "journal.actuator.lag.D1",
+   "journal.actuator.resistance.D1",
+   "journal.perception.noise.D1",
+   "journal.perception.bias.D1",
+   "journal.perception.latency.D1",
+   "journal.perception.dropout.D1",
+   "dynamic=D1",
+   "appearing=D1"
+  ],
+  "presets": {
+   "actuator.cap": {
+    "axis": "cap",
+    "level": 1,
+    "preset": "journal.actuator.cap.D1",
+    "provenance": "C7 STRATEGY.md:199 available fraction of BOTH per-motor forward and reverse limits; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "thrust_cap": 0.9
+     }
+    }
+   },
+   "actuator.gain": {
+    "axis": "gain",
+    "level": 1,
+    "preset": "journal.actuator.gain.D1",
+    "provenance": "C7 STRATEGY.md:201 one-sided delivered-thrust gain, healthy motor exactly 1, failing side balanced over scenario-ordinal pairs; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "motor_gain_one_sided": 0.95
+     }
+    }
+   },
+   "actuator.lag": {
+    "axis": "lag",
+    "level": 1,
+    "preset": "journal.actuator.lag.D1",
+    "provenance": "C7 STRATEGY.md:200 additional first-order time constant (s), cascaded after the nominal motor pole; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "additional_lag_s": 0.05,
+      "enabled": true
+     }
+    }
+   },
+   "actuator.resistance": {
+    "axis": "resistance",
+    "level": 1,
+    "preset": "journal.actuator.resistance.D1",
+    "provenance": "C7 STRATEGY.md:198 multiplier on surge/sway/yaw damping (fouling mechanism, Schultz 2007); heave/roll/pitch unchanged; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "resistance_scale": 1.1
+     }
+    }
+   },
+   "appearing": {
+    "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+    "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+    "level": 1,
+    "placement": "predict2s_v1 (training: online 2 s predictor)",
+    "release_rule": "predict2s_backstop_v1",
+    "rule": "state_anchored_v4",
+    "source": "tasks/_shared/conditions/sa_hazard/core.py HEADWAY_RATIOS[1]",
+    "suite": "appearing",
+    "values": {
+     "headway_ratio": 4.0
+    }
+   },
+   "current": {
+    "axis": "speed",
+    "level": 1,
+    "preset": "journal.current.D1",
+    "provenance": "C7 STRATEGY.md:181 ladder 0/0.25/0.50/1.00/1.50 m/s (0.49/0.97/1.94/2.92 kn), sheltered/coastal test magnitudes linked to NOAA current information; uniform water velocity (CONTEXT_R3 decision 10).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "current",
+    "values": {
+     "current": {
+      "direction_mode": "strata",
+      "enabled": true,
+      "speed_mps": 0.25
+     }
+    }
+   },
+   "dynamic": {
+    "ladder_version": "owner_4level_v2_20261126",
+    "level": 1,
+    "rule": "moving_basin_v2 ladder L1",
+    "source": "tasks/_shared/moving_basin_v2.py PINNED_LADDER['blueboat_v2'][1]",
+    "suite": "dynamic",
+    "values": {
+     "mu": 0.17851877533878963
+    }
+   },
+   "perception.bias": {
+    "axis": "bias",
+    "level": 1,
+    "preset": "journal.perception.bias.D1",
+    "provenance": "C7 STRATEGY.md:215 fixed position-bias magnitude (m) with scenario-balanced direction (compass-8 strata relative to the task axis).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "pos_bias_m": 0.05
+     }
+    }
+   },
+   "perception.dropout": {
+    "axis": "dropout",
+    "level": 1,
+    "preset": "journal.perception.dropout.D1",
+    "provenance": "C7 STRATEGY.md:217 one contiguous outage (s) holding the last estimate; start at the task's critical phase (station keeping) or, every other task, at f x T_ref with T_ref = reference route length / reference speed and f keyed uniform in [0.40, 0.60] (G28 rule, owner decision 2026-10-04).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "outage_s": 0.1
+     }
+    }
+   },
+   "perception.latency": {
+    "axis": "latency",
+    "level": 1,
+    "preset": "journal.perception.latency.D1",
+    "provenance": "C7 STRATEGY.md:216 added latency (s), applied consistently to every observed estimate group; ArduPilot EKF2 delay anchor.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "latency_s": 0.05
+     }
+    }
+   },
+   "perception.noise": {
+    "axis": "noise",
+    "level": 1,
+    "preset": "journal.perception.noise.D1",
+    "provenance": "C7 STRATEGY.md:214 per-axis position-estimate noise sigma (m), correlation time 0.2 s (stationary Gauss-Markov); u-blox F9P anchor (CEP = 1.177 sigma).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "pos_noise_correlation_s": 0.2,
+      "pos_noise_sigma_m": 0.02
+     }
+    }
+   },
+   "waves": {
+    "axis": "hs_ladder_A",
+    "level": 1,
+    "preset": "journal.waves.D1",
+    "provenance": "Ladder A (owner decision 2026-10-01, B1 / D-1): D9 DOSE_DESIGN.md section 5 / wave_presets_v2.py:41-42,168-176 and CONTEXT_R3 decision 8; JONSWAP gamma 3.3, uniform spreading +/-45 deg (DNV cos^4 variance), band [0.2, 4.0] fp raised to the vessel requirement, 1024 components; anchors WMO 2/3, UFC 4-152-07, BlueBoat 1 m.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "waves",
+    "values": {
+     "waves": {
+      "band_max_over_fp": 4.0,
+      "band_min_over_fp": 0.2,
+      "band_policy": "raise_to_vessel",
+      "direction_mode": "strata",
+      "enabled": true,
+      "gamma": 3.3,
+      "hs_m": 0.125,
+      "n_components": 1024,
+      "recurrence_min_s": 480.0,
+      "spreading_rad": 0.7853981633974483,
+      "steepness_rule": "dnv_rp_c205_3_5_4",
+      "tp_s": 4.0
+     }
+    }
+   },
+   "wind": {
+    "axis": "u10",
+    "level": 1,
+    "preset": "journal.wind.D1",
+    "provenance": "C7 STRATEGY.md:180 ladder 0/3/6/9/12 m/s re-based to U10 (CONTEXT_R3 decision 9, PENDING): neutral log profile z0 = 2e-4 m to the vessel lateral-centroid height (D5 registry); gusts C7:180 SD = 15 % of the mean, correlation time 2 s (proposed test parameters, not measured climatology); Beaufort 0/2/4/5/6 anchor (Met Office). D0 = module OFF.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "wind",
+    "values": {
+     "wind": {
+      "direction_mode": "strata",
+      "enabled": true,
+      "gust_correlation_time_s": 2.0,
+      "gust_intensity": 0.15,
+      "reference": "u10",
+      "u10_mps": 3.0
+     }
+    }
+   }
+  },
+  "purpose": "training",
+  "realised_episode_starts": {
+   "actuator.cap": 142,
+   "actuator.gain": 138,
+   "actuator.lag": 139,
+   "actuator.resistance": 139,
+   "appearing": 554,
+   "calm": 1668,
+   "current": 552,
+   "dynamic": 556,
+   "perception.bias": 136,
+   "perception.dropout": 147,
+   "perception.latency": 137,
+   "perception.noise": 140,
+   "waves": 549,
+   "wind": 552
+  },
+  "realised_hazard_delivery": {
+   "appearing@D1": {
+    "aborted": 0,
+    "assigned": 274,
+    "available": 274,
+    "not_released": 38,
+    "open": 2,
+    "released": 234,
+    "unavailable": 0,
+    "unavailable_reasons": {}
+   },
+   "appearing@D2": {
+    "aborted": 0,
+    "assigned": 280,
+    "available": 280,
+    "not_released": 42,
+    "open": 2,
+    "released": 236,
+    "unavailable": 0,
+    "unavailable_reasons": {}
+   }
+  },
+  "required_tokens": [
+   "waves=D1",
+   "wind=D1",
+   "current=D1",
+   "actuator=D1",
+   "perception=D1",
+   "dynamic=D1",
+   "appearing=D1"
+  ],
+  "sampler": "usvbench.training_mixture.block_balanced_d1_d2/1",
+  "scenario_protocol_version": 2,
+  "schema": "usvbench.training_mixture/1",
+  "seed": 42,
+  "stream_groups": [
+   "train.mix.d1d2/1",
+   "train.mix.d1d2.axis/1"
+  ],
+  "suites": [
+   "waves",
+   "wind",
+   "current",
+   "actuator",
+   "perception",
+   "dynamic",
+   "appearing"
+  ],
+  "task": "moving_basin",
+  "training_level": 1,
+  "training_level_decision": "owner decision J10 (2026-10-06): PPO training light dose = each suite's current D1 (appearing D1 = 5.0 m both boats); BlueBoat station keeping dynamic and appearing have no D1 by design and train at D2",
+  "training_levels": {
+   "actuator": 1,
+   "appearing": 1,
+   "current": 1,
+   "dynamic": 1,
+   "perception": 1,
+   "waves": 1,
+   "wind": 1
+  },
+  "vessel": "blueboat_v2",
+  "weights": {
+   "actuator.cap": "1/40",
+   "actuator.gain": "1/40",
+   "actuator.lag": "1/40",
+   "actuator.resistance": "1/40",
+   "appearing": "1/10",
+   "calm": "3/10",
+   "current": "1/10",
+   "dynamic": "1/10",
+   "perception.bias": "1/40",
+   "perception.dropout": "1/40",
+   "perception.latency": "1/40",
+   "perception.noise": "1/40",
+   "waves": "1/10",
+   "wind": "1/10"
+  }
+ },
+ "nonfinite_terminal": {
+  "alarm": {
+   "min_rows": 3,
+   "rate_per_episode": 0.0001,
+   "rule": "max(3, 1e-4 x finished episodes)"
+  },
+  "episodes_cut_validation": 0,
+  "episodes_finished": 5485,
+  "per_component": {},
+  "replacement_reward": -40.0,
+  "replacement_source": {
+   "a11_override": {
+    "field": "rw_terminal_dangerous",
+    "rule": "A11 rw_terminal tiers5: a code-9 row is the dangerous tier (-rw_terminal_dangerous)",
+    "value": 40.0
+   },
+   "carrier": "hazard_nav",
+   "cfg_value": 25.0,
+   "field": "reward_contact_entry_penalty",
+   "value_rule": "-env_cfg.reward_contact_entry_penalty"
+  },
+  "rows_replaced": 0,
+  "rule": "follow-up C1: a row terminating with code 9 (non_finite_state, a legal episode outcome) has a non-finite reward computed from its non-finite state; the training wrapper replaces it by the family's terminal failure penalty (replacement_source) before the agent sees it; every replacement is counted; more than the alarm limit is a divergence; any other non-finite action, reward, observation, loss or parameter is a divergence",
+  "termination_code": 9
+ },
+ "num_envs": 64,
+ "preflight_sha256": "5cd103cb8e133a0d36a2094fb2a9e861a5fb2d40695023dcf4af4621781977b3",
+ "purpose": "training",
+ "re1_match": true,
+ "reference_environment": {
+  "id": "RE-1",
+  "match": true,
+  "mismatches": [],
+  "required": {
+   "hydra-core": "1.3.4",
+   "isaaclab": "2.3.2",
+   "isaacsim": "5.1.0.0",
+   "numpy": "1.26.0",
+   "omegaconf": "2.3.1",
+   "python": "3.11.15",
+   "skrl": "1.4.3",
+   "torch": "2.7.0+cu128"
+  },
+  "versions": {
+   "hydra-core": "1.3.4",
+   "isaaclab": "2.3.2",
+   "isaacsim": "5.1.0.0",
+   "numpy": "1.26.0",
+   "omegaconf": "2.3.1",
+   "python": "3.11.15",
+   "skrl": "1.4.3",
+   "torch": "2.7.0+cu128"
+  }
+ },
+ "registry": {
+  "block_id": "train-0042",
+  "candidate_index": 0,
+  "gate_sha256": "0546b25fc9dff1f654bc383fc1265671b6b205ad1716139c7326a564b7c2dda4",
+  "gate_status": "frozen",
+  "namespace": "training",
+  "purpose": "training",
+  "registry_sha256": "4d6e8df1f71d2ce3d973e4fd0c1e593022e819dba89cc3eaa1ce7a730385acee",
+  "registry_status": "frozen",
+  "registry_version": 3,
+  "seed": 42,
+  "selection_mode": "fixed_first_n",
+  "selection_mode_status": "owner confirmed 2026-10-03 17:0x (decision record 09, decision pack 02 item 6)",
+  "study_version": "usvbench-nc-journal-seeds-v1"
+ },
+ "release": {
+  "code_tree_sha256": "1d0c6e330cf572be0a4142ad7ec2b12bde0f9a3914af985df68da5841c8372ca",
+  "record_path": "<LOCAL>/g77/newmix/tools/release_record_g77s32a11dev-1d0c6e330cf5.json",
+  "record_sha256": "c2989282b3481cb9c4a651606ba31b276a5e2cd0378ca24bfc4dfdaa399755ed",
+  "release_id": "g77s32a11dev-1d0c6e330cf5",
+  "task_versions": {
+   "carrier": "hazard_nav",
+   "evaluation_route": "release",
+   "evaluation_set": [],
+   "observation": "released rays",
+   "task": "moving_basin",
+   "tied_fields": {
+    "reward_progress_geodesic": false
+   },
+   "values": {
+    "journal_reward_version": 1
+   },
+   "version": "g77s26-task-versions-v1"
+  }
+ },
+ "rollouts": 32,
+ "sa_rule": {
+  "main_table_rule": "state_anchored_v4",
+  "rule": "state_anchored_v4",
+  "schema": "usvbench.sa_rule/1",
+  "source": "environment"
+ },
+ "schema": "usvbench.ppo_training_record/1",
+ "started_utc": "2026-12-17T03:03:35Z",
+ "status": "completed",
+ "task": "moving_basin",
+ "training_returns": {
+  "bins": [
+   {
+    "episodes": 19,
+    "mean_return": 8.441446687804081,
+    "percent": 0
+   },
+   {
+    "episodes": 71,
+    "mean_return": 71.73623223074496,
+    "percent": 1
+   },
+   {
+    "episodes": 61,
+    "mean_return": 75.17994773938753,
+    "percent": 2
+   },
+   {
+    "episodes": 48,
+    "mean_return": 59.29044527031245,
+    "percent": 3
+   },
+   {
+    "episodes": 57,
+    "mean_return": 64.10653960132441,
+    "percent": 4
+   },
+   {
+    "episodes": 51,
+    "mean_return": 70.168607158021,
+    "percent": 5
+   },
+   {
+    "episodes": 53,
+    "mean_return": 72.3907987806592,
+    "percent": 6
+   },
+   {
+    "episodes": 47,
+    "mean_return": 72.88346457249405,
+    "percent": 7
+   },
+   {
+    "episodes": 57,
+    "mean_return": 68.66938366863472,
+    "percent": 8
+   },
+   {
+    "episodes": 49,
+    "mean_return": 56.38075305817642,
+    "percent": 9
+   },
+   {
+    "episodes": 53,
+    "mean_return": 64.9295258142576,
+    "percent": 10
+   },
+   {
+    "episodes": 61,
+    "mean_return": 69.83178998203083,
+    "percent": 11
+   },
+   {
+    "episodes": 57,
+    "mean_return": 66.07240878134338,
+    "percent": 12
+   },
+   {
+    "episodes": 49,
+    "mean_return": 50.6267164169473,
+    "percent": 13
+   },
+   {
+    "episodes": 62,
+    "mean_return": 65.0949111840564,
+    "percent": 14
+   },
+   {
+    "episodes": 51,
+    "mean_return": 73.44316231389541,
+    "percent": 15
+   },
+   {
+    "episodes": 51,
+    "mean_return": 65.7217213550902,
+    "percent": 16
+   },
+   {
+    "episodes": 61,
+    "mean_return": 61.765061928833155,
+    "percent": 17
+   },
+   {
+    "episodes": 54,
+    "mean_return": 56.7053877790507,
+    "percent": 18
+   },
+   {
+    "episodes": 60,
+    "mean_return": 54.62169105141875,
+    "percent": 19
+   },
+   {
+    "episodes": 51,
+    "mean_return": 63.73456523938248,
+    "percent": 20
+   },
+   {
+    "episodes": 56,
+    "mean_return": 73.03999413611258,
+    "percent": 21
+   },
+   {
+    "episodes": 63,
+    "mean_return": 60.22044260432354,
+    "percent": 22
+   },
+   {
+    "episodes": 55,
+    "mean_return": 61.72821867989498,
+    "percent": 23
+   },
+   {
+    "episodes": 45,
+    "mean_return": 74.644276223917,
+    "percent": 24
+   },
+   {
+    "episodes": 57,
+    "mean_return": 74.77069016766575,
+    "percent": 25
+   },
+   {
+    "episodes": 55,
+    "mean_return": 63.74564261959273,
+    "percent": 26
+   },
+   {
+    "episodes": 51,
+    "mean_return": 65.49967166854114,
+    "percent": 27
+   },
+   {
+    "episodes": 60,
+    "mean_return": 74.19310549639049,
+    "percent": 28
+   },
+   {
+    "episodes": 47,
+    "mean_return": 53.83156919963593,
+    "percent": 29
+   },
+   {
+    "episodes": 58,
+    "mean_return": 59.76117641274059,
+    "percent": 30
+   },
+   {
+    "episodes": 53,
+    "mean_return": 60.791629020358535,
+    "percent": 31
+   },
+   {
+    "episodes": 50,
+    "mean_return": 68.44600840692335,
+    "percent": 32
+   },
+   {
+    "episodes": 61,
+    "mean_return": 67.58716709212229,
+    "percent": 33
+   },
+   {
+    "episodes": 53,
+    "mean_return": 84.73527220281025,
+    "percent": 34
+   },
+   {
+    "episodes": 53,
+    "mean_return": 78.18969582566302,
+    "percent": 35
+   },
+   {
+    "episodes": 51,
+    "mean_return": 85.80335391993485,
+    "percent": 36
+   },
+   {
+    "episodes": 59,
+    "mean_return": 63.46349192490077,
+    "percent": 37
+   },
+   {
+    "episodes": 55,
+    "mean_return": 63.247278253020006,
+    "percent": 38
+   },
+   {
+    "episodes": 59,
+    "mean_return": 63.26182182145555,
+    "percent": 39
+   },
+   {
+    "episodes": 63,
+    "mean_return": 56.646879498825115,
+    "percent": 40
+   },
+   {
+    "episodes": 53,
+    "mean_return": 78.9185204924822,
+    "percent": 41
+   },
+   {
+    "episodes": 55,
+    "mean_return": 65.51596154770827,
+    "percent": 42
+   },
+   {
+    "episodes": 57,
+    "mean_return": 68.22086740640353,
+    "percent": 43
+   },
+   {
+    "episodes": 46,
+    "mean_return": 69.4339105040656,
+    "percent": 44
+   },
+   {
+    "episodes": 60,
+    "mean_return": 79.89201431049011,
+    "percent": 45
+   },
+   {
+    "episodes": 54,
+    "mean_return": 65.67556347245664,
+    "percent": 46
+   },
+   {
+    "episodes": 52,
+    "mean_return": 80.37466599227963,
+    "percent": 47
+   },
+   {
+    "episodes": 55,
+    "mean_return": 70.48950354818425,
+    "percent": 48
+   },
+   {
+    "episodes": 48,
+    "mean_return": 69.52039674785101,
+    "percent": 49
+   },
+   {
+    "episodes": 56,
+    "mean_return": 68.3869038223064,
+    "percent": 50
+   },
+   {
+    "episodes": 56,
+    "mean_return": 78.07770017211013,
+    "percent": 51
+   },
+   {
+    "episodes": 53,
+    "mean_return": 65.80300960222948,
+    "percent": 52
+   },
+   {
+    "episodes": 63,
+    "mean_return": 71.85513309688314,
+    "percent": 53
+   },
+   {
+    "episodes": 46,
+    "mean_return": 80.78753529161274,
+    "percent": 54
+   },
+   {
+    "episodes": 50,
+    "mean_return": 79.3752725760785,
+    "percent": 55
+   },
+   {
+    "episodes": 52,
+    "mean_return": 79.94504369420345,
+    "percent": 56
+   },
+   {
+    "episodes": 54,
+    "mean_return": 69.29043687506432,
+    "percent": 57
+   },
+   {
+    "episodes": 50,
+    "mean_return": 72.59237693908362,
+    "percent": 58
+   },
+   {
+    "episodes": 59,
+    "mean_return": 71.10593788004066,
+    "percent": 59
+   },
+   {
+    "episodes": 50,
+    "mean_return": 75.3334912748009,
+    "percent": 60
+   },
+   {
+    "episodes": 53,
+    "mean_return": 60.245842668630914,
+    "percent": 61
+   },
+   {
+    "episodes": 54,
+    "mean_return": 80.92157878070147,
+    "percent": 62
+   },
+   {
+    "episodes": 59,
+    "mean_return": 56.48425193932293,
+    "percent": 63
+   },
+   {
+    "episodes": 54,
+    "mean_return": 86.4413305577121,
+    "percent": 64
+   },
+   {
+    "episodes": 48,
+    "mean_return": 75.65522950986026,
+    "percent": 65
+   },
+   {
+    "episodes": 59,
+    "mean_return": 70.10305177790644,
+    "percent": 66
+   },
+   {
+    "episodes": 60,
+    "mean_return": 67.89716454086313,
+    "percent": 67
+   },
+   {
+    "episodes": 50,
+    "mean_return": 69.37762041735405,
+    "percent": 68
+   },
+   {
+    "episodes": 60,
+    "mean_return": 75.52470633442208,
+    "percent": 69
+   },
+   {
+    "episodes": 58,
+    "mean_return": 56.517883290026255,
+    "percent": 70
+   },
+   {
+    "episodes": 60,
+    "mean_return": 68.67269326220715,
+    "percent": 71
+   },
+   {
+    "episodes": 53,
+    "mean_return": 67.69098259553034,
+    "percent": 72
+   },
+   {
+    "episodes": 55,
+    "mean_return": 67.0451930047882,
+    "percent": 73
+   },
+   {
+    "episodes": 59,
+    "mean_return": 62.727815577953585,
+    "percent": 74
+   },
+   {
+    "episodes": 58,
+    "mean_return": 72.1576545614416,
+    "percent": 75
+   },
+   {
+    "episodes": 52,
+    "mean_return": 62.036465939158425,
+    "percent": 76
+   },
+   {
+    "episodes": 53,
+    "mean_return": 69.11854273138238,
+    "percent": 77
+   },
+   {
+    "episodes": 62,
+    "mean_return": 72.34494661500274,
+    "percent": 78
+   },
+   {
+    "episodes": 49,
+    "mean_return": 65.36082377798878,
+    "percent": 79
+   },
+   {
+    "episodes": 63,
+    "mean_return": 65.37442308442579,
+    "percent": 80
+   },
+   {
+    "episodes": 59,
+    "mean_return": 70.57676944266612,
+    "percent": 81
+   },
+   {
+    "episodes": 59,
+    "mean_return": 65.24391906629911,
+    "percent": 82
+   },
+   {
+    "episodes": 53,
+    "mean_return": 75.93519281811142,
+    "percent": 83
+   },
+   {
+    "episodes": 59,
+    "mean_return": 64.86324597148052,
+    "percent": 84
+   },
+   {
+    "episodes": 54,
+    "mean_return": 69.34697348893638,
+    "percent": 85
+   },
+   {
+    "episodes": 63,
+    "mean_return": 61.967729695930586,
+    "percent": 86
+   },
+   {
+    "episodes": 60,
+    "mean_return": 78.71498751287969,
+    "percent": 87
+   },
+   {
+    "episodes": 54,
+    "mean_return": 76.60066075255801,
+    "percent": 88
+   },
+   {
+    "episodes": 56,
+    "mean_return": 82.63409476920177,
+    "percent": 89
+   },
+   {
+    "episodes": 60,
+    "mean_return": 74.7648580221634,
+    "percent": 90
+   },
+   {
+    "episodes": 58,
+    "mean_return": 80.20891868236566,
+    "percent": 91
+   },
+   {
+    "episodes": 46,
+    "mean_return": 71.93274289859335,
+    "percent": 92
+   },
+   {
+    "episodes": 59,
+    "mean_return": 61.881093776621434,
+    "percent": 93
+   },
+   {
+    "episodes": 57,
+    "mean_return": 84.42492812665347,
+    "percent": 94
+   },
+   {
+    "episodes": 50,
+    "mean_return": 72.06052260263277,
+    "percent": 95
+   },
+   {
+    "episodes": 52,
+    "mean_return": 76.38083122006964,
+    "percent": 96
+   },
+   {
+    "episodes": 59,
+    "mean_return": 65.42721426567917,
+    "percent": 97
+   },
+   {
+    "episodes": 62,
+    "mean_return": 73.88220652826989,
+    "percent": 98
+   },
+   {
+    "episodes": 50,
+    "mean_return": 85.62698381223142,
+    "percent": 99
+   }
+  ],
+  "first_10pct_mean_return": 65.99862928286228,
+  "last_10pct_mean_return": 74.51573483706484,
+  "per_component": {
+   "actuator.cap": {
+    "episodes": 141,
+    "mean_return": 67.96987032288773,
+    "termination_codes": {
+     "1": 113,
+     "2": 22,
+     "3": 6
+    }
+   },
+   "actuator.gain": {
+    "episodes": 136,
+    "mean_return": 78.66057830846276,
+    "termination_codes": {
+     "1": 117,
+     "2": 16,
+     "3": 3
+    }
+   },
+   "actuator.lag": {
+    "episodes": 135,
+    "mean_return": 74.96301830925012,
+    "termination_codes": {
+     "1": 114,
+     "2": 18,
+     "3": 3
+    }
+   },
+   "actuator.resistance": {
+    "episodes": 135,
+    "mean_return": 72.83390518794194,
+    "termination_codes": {
+     "1": 113,
+     "2": 16,
+     "3": 6
+    }
+   },
+   "appearing": {
+    "episodes": 548,
+    "mean_return": 49.4030149414623,
+    "termination_codes": {
+     "1": 340,
+     "2": 178,
+     "3": 30
+    }
+   },
+   "calm": {
+    "episodes": 1650,
+    "mean_return": 81.57016874829023,
+    "termination_codes": {
+     "1": 1456,
+     "2": 167,
+     "3": 27
+    }
+   },
+   "current": {
+    "episodes": 546,
+    "mean_return": 58.653478983883346,
+    "termination_codes": {
+     "1": 368,
+     "2": 75,
+     "3": 103
+    }
+   },
+   "dynamic": {
+    "episodes": 552,
+    "mean_return": 28.311383664445458,
+    "termination_codes": {
+     "1": 272,
+     "2": 274,
+     "3": 6
+    }
+   },
+   "perception.bias": {
+    "episodes": 133,
+    "mean_return": 76.92876449228189,
+    "termination_codes": {
+     "1": 112,
+     "2": 16,
+     "3": 5
+    }
+   },
+   "perception.dropout": {
+    "episodes": 143,
+    "mean_return": 75.33926141562132,
+    "termination_codes": {
+     "1": 117,
+     "2": 23,
+     "3": 3
+    }
+   },
+   "perception.latency": {
+    "episodes": 137,
+    "mean_return": 73.33079522486734,
+    "termination_codes": {
+     "1": 116,
+     "2": 15,
+     "3": 6
+    }
+   },
+   "perception.noise": {
+    "episodes": 138,
+    "mean_return": 79.55544784407576,
+    "termination_codes": {
+     "1": 119,
+     "2": 17,
+     "3": 2
+    }
+   },
+   "waves": {
+    "episodes": 544,
+    "mean_return": 83.9657555682003,
+    "termination_codes": {
+     "1": 489,
+     "2": 46,
+     "3": 9
+    }
+   },
+   "wind": {
+    "episodes": 547,
+    "mean_return": 77.50737230851742,
+    "termination_codes": {
+     "1": 462,
+     "2": 71,
+     "3": 14
+    }
+   }
+  }
+ },
+ "training_seed": 42,
+ "vehicle": "blueboat_v2",
+ "vessel": "blueboat",
+ "wall_time_s": 21921.577
+}

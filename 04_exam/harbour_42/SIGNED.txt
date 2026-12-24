@@ -1,0 +1,4 @@
+HARBFORMAL CHAIN 42 REJUDGE SIGNED ce8b91647c68505a78675f3a5463fdfabcd48eadea6b32eba542519e6fb674bb e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+authorized by controller message 2026-12-23 (conditional signature)
+HARBFORMAL CHAIN 42 EXAM SIGNED ce8b91647c68505a78675f3a5463fdfabcd48eadea6b32eba542519e6fb674bb e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+authorized by controller message 2026-12-23 (conditional signature)

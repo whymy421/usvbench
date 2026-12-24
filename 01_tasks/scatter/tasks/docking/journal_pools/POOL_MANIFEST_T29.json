@@ -1,0 +1,93 @@
+{
+ "family": "docking",
+ "pools": {
+  "docking_blueboat_v2_g2_s41041_64x2__t29_top_speed_v1_ft1.json.xz": {
+   "berth_walls": true,
+   "bytes": 8544,
+   "eval_seed": 41041,
+   "geometry_tier": 2,
+   "grid": {
+    "episodes": 2,
+    "num_envs": 64
+   },
+   "keys_admitted": 0,
+   "keys_not_admitted": 128,
+   "keys_offered": 128,
+   "pool_digest": "9fd9b2e80b8378645c804a02d2af18c9e3574fd1e1e8776101cac836e13c394a",
+   "schema": "usvbench.docking.d7_pool/2",
+   "sha256": "534cb7840609f1506b608a66e1fdb952bfe3ec71c26b8925fe1f24ffb4064bca",
+   "vessel": "blueboat_v2"
+  },
+  "docking_blueboat_v2_g2_s41041_64x2__t29_top_speed_v1_ft2.json.xz": {
+   "berth_walls": true,
+   "bytes": 8544,
+   "eval_seed": 41041,
+   "geometry_tier": 2,
+   "grid": {
+    "episodes": 2,
+    "num_envs": 64
+   },
+   "keys_admitted": 0,
+   "keys_not_admitted": 128,
+   "keys_offered": 128,
+   "pool_digest": "9fd9b2e80b8378645c804a02d2af18c9e3574fd1e1e8776101cac836e13c394a",
+   "schema": "usvbench.docking.d7_pool/2",
+   "sha256": "d8d975a470e2ed5c0950aff5b03ddd6b9f092a9dd2579f167f854f8e897043c5",
+   "vessel": "blueboat_v2"
+  },
+  "docking_blueboat_v2_g2_s41041_64x2__t29_top_speed_v1_ft3.json.xz": {
+   "berth_walls": true,
+   "bytes": 8544,
+   "eval_seed": 41041,
+   "geometry_tier": 2,
+   "grid": {
+    "episodes": 2,
+    "num_envs": 64
+   },
+   "keys_admitted": 0,
+   "keys_not_admitted": 128,
+   "keys_offered": 128,
+   "pool_digest": "9fd9b2e80b8378645c804a02d2af18c9e3574fd1e1e8776101cac836e13c394a",
+   "schema": "usvbench.docking.d7_pool/2",
+   "sha256": "2ae74fb953ad242b55239ded0dd6031bcf4f2a3c209f814d7b75972b388fce64",
+   "vessel": "blueboat_v2"
+  },
+  "docking_blueboat_v2_g2_s41041_64x2__t29_top_speed_v1_ft4.json.xz": {
+   "berth_walls": true,
+   "bytes": 449904,
+   "eval_seed": 41041,
+   "geometry_tier": 2,
+   "grid": {
+    "episodes": 2,
+    "num_envs": 64
+   },
+   "keys_admitted": 67,
+   "keys_not_admitted": 61,
+   "keys_offered": 128,
+   "pool_digest": "fb2e80fa1c6f27ec249e93b46570a88f401995c6f37163a021693a6d8a85afa9",
+   "schema": "usvbench.docking.d7_pool/2",
+   "sha256": "3e8c3a74e5918f05db093ed7c3025f02b1499d78301a0fe8f5aa5868b22336c6",
+   "vessel": "blueboat_v2"
+  },
+  "docking_wamv_vrx_v2_opt1_g2_s41041_64x2__t29_top_speed_v1_ft1.json.xz": {
+   "berth_walls": true,
+   "bytes": 6084376,
+   "eval_seed": 41041,
+   "geometry_tier": 2,
+   "grid": {
+    "episodes": 2,
+    "num_envs": 64
+   },
+   "keys_admitted": 128,
+   "keys_not_admitted": 0,
+   "keys_offered": 128,
+   "pool_digest": "e0a3e0b3dbbf02af2e5958e7936a452bc0ed9b94993fed93ea99a63460e87a1f",
+   "schema": "usvbench.docking.d7_pool/2",
+   "sha256": "c942d64c4f05f2a011993116340eee12e2a403b9351369c8d03b5733ffc40381",
+   "vessel": "wamv_vrx_v2_opt1"
+  }
+ },
+ "rule": "T29 pools (dynamic.speed_basis=top_speed_v1, dynamic.first_tier=<k>); CONTEXT_R4 D16/D19",
+ "schema": "usvbench.docking.d7_pool_manifest/1",
+ "task": "docking"
+}

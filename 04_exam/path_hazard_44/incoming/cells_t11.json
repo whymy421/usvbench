@@ -1,0 +1,340 @@
+[
+ {
+  "cond": "calm",
+  "tokens": [],
+  "env": {}
+ },
+ {
+  "cond": "allsuites_no_intruder",
+  "tokens": [
+   "actuator.cap=D1",
+   "actuator.gain=D1",
+   "actuator.lag=D1",
+   "actuator.resistance=D1",
+   "current=D1",
+   "perception.bias=D1",
+   "perception.dropout=D1",
+   "perception.latency=D1",
+   "perception.noise=D1",
+   "waves=D1",
+   "wind=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actcap_D1",
+  "tokens": [
+   "actuator.cap=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actcap_D2",
+  "tokens": [
+   "actuator.cap=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actcap_D3",
+  "tokens": [
+   "actuator.cap=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actcap_D4",
+  "tokens": [
+   "actuator.cap=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actgain_D1",
+  "tokens": [
+   "actuator.gain=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actgain_D2",
+  "tokens": [
+   "actuator.gain=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actgain_D3",
+  "tokens": [
+   "actuator.gain=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actgain_D4",
+  "tokens": [
+   "actuator.gain=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actlag_D1",
+  "tokens": [
+   "actuator.lag=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actlag_D2",
+  "tokens": [
+   "actuator.lag=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actlag_D3",
+  "tokens": [
+   "actuator.lag=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actlag_D4",
+  "tokens": [
+   "actuator.lag=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actres_D1",
+  "tokens": [
+   "actuator.resistance=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actres_D2",
+  "tokens": [
+   "actuator.resistance=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actres_D3",
+  "tokens": [
+   "actuator.resistance=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "actres_D4",
+  "tokens": [
+   "actuator.resistance=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "cur_D1",
+  "tokens": [
+   "current=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "cur_D2",
+  "tokens": [
+   "current=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "cur_D3",
+  "tokens": [
+   "current=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "cur_D4",
+  "tokens": [
+   "current=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pbias_D1",
+  "tokens": [
+   "perception.bias=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pbias_D2",
+  "tokens": [
+   "perception.bias=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pbias_D3",
+  "tokens": [
+   "perception.bias=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pbias_D4",
+  "tokens": [
+   "perception.bias=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pdrop_D1",
+  "tokens": [
+   "perception.dropout=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pdrop_D2",
+  "tokens": [
+   "perception.dropout=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pdrop_D3",
+  "tokens": [
+   "perception.dropout=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pdrop_D4",
+  "tokens": [
+   "perception.dropout=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "plat_D1",
+  "tokens": [
+   "perception.latency=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "plat_D2",
+  "tokens": [
+   "perception.latency=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "plat_D3",
+  "tokens": [
+   "perception.latency=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "plat_D4",
+  "tokens": [
+   "perception.latency=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pnoise_D1",
+  "tokens": [
+   "perception.noise=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pnoise_D2",
+  "tokens": [
+   "perception.noise=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pnoise_D3",
+  "tokens": [
+   "perception.noise=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "pnoise_D4",
+  "tokens": [
+   "perception.noise=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "waves_D1",
+  "tokens": [
+   "waves=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "waves_D2",
+  "tokens": [
+   "waves=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "waves_D3",
+  "tokens": [
+   "waves=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "waves_D4",
+  "tokens": [
+   "waves=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "wind_D1",
+  "tokens": [
+   "wind=D1"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "wind_D2",
+  "tokens": [
+   "wind=D2"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "wind_D3",
+  "tokens": [
+   "wind=D3"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "wind_D4",
+  "tokens": [
+   "wind=D4"
+  ],
+  "env": {}
+ },
+ {
+  "cond": "cur_actcap_D2",
+  "tokens": [
+   "actuator.cap=D2",
+   "current=D2"
+  ],
+  "env": {}
+ }
+]

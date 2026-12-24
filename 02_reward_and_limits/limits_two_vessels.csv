@@ -1,0 +1,55 @@
+column,dose,bb_n_success,wamv_n_success,bb_fence,wamv_fence,bing_k,raw_k,wamv_k_v2,wamv_k_v1,flags
+calm,0,1118,1151,1.5808,1.9076,2.0,2.4134,2.5,2.5,
+waves,1,1118,1151,1.5781,1.9089,2.0,2.4193,2.5,2.5,
+waves,2,1118,1152,1.5817,1.9066,2.0,2.4109,2.5,2.5,
+waves,3,1092,1151,1.5807,1.9565,2.0,2.4754,2.5,2.5,
+waves,4,898,1111,1.5217,1.9865,2.0,2.6108,2.7,2.6,
+wind,1,1121,1152,1.5809,1.9234,2.0,2.4333,2.5,2.5,
+wind,2,1115,1118,1.5979,1.9415,2.0,2.4301,2.5,2.5,
+wind,3,1085,1022,1.6008,1.9900,2.0,2.4863,2.5,2.6,
+wind,4,1019,980,1.5773,2.2470,2.0,2.8493,2.9,2.9,
+current,1,1006,1091,1.6084,1.9576,2.0,2.4342,2.5,2.5,
+current,2,1004,987,1.7409,2.1543,2.0,2.4750,2.5,2.8,
+current,3,839,607,2.5170,2.7357,2.7,2.9346,3.0,3.5,
+current,4,575,330,3.4641,5.4687,3.0,4.7361,4.8,7.0,
+actuator.cap,1,1116,1152,1.6506,1.9417,2.0,2.3527,2.5,2.5,raised by floor / lower dose
+actuator.cap,2,1119,1152,1.8231,2.0586,2.0,2.2584,2.5,2.7,raised by floor / lower dose
+actuator.cap,3,1128,1151,2.2876,2.5648,2.5,2.8029,2.9,3.3,
+actuator.cap,4,1105,1131,3.7191,4.0100,3.0,3.2347,3.3,5.1,
+actuator.gain,1,1110,1152,1.6027,1.9250,2.0,2.4022,2.5,2.5,
+actuator.gain,2,1120,1143,1.6359,1.9877,2.0,2.4300,2.5,2.6,
+actuator.gain,3,1109,1111,1.7499,2.1927,2.0,2.5061,2.6,2.8,
+actuator.gain,4,1091,1025,2.1845,3.0168,2.6,3.5906,3.6,3.9,
+actuator.lag,1,1113,1152,1.5934,1.9118,2.0,2.3996,2.5,2.5,raised by floor / lower dose
+actuator.lag,2,1107,1152,1.6141,1.9197,2.0,2.3786,2.5,2.5,raised by floor / lower dose
+actuator.lag,3,1037,1152,1.6909,1.9252,2.0,2.2770,2.5,2.5,raised by floor / lower dose
+actuator.lag,4,986,1150,1.8605,1.9323,2.0,2.0772,2.5,2.5,raised by floor / lower dose
+actuator.resistance,1,1123,1150,1.6587,2.0126,2.0,2.4268,2.5,2.6,
+actuator.resistance,2,1124,1151,1.7477,2.1529,2.0,2.4637,2.5,2.8,
+actuator.resistance,3,1126,1150,1.9424,2.3986,2.2,2.7167,2.8,3.1,
+actuator.resistance,4,1136,1152,2.3215,2.8474,2.6,3.1889,3.2,3.7,
+perception.noise,1,1115,1151,1.5456,1.8763,2.0,2.4279,2.5,2.5,
+perception.noise,2,1084,1146,1.4231,1.7389,2.0,2.4439,2.5,2.5,
+perception.noise,3,972,1136,1.6228,1.5576,2.0,1.9196,2.5,2.5,BlueBoat fence above WAM-V; raised by floor / lower dose
+perception.noise,4,819,1000,2.0930,1.5939,2.0,1.5231,2.5,2.5,BlueBoat fence above WAM-V; raised by floor / lower dose
+perception.bias,1,1105,1151,1.5911,1.9118,2.0,2.4030,2.5,2.5,
+perception.bias,2,1117,1151,1.5926,1.9090,2.0,2.3973,2.5,2.5,raised by floor / lower dose
+perception.bias,3,1068,1150,1.5855,1.9122,2.0,2.4120,2.5,2.5,
+perception.bias,4,1045,1151,1.5835,1.9255,2.0,2.4320,2.5,2.5,
+perception.latency,1,1055,1151,1.5820,1.9142,2.0,2.4200,2.5,2.5,
+perception.latency,2,977,1150,1.6462,1.9178,2.0,2.3299,2.5,2.5,raised by floor / lower dose
+perception.latency,3,703,1141,1.9769,1.9256,2.0,1.9481,2.5,2.5,BlueBoat fence above WAM-V; raised by floor / lower dose
+perception.latency,4,471,1098,2.6521,2.0020,2.1,1.5852,2.5,2.6,BlueBoat fence above WAM-V; raised by floor / lower dose
+perception.dropout,1,1118,1152,1.5885,1.9105,2.0,2.4055,2.5,2.5,
+perception.dropout,2,1120,1151,1.5875,1.9071,2.0,2.4027,2.5,2.5,
+perception.dropout,3,1086,1151,1.5839,1.9110,2.0,2.4131,2.5,2.5,
+perception.dropout,4,940,1149,1.5486,1.9144,2.0,2.4724,2.5,2.5,
+dynamic,1,0,0,nan,nan,2.0,nan,2.5,2.5,no data: WAM-V calm / previous dose
+dynamic,2,0,0,nan,nan,2.0,nan,2.5,2.5,no data: WAM-V calm / previous dose
+dynamic,3,118,106,1.4974,1.7811,2.0,2.3789,2.5,2.5,few successes; raised by floor / lower dose
+dynamic,4,68,73,1.4310,1.1729,2.0,1.6392,2.5,2.5,few successes; BlueBoat fence above WAM-V; raised by floor / lower dose
+appearing,1,774,806,1.6209,2.1035,2.0,2.5956,2.6,2.7,
+appearing,2,789,766,1.6480,2.2340,2.0,2.7112,2.8,2.9,
+appearing,3,681,444,1.7666,1.9524,2.1,2.3209,2.8,2.9,raised by floor / lower dose
+appearing,4,487,344,1.9459,1.9361,2.1,2.0893,2.8,2.9,BlueBoat fence above WAM-V; raised by floor / lower dose
+allsuites,1,957,1031,1.8755,2.1650,2.0,2.3086,2.5,2.8,raised by floor / lower dose

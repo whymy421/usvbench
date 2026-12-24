@@ -1,0 +1,65 @@
+﻿scope,boat,ctrl,k,n,success_pct,danger_pct,on_time_pct,no_data,no_data_pct
+all,bb,mppi,2.0,38501,82.7,6.0,69.7,0,0.0
+all,bb,mppi,bing,38501,87.0,6.3,71.9,0,0.0
+all,bb,pid,2.0,38501,75.8,19.1,68.7,0,0.0
+all,bb,pid,bing,38501,78.9,19.2,69.8,0,0.0
+all,wamv,mppi,2.0,38715,82.2,6.1,64.0,0,0.0
+all,wamv,mppi,bing,38715,88.0,6.5,65.9,0,0.0
+all,wamv,pid,2.0,38523,86.7,9.3,84.0,0,0.0
+all,wamv,pid,bing,38523,89.9,9.4,85.0,0,0.0
+"all, no fortress",bb,mppi,2.0,35559,86.1,5.9,72.0,0,0.0
+"all, no fortress",bb,mppi,bing,35559,88.3,6.1,72.0,0,0.0
+"all, no fortress",bb,pid,2.0,35559,77.9,18.0,70.3,0,0.0
+"all, no fortress",bb,pid,bing,35559,80.0,18.0,70.3,0,0.0
+"all, no fortress",wamv,mppi,2.0,35772,85.2,5.9,65.5,0,0.0
+"all, no fortress",wamv,mppi,bing,35772,89.3,6.1,65.5,0,0.0
+"all, no fortress",wamv,pid,2.0,35580,87.8,9.2,84.9,0,0.0
+"all, no fortress",wamv,pid,bing,35580,90.1,9.3,84.9,0,0.0
+no pressure cells,bb,mppi,2.0,36517,85.5,3.4,72.4,0,0.0
+no pressure cells,bb,mppi,bing,36517,89.7,3.5,74.8,0,0.0
+no pressure cells,bb,pid,2.0,36517,78.4,16.4,71.6,0,0.0
+no pressure cells,bb,pid,bing,36517,81.5,16.5,72.7,0,0.0
+no pressure cells,wamv,mppi,2.0,36731,85.6,3.5,67.3,0,0.0
+no pressure cells,wamv,mppi,bing,36731,91.7,3.7,69.3,0,0.0
+no pressure cells,wamv,pid,2.0,36539,90.6,5.9,87.9,0,0.0
+no pressure cells,wamv,pid,bing,36539,93.6,6.0,88.9,0,0.0
+"no pressure cells, no fortress",bb,mppi,2.0,33639,89.3,3.2,75.0,0,0.0
+"no pressure cells, no fortress",bb,mppi,bing,33639,91.2,3.2,75.0,0,0.0
+"no pressure cells, no fortress",bb,pid,2.0,33639,80.8,15.2,73.3,0,0.0
+"no pressure cells, no fortress",bb,pid,bing,33639,82.7,15.2,73.3,0,0.0
+"no pressure cells, no fortress",wamv,mppi,2.0,33852,88.9,3.1,69.1,0,0.0
+"no pressure cells, no fortress",wamv,mppi,bing,33852,93.1,3.1,69.1,0,0.0
+"no pressure cells, no fortress",wamv,pid,2.0,33660,91.9,5.7,88.9,0,0.0
+"no pressure cells, no fortress",wamv,pid,bing,33660,93.9,5.7,88.9,0,0.0
+all,bb,mppi,2.5,38501,85.6,6.2,71.0,0,0.0
+all,bb,pid,2.5,38501,77.4,19.2,69.2,0,0.0
+all,wamv,mppi,2.5,38715,86.4,6.3,65.2,0,0.0
+all,wamv,pid,2.5,38523,88.9,9.4,84.3,0,0.0
+"all, no fortress",bb,mppi,2.5,35559,87.9,6.1,72.0,0,0.0
+"all, no fortress",bb,pid,2.5,35559,79.1,18.1,70.3,0,0.0
+"all, no fortress",wamv,mppi,2.5,35772,88.5,6.0,65.5,0,0.0
+"all, no fortress",wamv,pid,2.5,35580,89.9,9.4,84.9,0,0.0
+no pressure cells,bb,mppi,2.5,36517,88.5,3.5,73.8,0,0.0
+no pressure cells,bb,pid,2.5,36517,79.9,16.5,72.1,0,0.0
+no pressure cells,wamv,mppi,2.5,36731,90.0,3.6,68.5,0,0.0
+no pressure cells,wamv,pid,2.5,36539,92.8,6.1,88.1,0,0.0
+"no pressure cells, no fortress",bb,mppi,2.5,33639,90.9,3.3,75.0,0,0.0
+"no pressure cells, no fortress",bb,pid,2.5,33639,81.8,15.3,73.3,0,0.0
+"no pressure cells, no fortress",wamv,mppi,2.5,33852,92.4,3.1,69.1,0,0.0
+"no pressure cells, no fortress",wamv,pid,2.5,33660,94.0,5.8,88.9,0,0.0
+all,bb,mppi,3.0,38501,87.6,6.4,71.7,0,0.0
+all,bb,pid,3.0,38501,78.7,19.3,69.6,0,0.0
+all,wamv,mppi,3.0,38715,88.2,6.5,65.7,0,0.0
+all,wamv,pid,3.0,38523,89.4,9.5,84.6,0,0.0
+"all, no fortress",bb,mppi,3.0,35559,89.3,6.2,72.0,0,0.0
+"all, no fortress",bb,pid,3.0,35559,80.2,18.2,70.3,0,0.0
+"all, no fortress",wamv,mppi,3.0,35772,89.9,6.1,65.5,0,0.0
+"all, no fortress",wamv,pid,3.0,35580,90.1,9.4,84.9,0,0.0
+no pressure cells,bb,mppi,3.0,36517,90.3,3.6,74.5,0,0.0
+no pressure cells,bb,pid,3.0,36517,81.3,16.6,72.4,0,0.0
+no pressure cells,wamv,mppi,3.0,36731,91.9,3.7,69.1,0,0.0
+no pressure cells,wamv,pid,3.0,36539,93.1,6.1,88.4,0,0.0
+"no pressure cells, no fortress",bb,mppi,3.0,33639,92.2,3.3,75.0,0,0.0
+"no pressure cells, no fortress",bb,pid,3.0,33639,83.0,15.3,73.3,0,0.0
+"no pressure cells, no fortress",wamv,mppi,3.0,33852,93.8,3.2,69.1,0,0.0
+"no pressure cells, no fortress",wamv,pid,3.0,33660,94.0,5.8,88.9,0,0.0

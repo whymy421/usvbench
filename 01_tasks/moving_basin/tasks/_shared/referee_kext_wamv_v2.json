@@ -1,0 +1,139 @@
+{
+  "schema": "usvbench-referee-vnext-kext/1",
+  "name": "WAM-V per-vessel extreme table v2 (same proportion as BlueBoat, cell by cell)",
+  "note": "WAM-V only: per suite x dose k = bing k x (WAM-V Tukey fence / BlueBoat Tukey fence), fences = Q3 + 1.5 IQR of PID+MPPI pooled success time ratios (time - dwell) / direct_run on the 9 regular tasks (not rounded), ceil 0.1, non-decreasing in dose, floor = WAM-V calm, not clamped; allsuites by the same formula; a cell without data (dynamic D1 / D2) = WAM-V calm; fortress copied from bing; k_standard 1.5 unchanged. Data: KREFIT d01_episodes.csv.gz sha256 fab69ef6a11b465d27de97a17c555eb1b7276f7ffc4e677b5d984e64d2897c9e (not the fm_new extract bing used; the 50 released waves_D4 episodes are NOT removed here, no list on this PC). Source: build_wamv_kext_v2.py sha256 cda20894da4ab261ef534d3ff0fa5f8dcdd56521a5efe9b8a36697ab4abc929a, build_wamv_kext.py sha256 7785cdbfc04e8a05e3c21dbe7c51743cc2bacf14c07cfc7b47eb0b5c955f49de",
+  "status": "WAM-V only, owner decision 2026-12-21; replaces referee_kext_wamv_v1 (kept)",
+  "rule": "WAM-V only: per suite x dose k = bing k x (WAM-V Tukey fence / BlueBoat Tukey fence), fences = Q3 + 1.5 IQR of PID+MPPI pooled success time ratios (time - dwell) / direct_run on the 9 regular tasks (not rounded), ceil 0.1, non-decreasing in dose, floor = WAM-V calm, not clamped; allsuites by the same formula; a cell without data (dynamic D1 / D2) = WAM-V calm; fortress copied from bing; k_standard 1.5 unchanged",
+  "source": "WAM-V only: per suite x dose k = bing k x (WAM-V Tukey fence / BlueBoat Tukey fence), fences = Q3 + 1.5 IQR of PID+MPPI pooled success time ratios (time - dwell) / direct_run on the 9 regular tasks (not rounded), ceil 0.1, non-decreasing in dose, floor = WAM-V calm, not clamped; allsuites by the same formula; a cell without data (dynamic D1 / D2) = WAM-V calm; fortress copied from bing; k_standard 1.5 unchanged. Data: KREFIT d01_episodes.csv.gz sha256 fab69ef6a11b465d27de97a17c555eb1b7276f7ffc4e677b5d984e64d2897c9e (not the fm_new extract bing used; the 50 released waves_D4 episodes are NOT removed here, no list on this PC). Source: build_wamv_kext_v2.py sha256 cda20894da4ab261ef534d3ff0fa5f8dcdd56521a5efe9b8a36697ab4abc929a, build_wamv_kext.py sha256 7785cdbfc04e8a05e3c21dbe7c51743cc2bacf14c07cfc7b47eb0b5c955f49de",
+  "k_standard": 1.5,
+  "k_standard_fortress": 3.6,
+  "fortress_extreme_note": "\u5821\u5792\u53e6\u5b9a: v2 value 3.9 copied unchanged (v2 note: max of the per-vessel MPPI calm Tukey fences on D01 fortress (bb 3.845 (64 successes), wamv 3.633 (63 successes)) rounded up to 0.1; single overall value (owner 2026-12-09); v1 5.4 only as a labelled comparison)",
+  "k_extreme_fortress_calm": 3.9,
+  "k_extreme": {
+    "calm": {
+      "0": 2.5
+    },
+    "waves": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.7
+    },
+    "wind": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.9
+    },
+    "current": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 3.0,
+      "4": 4.8
+    },
+    "actuator.cap": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.9,
+      "4": 3.3
+    },
+    "actuator.gain": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.6,
+      "4": 3.6
+    },
+    "actuator.lag": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.5
+    },
+    "actuator.resistance": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.8,
+      "4": 3.2
+    },
+    "perception.noise": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.5
+    },
+    "perception.bias": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.5
+    },
+    "perception.latency": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.5
+    },
+    "perception.dropout": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.5
+    },
+    "dynamic": {
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5,
+      "4": 2.5
+    },
+    "appearing": {
+      "1": 2.6,
+      "2": 2.8,
+      "3": 2.8,
+      "4": 2.8
+    }
+  },
+  "k_extreme_named_combinations": {
+    "allsuites": 2.5
+  },
+  "not_refit_no_d01_data": [],
+  "named_combination_components": {
+    "allsuites": [
+      "actuator.cap_D1",
+      "actuator.gain_D1",
+      "actuator.lag_D1",
+      "actuator.resistance_D1",
+      "current_D1",
+      "perception.bias_D1",
+      "perception.dropout_D1",
+      "perception.latency_D1",
+      "perception.noise_D1",
+      "waves_D1",
+      "wind_D1"
+    ]
+  },
+  "named_combination_rule": "an episode whose recorded referee_vnext.components, sorted, equal a list in named_combination_components gets that name in k_extreme(combinations=...): its k is max(component values, calm, named value[, fortress]); the allsuites value follows the rule above",
+  "vessel": "wamv",
+  "bing_parent_sha256": "2397dd92547b63967a5e48c91682e87351aee39e6ff08e742bb437e34ae99a5a",
+  "replaces_sha256": "cfe64e8117511c9f5f64586168f1d936460c4c9e5a3b5e5df318d9334cb423fa",
+  "flagged_cells": {
+    "actuator.cap_D1": "raised by floor / lower dose",
+    "actuator.cap_D2": "raised by floor / lower dose",
+    "actuator.lag_D1": "raised by floor / lower dose",
+    "actuator.lag_D2": "raised by floor / lower dose",
+    "actuator.lag_D3": "raised by floor / lower dose",
+    "actuator.lag_D4": "raised by floor / lower dose",
+    "perception.noise_D3": "BlueBoat fence above WAM-V; raised by floor / lower dose",
+    "perception.noise_D4": "BlueBoat fence above WAM-V; raised by floor / lower dose",
+    "perception.bias_D2": "raised by floor / lower dose",
+    "perception.latency_D2": "raised by floor / lower dose",
+    "perception.latency_D3": "BlueBoat fence above WAM-V; raised by floor / lower dose",
+    "perception.latency_D4": "BlueBoat fence above WAM-V; raised by floor / lower dose",
+    "dynamic_D1": "no data: WAM-V calm / previous dose",
+    "dynamic_D2": "no data: WAM-V calm / previous dose",
+    "dynamic_D3": "few successes; raised by floor / lower dose",
+    "dynamic_D4": "few successes; BlueBoat fence above WAM-V; raised by floor / lower dose",
+    "appearing_D3": "raised by floor / lower dose",
+    "appearing_D4": "BlueBoat fence above WAM-V; raised by floor / lower dose",
+    "allsuites_D1": "raised by floor / lower dose"
+  }
+}

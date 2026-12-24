@@ -1,0 +1,5 @@
+﻿2026-12-24，总管有条件签字
+HARBFORMAL4080 CHAIN 43 GATE SIGNED d651428975e18165adcfc9b1c22cb100a090de10f453bcfad5d1a2242a2ab2e5 e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+HARBFORMAL4080 CHAIN 43 EXAM SIGNED d651428975e18165adcfc9b1c22cb100a090de10f453bcfad5d1a2242a2ab2e5 e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+条件：23 项测试、核包、冒烟都过，才写及格关那行；及格关过了，才写正式考那行。哪步不过停下报总管。
+42 的包重出，这个签字作废。42 考完判完才开，今晚 22:45 前后。

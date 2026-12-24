@@ -1,0 +1,13 @@
+﻿condition,controller,tasks,episodes,released,success_all,dangerous_all,success_all_pct,dangerous_all_pct,success_released,dangerous_released,success_released_pct,dangerous_released_pct,not_released,success_not_released,dangerous_not_released,why_not_released
+app_D1,pid,7,448,439,430,18,95.9821,4.0179,421,18,95.8998,4.1002,9,9,0,2 6; twin_ends_before_conflict 3
+app_D1,mppi,7,448,440,376,0,83.9286,0.0,368,0,83.6364,0.0,8,8,0,2 8
+app_D2,pid,7,448,439,379,69,84.5982,15.4018,370,69,84.2825,15.7175,9,9,0,2 7; twin_ends_before_conflict 2
+app_D2,mppi,7,448,443,387,0,86.3839,0.0,382,0,86.2302,0.0,5,5,0,2 5
+app_D3,pid,7,448,442,67,381,14.9554,85.0446,61,381,13.8009,86.1991,6,6,0,2 5; twin_ends_before_conflict 1
+app_D3,mppi,7,448,441,377,0,84.1518,0.0,370,0,83.9002,0.0,7,7,0,2 7
+app_D4,pid,7,448,442,13,435,2.9018,97.0982,7,435,1.5837,98.4163,6,6,0,2 5; twin_ends_before_conflict 1
+app_D4,mppi,7,448,442,331,67,73.8839,14.9554,325,67,73.5294,15.1584,6,6,0,2 6
+dyn_D3,pid,6,384,378,75,309,19.5312,80.4688,69,309,18.254,81.746,6,6,0,2 4; twin_ends_before_conflict 2
+dyn_D3,mppi,6,384,383,31,353,8.0729,91.9271,30,353,7.8329,92.1671,1,1,0,2 1
+dyn_D4,pid,6,384,380,68,316,17.7083,82.2917,64,316,16.8421,83.1579,4,4,0,2 2; twin_ends_before_conflict 2
+dyn_D4,mppi,6,384,384,5,379,1.3021,98.6979,5,379,1.3021,98.6979,0,0,0,

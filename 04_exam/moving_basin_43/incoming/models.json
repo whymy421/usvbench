@@ -1,0 +1,52 @@
+{
+ "calm_only": false,
+ "model": {
+  "checkpoint": "skrl/ppo_moving_basin_blueboat_s43_mixture/checkpoints/agent_6400.pt",
+  "checkpoint_sha256": "4d1ee479d010af30acf3f346cb1de7fec88fc7d1712a09b2df5cc2409588aa16",
+  "code": "MW43M2",
+  "ref_cert": "MWN-BB-43M2x2_p040.json",
+  "ref_cert_sha256": "52c489e5324ae7308d9c0a16465d0a4f2723021611c0775282e1429ef2756234",
+  "run": "MWN-BB-43M2x2",
+  "seed": 43,
+  "selected": "p040 agent_6400 (calm 11002 on the rental: 60 reached / 46 on time / 4 crashes of 64)",
+  "training_record_sha256": "acc4c8a03745721b41cce22ede296cf8fb60b67fa0c5c2820c95b6bdfd9a4ba8"
+ },
+ "n_cells": 55,
+ "recheck_seed_files": [
+  "moving_basin__blueboat_v2__seed11002__mb2.json.gz"
+ ],
+ "sheet": "RUN20261218-08",
+ "signed": "<LOCAL>/exam08_20261218\\SIGNED.txt",
+ "tag": "exam08mw",
+ "task": {
+  "env": {
+   "USVBENCH_MOVING_BASIN_VERSION": "2",
+   "USVBENCH_REFEREE": "vnext",
+   "USVBENCH_SA_RULE": "state_anchored_v4"
+  },
+  "flags": [
+   "--a11-obs-clock",
+   "on",
+   "--a11-decision-hz",
+   "10",
+   "--a11-kext-table",
+   "bing"
+  ],
+  "kext_sha256": "2397dd92547b63967a5e48c91682e87351aee39e6ff08e742bb437e34ae99a5a",
+  "limit_s": 7200,
+  "name": "moving_basin",
+  "pool_sha": {
+   "moving_basin__blueboat_v2__s41041.json.xz": "9ac9f2add9d07bcc013c50d23b82688839551d88c0c035f3f35d15e536c19333",
+   "moving_basin__blueboat_v2__seed11001__mb2.json.gz": "e4c2e541b15b0ce61c3ffd55e9c47119e65514f31021f572f60bb18e424ce5c6",
+   "moving_basin__blueboat_v2__seed11002__mb2.json.gz": "de372f8c1dc9661ede0227c8f9e981d26251a44eaa28bef5fbd10fb0e280957a",
+   "moving_basin__blueboat_v2__seed41041__mb2.json.gz": "52df6154aa9fd6f67542c4c81da0bc130bce7a66c4bc69b2ee3232a7b184d210",
+   "moving_basin__wamv_vrx_v2_opt1__seed41041__mb2.json.gz": "6d1591938ef51d5b55b5e4ce79b87c89e6cf1efa7bc5ac9c3b25a70c0db30d6e"
+  },
+  "training_tree_id": "1d0c6e330cf572be0a4142ad7ec2b12bde0f9a3914af985df68da5841c8372ca",
+  "tree_id": "e0bc76b29f3b2cdf2fa32556e36368e72e63cb4a4affdd28c269c653e0fdfd16"
+ },
+ "trees": {
+  "exam": "<LOCAL>/exam08_20261218\\trees\\mw_exam",
+  "train": "<LOCAL>/exam08_20261218\\trees\\mw_train"
+ }
+}

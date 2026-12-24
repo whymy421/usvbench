@@ -1,0 +1,842 @@
+{
+ "admission": "per_level",
+ "ladder_version": "owner_4level_v2_20261126",
+ "moving_basin_version": 2,
+ "not_applicable_rule": "A10 per-level admission (controller decision 2026-11-26): a moving-basin-v2 key keeps every level it admits; at a level it does not admit the episode is NOT APPLICABLE: the vectorised env still steps the row as the D16 row (no intruder, the native movers held at their time-zero positions), its record is labelled not applicable (D7 stamp payload.not_admitted.not_applicable; certificate record moving_basin_v2_level.applicable false, referee_vnext verdict null), the certificate counts it per cell (dynamic_hazards_header.moving_basin_v2.cell) and it is excluded from every success-rate denominator; it is never scored as that level",
+ "pool_schema": "usvbench.f1.d7_pool/2",
+ "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+ "ruler": "owner_4level_admission_capped_v2",
+ "schema": "usvbench.g77.d7_pool_manifest_moving_basin2/2",
+ "seeds": {
+  "11001": {
+   "grid": {
+    "episodes": [
+     0,
+     1
+    ],
+    "num_envs": 64,
+    "seed": 11001,
+    "tier": 2
+   },
+   "pools": {
+    "moving_basin__wamv_vrx_v2_opt1__seed11001__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 13724064,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__wamv_vrx_v2_opt1__seed11001__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 123,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       10,
+       0
+      ],
+      [
+       4,
+       13,
+       1
+      ],
+      [
+       4,
+       22,
+       1
+      ],
+      [
+       4,
+       40,
+       0
+      ],
+      [
+       4,
+       56,
+       1
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.1785187753387896,
+       0.206135725994505,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       123,
+       5
+      ]
+     ],
+     "pool_digest": "4d87b54d37ed8737660ceb724aa87b9336e52fedbdfeb9efa55148517f8239b8",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       5
+      ]
+     ],
+     "sha256": "007afc72deb4804f35af580f96c370ac3ba7622025171e59c32ef202e6de3991",
+     "top_primary_rejection_reasons": []
+    }
+   }
+  },
+  "11002": {
+   "grid": {
+    "episodes": [
+     0,
+     1
+    ],
+    "num_envs": 64,
+    "seed": 11002,
+    "tier": 2
+   },
+   "pools": {
+    "moving_basin__blueboat_v2__seed11002__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 3815326,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__blueboat_v2__seed11002__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 120,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       4,
+       9,
+       0
+      ],
+      [
+       4,
+       25,
+       1
+      ],
+      [
+       4,
+       28,
+       1
+      ],
+      [
+       4,
+       45,
+       1
+      ],
+      [
+       4,
+       50,
+       0
+      ],
+      [
+       4,
+       52,
+       1
+      ],
+      [
+       4,
+       59,
+       0
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.17851877533878963,
+       0.20613572599450503,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       120,
+       8
+      ]
+     ],
+     "pool_digest": "2390f284868fad54a67ac8e57ced4d52537468937320c7457255a5a418b782aa",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       8
+      ]
+     ],
+     "sha256": "de372f8c1dc9661ede0227c8f9e981d26251a44eaa28bef5fbd10fb0e280957a",
+     "top_primary_rejection_reasons": []
+    },
+    "moving_basin__wamv_vrx_v2_opt1__seed11002__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 13711022,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__wamv_vrx_v2_opt1__seed11002__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 122,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       14,
+       0
+      ],
+      [
+       4,
+       14,
+       1
+      ],
+      [
+       4,
+       17,
+       0
+      ],
+      [
+       4,
+       28,
+       1
+      ],
+      [
+       4,
+       47,
+       1
+      ],
+      [
+       4,
+       63,
+       0
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.1785187753387896,
+       0.206135725994505,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       122,
+       6
+      ]
+     ],
+     "pool_digest": "3d64392c83440f491d267467daf87459053ab10063e4479e71d6675b91df7512",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       6
+      ]
+     ],
+     "sha256": "3ee25219d37ad044b6a295f7042bd39f0c26bc7779547a9a9061ad0cbace62bb",
+     "top_primary_rejection_reasons": []
+    }
+   }
+  },
+  "41041": {
+   "grid": {
+    "episodes": [
+     0,
+     1
+    ],
+    "num_envs": 64,
+    "seed": 41041,
+    "tier": 2
+   },
+   "pools": {
+    "moving_basin__blueboat_v2__seed41041__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 3870759,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__blueboat_v2__seed41041__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 120,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       6,
+       0
+      ],
+      [
+       4,
+       10,
+       0
+      ],
+      [
+       4,
+       15,
+       1
+      ],
+      [
+       4,
+       26,
+       1
+      ],
+      [
+       4,
+       34,
+       0
+      ],
+      [
+       4,
+       42,
+       1
+      ],
+      [
+       4,
+       52,
+       0
+      ],
+      [
+       4,
+       63,
+       1
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.17851877533878963,
+       0.20613572599450503,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       120,
+       8
+      ]
+     ],
+     "pool_digest": "f24fdacd88d2ab9d4af4e1078632d7b88d98b793f69d4befcfb605b086bb4cb3",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       8
+      ]
+     ],
+     "sha256": "52df6154aa9fd6f67542c4c81da0bc130bce7a66c4bc69b2ee3232a7b184d210",
+     "top_primary_rejection_reasons": []
+    },
+    "moving_basin__wamv_vrx_v2_opt1__seed41041__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 13746488,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__wamv_vrx_v2_opt1__seed41041__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 120,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       24,
+       0
+      ],
+      [
+       4,
+       25,
+       1
+      ],
+      [
+       4,
+       26,
+       1
+      ],
+      [
+       4,
+       28,
+       0
+      ],
+      [
+       4,
+       41,
+       1
+      ],
+      [
+       4,
+       50,
+       0
+      ],
+      [
+       4,
+       54,
+       1
+      ],
+      [
+       4,
+       60,
+       1
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.1785187753387896,
+       0.206135725994505,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       120,
+       8
+      ]
+     ],
+     "pool_digest": "69c6b62f019e71fe719942738c40a07a0e746cbd5dd8266f4c55784153b1cebd",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       8
+      ]
+     ],
+     "sha256": "6d1591938ef51d5b55b5e4ce79b87c89e6cf1efa7bc5ac9c3b25a70c0db30d6e",
+     "top_primary_rejection_reasons": []
+    }
+   }
+  },
+  "42": {
+   "grid": {
+    "episodes": [
+     0,
+     1
+    ],
+    "num_envs": 64,
+    "seed": 42,
+    "tier": 2
+   },
+   "pools": {
+    "moving_basin__blueboat_v2__seed42__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 3774862,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__blueboat_v2__seed42__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 116,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       4,
+       0
+      ],
+      [
+       4,
+       5,
+       0
+      ],
+      [
+       4,
+       6,
+       0
+      ],
+      [
+       4,
+       15,
+       0
+      ],
+      [
+       4,
+       32,
+       1
+      ],
+      [
+       4,
+       36,
+       0
+      ],
+      [
+       4,
+       36,
+       1
+      ],
+      [
+       4,
+       39,
+       0
+      ],
+      [
+       4,
+       49,
+       0
+      ],
+      [
+       4,
+       52,
+       1
+      ],
+      [
+       4,
+       53,
+       0
+      ],
+      [
+       4,
+       60,
+       1
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.17851877533878963,
+       0.20613572599450503,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       116,
+       12
+      ]
+     ],
+     "pool_digest": "83acb4dca43d4ba842967ca87e9a49e0215cbf24d7e25382d85d613cf5dd2778",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       12
+      ]
+     ],
+     "sha256": "9138b9d8b8fac31e82b209d5e7a97ac635b1942f258b9f3f0787fd440eb47956",
+     "top_primary_rejection_reasons": []
+    },
+    "moving_basin__wamv_vrx_v2_opt1__seed42__mb2.json.gz": {
+     "admission": "per_level",
+     "bytes": 13761186,
+     "envs_with_admitted_episode": 64,
+     "file": "moving_basin__wamv_vrx_v2_opt1__seed42__mb2.json.gz",
+     "keys_admitted": 128,
+     "keys_admitted_every_level": 123,
+     "keys_not_admitted": 0,
+     "keys_offered": 128,
+     "level_not_applicable": [
+      [
+       4,
+       17,
+       0
+      ],
+      [
+       4,
+       19,
+       1
+      ],
+      [
+       4,
+       32,
+       1
+      ],
+      [
+       4,
+       34,
+       1
+      ],
+      [
+       4,
+       36,
+       1
+      ]
+     ],
+     "level_not_applicable_fields": [
+      "dose",
+      "env",
+      "episode"
+     ],
+     "moving_basin_v2": {
+      "admission": "per_level",
+      "ladder_mu": [
+       0.08,
+       0.1785187753387896,
+       0.206135725994505,
+       0.2380250337850528,
+       0.3198461391486648
+      ],
+      "ladder_version": "owner_4level_v2_20261126",
+      "moving_basin_version": 2,
+      "rule": "moving_basin_v2_rows_disc_native_moving/ladder2",
+      "ruler": "owner_4level_admission_capped_v2",
+      "tier": 2
+     },
+     "per_dose_count_fields": [
+      "offered",
+      "admitted",
+      "not_admitted"
+     ],
+     "per_dose_counts": [
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       128,
+       0
+      ],
+      [
+       128,
+       123,
+       5
+      ]
+     ],
+     "pool_digest": "d4c1d7605a2ed47f50a14f1bee9c0fd2a0b8874bda44f4d9280f78d8ec75dea7",
+     "rejections": [
+      [
+       4,
+       "no_witness_in_frozen_search",
+       5
+      ]
+     ],
+     "sha256": "6deaccb6642d92a2c16ae2d87c150d9f1f34e9177b2e96e8f2f06feb2b723b1b",
+     "top_primary_rejection_reasons": []
+    }
+   }
+  }
+ }
+}

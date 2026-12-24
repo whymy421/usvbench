@@ -1,0 +1,32 @@
+{
+ "schema": "usvbench.harbour_formal_chains/1",
+ "decided": "controller, 2026-12-23: two chains of one training seed each; docking 43 = the new one, only if seed 11004 was never used",
+ "chains": {
+  "43": {
+   "reach": {"run": "RE-BB-43M2", "training_seed": 43, "timestep": 32000, "checkpoint": "chains/RE-BB-43M2/skrl/ppo_reach_blueboat_s43_mixture/checkpoints/agent_32000.pt",
+    "checkpoint_sha256": "761066a9559ca1f75cdcbdb4ad89d17ffefb7a21eb219265f2130c918559f145",
+    "training_record": "chains/RE-BB-43M2/training_record.json", "training_record_sha256": "0ebd93929e1c3a1b084773d06085a39f6697c8bb59c3d3e2b1cf8d69734c0a6d",
+    "ppo_fix_sha256": "e61ce1dc8e5561467c983b29361f14df2ede70da241e65f05c2190b7439708e4"},
+   "scatter": {"run": "SC-BB-43M2", "training_seed": 43, "timestep": 25600, "checkpoint": "chains/SC-BB-43M2/skrl/ppo_scatter_blueboat_s43_mixture/checkpoints/agent_25600.pt",
+    "checkpoint_sha256": "b313241aea5fc0a678a2d3c90e324819cce0e4a5b190f28efbc56ca350a8b603",
+    "training_record": "chains/SC-BB-43M2/training_record.json", "training_record_sha256": "a360e9e0f95673c6d1012f01554ffb1706253621af815801c1cf234e70158baa",
+    "ppo_fix_sha256": "c72edbb5ab0032825d0c1bd26c0908b1bd89240f31c3761eee34c75b2a886e6f"},
+   "docking": {"run": "DK43S", "training_seed": 43, "timestep": 24000, "checkpoint": "chains/DK43S/skrl/ppo_docking_blueboat_s43_mixture/checkpoints/agent_24000.pt",
+    "checkpoint_sha256": "b1b65f834db9522cf7f5b93c613a66c51fe5a00d0b9e430173c77debfd92d8a4",
+    "training_record": "chains/DK43S/training_record.json", "training_record_sha256": "59633de6b543181e7cd264d38567419fd721659e72d056e8dd6f1e937d636b2b",
+    "ppo_fix_sha256": "6c8e2ae4d4b9624b038965ff36aca11dc8c7fa898b85eecbabe154b477a3dec2"}},
+  "42": {
+   "reach": {"run": "RE-BB-42M2", "training_seed": 42, "timestep": 32000, "checkpoint": "chains/RE-BB-42M2/skrl/ppo_reach_blueboat_s42_mixture/checkpoints/agent_32000.pt",
+    "checkpoint_sha256": "d1880a15074208b234280ed0573df9464faa8b23a2754a03f02fcf09e4d9d14d",
+    "training_record": "chains/RE-BB-42M2/training_record.json", "training_record_sha256": "bcd402b5d5f5092c0df2adb2f0575abc58abd6a3ed7558469efd99c756adf719",
+    "ppo_fix_sha256": "bdb2557c9915deeb86b50ee1b230a8d6aa36ed588be8a6ecf062e664d1267f96"},
+   "scatter": {"run": "SC-BB-42M2", "training_seed": 42, "timestep": 32000, "checkpoint": "chains/SC-BB-42M2/skrl/ppo_scatter_blueboat_s42_mixture/checkpoints/agent_32000.pt",
+    "checkpoint_sha256": "b82ce5a63f7ac9c9c32d0a8c6677976e7324592267cb24d536a72805fffd3717",
+    "training_record": "chains/SC-BB-42M2/training_record.json", "training_record_sha256": "6f5cb06964784957b1ddddcdce63043d30191651cce0ad0445dd010e498c0a74",
+    "ppo_fix_sha256": "8fdbfe078de52f0f41a6af78473b70264da97dcfe98160c94e0e9d100655309e"},
+   "docking": {"run": "D02-DK-BB-42V2Cx1", "training_seed": 42, "timestep": 9600, "checkpoint": "chains/D02-DK-BB-42V2Cx1/skrl/ppo_docking_blueboat_s42_mixture/checkpoints/agent_9600.pt",
+    "checkpoint_sha256": "0b29259854630552911b79d2aeb127a024d27181af265d4b25a3071970b1be6e",
+    "training_record": "chains/D02-DK-BB-42V2Cx1/training_record.json", "training_record_sha256": "f5b38b6ced215c011b2ac8787d2d7af4438650d319d672213ffae2460e1dc39a",
+    "ppo_fix_sha256": "8f86944d9a852afcacf5ec0d5121b51d329cd06f194a01fe064c70031aa4a88b"}}
+ }
+}

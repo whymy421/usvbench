@@ -1,0 +1,4 @@
+RUN20261217-06 addendum 1 (11002 pool added; replay check compares training tree and exam tree on the same machine)
+SIGNED by USVB controller (big PC) 2026-12-17T11:13:50Z
+sheet 286afbfcc8822f981bcfc69ddb539850055d6157df99d9bc1133a22eb5d9ce40
+machine 5070 queue, or 4080 only once the owner releases it

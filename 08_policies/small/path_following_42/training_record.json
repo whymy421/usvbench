@@ -1,0 +1,1901 @@
+{
+ "agent_config": {
+  "base_config_sha256": "784d3f79891657f1e2bba20101cf779d964ad9b6a9c72bf8cfe6927a417030f0",
+  "config": {
+   "agent": {
+    "class": "PPO",
+    "clip_predicted_values": true,
+    "discount_factor": 0.99982971262369,
+    "entropy_loss_scale": 0.01,
+    "experiment": {
+     "checkpoint_interval": 640,
+     "directory": "<LOCAL>/g77/pfmix/runs/D02-PF-BB-42M2/skrl",
+     "experiment_name": "ppo_path_following_blueboat_s42_mixture",
+     "wandb": false,
+     "wandb_kwargs": {
+      "project": "usv-navigation"
+     },
+     "write_interval": 320
+    },
+    "grad_norm_clip": 1.0,
+    "kl_threshold": 0.0,
+    "lambda": 0.95,
+    "learning_epochs": 8,
+    "learning_rate": 0.00015,
+    "learning_rate_scheduler": "KLAdaptiveLR",
+    "learning_rate_scheduler_kwargs": {
+     "kl_threshold": 0.008
+    },
+    "learning_starts": 0,
+    "mini_batches": 8,
+    "random_timesteps": 0,
+    "ratio_clip": 0.2,
+    "rewards_shaper_scale": 0.1,
+    "rollouts": 32,
+    "state_preprocessor": "RunningStandardScaler",
+    "state_preprocessor_kwargs": null,
+    "time_limit_bootstrap": false,
+    "value_clip": 0.2,
+    "value_loss_scale": 2.0,
+    "value_preprocessor": "RunningStandardScaler",
+    "value_preprocessor_kwargs": null
+   },
+   "memory": {
+    "class": "RandomMemory",
+    "memory_size": -1
+   },
+   "models": {
+    "policy": {
+     "class": "GaussianMixin",
+     "clip_actions": true,
+     "clip_log_std": true,
+     "initial_log_std": -1.0,
+     "max_log_std": 2.0,
+     "min_log_std": -20.0,
+     "network": [
+      {
+       "activations": "elu",
+       "input": "OBSERVATIONS",
+       "layers": [
+        128,
+        128,
+        64
+       ],
+       "name": "net"
+      }
+     ],
+     "output": "ACTIONS"
+    },
+    "separate": false,
+    "value": {
+     "class": "DeterministicMixin",
+     "clip_actions": false,
+     "network": [
+      {
+       "activations": "elu",
+       "input": "OBSERVATIONS",
+       "layers": [
+        128,
+        128,
+        64
+       ],
+       "name": "net"
+      }
+     ],
+     "output": "ONE"
+    }
+   },
+   "seed": 42,
+   "trainer": {
+    "class": "SequentialTrainer",
+    "close_environment_at_exit": false,
+    "environment_info": "log",
+    "timesteps": 32000
+   }
+  },
+  "entry_point": "path_following.agents:skrl_ppo_cfg.yaml",
+  "overrides": [
+   {
+    "path": "seed",
+    "value": 42
+   },
+   {
+    "path": "trainer.timesteps",
+    "value": 32000
+   },
+   {
+    "path": "trainer.close_environment_at_exit",
+    "value": false
+   },
+   {
+    "path": "agent.experiment.directory",
+    "value": "<LOCAL>/g77/pfmix/runs/D02-PF-BB-42M2/skrl"
+   },
+   {
+    "path": "agent.experiment.experiment_name",
+    "value": "ppo_path_following_blueboat_s42_mixture"
+   },
+   {
+    "path": "agent.experiment.checkpoint_interval",
+    "value": 640
+   },
+   {
+    "path": "agent.experiment.write_interval",
+    "value": 320
+   },
+   {
+    "path": "agent.experiment.wandb",
+    "value": false
+   }
+  ],
+  "ppo_final": {
+   "checkpoint_every": 640,
+   "lr_floor": null,
+   "lr_mode": {
+    "lr": null,
+    "mode": "kl"
+   },
+   "validation_rule": "v2.6.4: every periodic checkpoint (every 2 percent of the budget) is evaluated by the protocol evaluator (calm, 64 x 1) on the validation seed: campaign runs (purpose training) on the selection namespace block selection-02 (seed 11002) only; training-smoke runs on selection-02 or the diagnostic seed 42; seeds of the final_test / pilot / calibration namespaces are never used for selection; best = highest successes, tie -> the later checkpoint; the final checkpoint is evaluated and reported too",
+   "version": "v264-ppo-final-v1"
+  },
+  "sha256": "e712cfa27e302caf5821d414990c4aea3802762544ad5c43b8293fe03ba7be1f",
+  "yaml_path": "tasks/path_following/agents/skrl_ppo_cfg.yaml",
+  "yaml_sha256": "9d56af9d52e8397909cd4760bb12b03ea11ec7ec0e4e30f72fd98be706747a01"
+ },
+ "arm": "mixture",
+ "budget_timesteps": 32000,
+ "candidate_index": 0,
+ "carrier_family": "path_following",
+ "checkpoints": [
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_640.pt",
+   "sha256": "d5f89a2cf060a7e226d3af456a277e51d4e2999a62f2009a622055406d64b132",
+   "timestep": 640
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_1280.pt",
+   "sha256": "8fb2392dfff0c3fb5caacd470bfd9af82ea1d4fd65c422afdde7db3beeaa3a1a",
+   "timestep": 1280
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_1920.pt",
+   "sha256": "3eba91198cc6895893bec7fbbc16faa2cbaec2e6fe9b3b8b418cbb438052e3bb",
+   "timestep": 1920
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_2560.pt",
+   "sha256": "8e4abd26edd952143d0da0b141b4269ff75d22a5cd3e282109e35e8e91d7258e",
+   "timestep": 2560
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_3200.pt",
+   "sha256": "72f7ac7a4eaca95df5dfaa045962cfe37fcc4a085f3ed0275541574f72b082e9",
+   "timestep": 3200
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_3840.pt",
+   "sha256": "03eab40b26508a5536ac3459f492a9eea59de3da97991d57f2ad97e15d58a5df",
+   "timestep": 3840
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_4480.pt",
+   "sha256": "056fba84fbe530d5596c7e84e728aadf6b3ab7c257e06a063982aa94f3286b42",
+   "timestep": 4480
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_5120.pt",
+   "sha256": "a8519012f6b25197a34b793ae43799cd5426acece76ccbef88b6ca2febeb527d",
+   "timestep": 5120
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_5760.pt",
+   "sha256": "fde3e8ea07e1f1e0bf630351b799954b2e51ffb1efab2e5ef0dadec5858aa466",
+   "timestep": 5760
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_6400.pt",
+   "sha256": "7678a8a58ad7556e450f87817ef36fe689ea37a0da49211ed4b32d41003c2688",
+   "timestep": 6400
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_7040.pt",
+   "sha256": "8d0fe9f699e9262a477a5c69790c42d6a7168399e949d0160a900861bae8a70e",
+   "timestep": 7040
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_7680.pt",
+   "sha256": "5943db8d939bc50093a540ec624506ba4e9eb2f66c8ba0186515a52dc7912c98",
+   "timestep": 7680
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_8320.pt",
+   "sha256": "5b8de6d67e761f394edf20a5b7d6e42487a7cde943b0037d0bfb1e245ef1aa58",
+   "timestep": 8320
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_8960.pt",
+   "sha256": "3da073b011f9f7562422a4d54060defbc882d46442744b7d7b10a6a556234be2",
+   "timestep": 8960
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_9600.pt",
+   "sha256": "28c36e77f303e7baca50ae10babe9611b7ef2104a42dab7365f13d5aa94f554a",
+   "timestep": 9600
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_10240.pt",
+   "sha256": "3364f815e82828b1212069ddd4527039695518a1aacb83443b34fa57e500815b",
+   "timestep": 10240
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_10880.pt",
+   "sha256": "94e8c9551e2f82f57759b189c70cbec9cb0fb62308114b1cd4608e8d5c507fb4",
+   "timestep": 10880
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_11520.pt",
+   "sha256": "e9f61ea4e20a7ce67207f0937ef2e64070a44dc7bca3db52ec9e1bd8db4d61cf",
+   "timestep": 11520
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_12160.pt",
+   "sha256": "fa4615f044087e03ee987bd7f7a6400a46635426b409fcd821c195963dc3996c",
+   "timestep": 12160
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_12800.pt",
+   "sha256": "37f33881162ac51e26cc595f62f1b645425a4337dfb7926c054dce1f0d594929",
+   "timestep": 12800
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_13440.pt",
+   "sha256": "5ee4fc31803fd83d2f0615acdd223a678e663cad171a079371646458cba82dfa",
+   "timestep": 13440
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_14080.pt",
+   "sha256": "ea8c956b3524175a02bd6f06445104c6f9f2c03c0502e2fdd76deb43cf4dc8c4",
+   "timestep": 14080
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_14720.pt",
+   "sha256": "ed33e5ef3d6a83d976b0480c1f10a9fe06d6e7f4d09d28c5b2389c6f7a16bbe4",
+   "timestep": 14720
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_15360.pt",
+   "sha256": "86e2525bc647a288a65e1417b4a975f1beb1ab647e3447d20ec3573586f094ec",
+   "timestep": 15360
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_16000.pt",
+   "sha256": "cd0ccc0c1276145963b5f219a898e1787fd83ed727ee8623d76a8bb81c74341b",
+   "timestep": 16000
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_16640.pt",
+   "sha256": "e42bbbaaa2a303382fb379656983c90c9934dcf6c84026789022aa382a077030",
+   "timestep": 16640
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_17280.pt",
+   "sha256": "ad1433e0d590f0918bdb6d64409a23ffa4bc8fbadcf4d27ec9b1ee2f3d79ba51",
+   "timestep": 17280
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_17920.pt",
+   "sha256": "6e57d26c3518ffacd72997d95ecd4b594173f7f8f46de6797806f73bffb16938",
+   "timestep": 17920
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_18560.pt",
+   "sha256": "44504978e7225bd1b666b072bd51dd6598db03dfb5c09eac4dbddb49cc27d7e9",
+   "timestep": 18560
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_19200.pt",
+   "sha256": "9ee3345263d76522d5ced98c81b79523b04f5dfee7951140ad276734d98d43db",
+   "timestep": 19200
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_19840.pt",
+   "sha256": "05157d6865da2333ee9a0bb2f65e3de17ef9200d0dfea643ab557fd3d4523f89",
+   "timestep": 19840
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_20480.pt",
+   "sha256": "f137993af1d9cd96c80ce23917f25892ad63cedd58bd3ec61f28a91a72442584",
+   "timestep": 20480
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_21120.pt",
+   "sha256": "07b82e758ac2ab3e158e5945a330a53b2b78fb075d531b44b910528f1ad8af33",
+   "timestep": 21120
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_21760.pt",
+   "sha256": "39c9b56e5859162c682ec0d0ecbb70cef72b6f8135766285725427c6e60108cc",
+   "timestep": 21760
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_22400.pt",
+   "sha256": "4fea0e2c5ade3a2d99bba4e9827432a81cc8356566c6fe5d2dcefbf28a922deb",
+   "timestep": 22400
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_23040.pt",
+   "sha256": "1dd690c7fb670028334ff4cd9985461175dc144e829fa67dc54f6613c9d9ce96",
+   "timestep": 23040
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_23680.pt",
+   "sha256": "0d274fcdba1cdaec85d9ca1f4a30105f046afb7c739d389532c8c6141c38ca59",
+   "timestep": 23680
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_24320.pt",
+   "sha256": "3f25d77cb555a082686e0889edf711976ec20559f351a53fce76212d4bd9f851",
+   "timestep": 24320
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_24960.pt",
+   "sha256": "9982708c25be8d739ff64b27988c3480a6f92efa1c41b790a225f7fb6449301d",
+   "timestep": 24960
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_25600.pt",
+   "sha256": "18f4f0092578784d922b8ca33495edc8a8822413a76563aa3be8e591a2783309",
+   "timestep": 25600
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_26240.pt",
+   "sha256": "979186335392412f44f15ec7a2a7fe8d7ef81049c38853c5a005df81489f84c2",
+   "timestep": 26240
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_26880.pt",
+   "sha256": "3937c1501dbc8d041b39f554fab41af779bf15309cb20651200c2be51999e5e7",
+   "timestep": 26880
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_27520.pt",
+   "sha256": "4f99f71de14c056ba1150e0a1c39644627da76b7aa149a1f92a16bfb4a886438",
+   "timestep": 27520
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_28160.pt",
+   "sha256": "2c736c22be7106e3ee0482bc98f621217705798421e7203c1222bcff0172d66f",
+   "timestep": 28160
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_28800.pt",
+   "sha256": "274777cfb9b244fcf9d7fbe5233254ab03237c1690521fbdb01c7ae1ff6a1cd9",
+   "timestep": 28800
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_29440.pt",
+   "sha256": "b88040b398f2cd020a455c170be66464ac5a026f8da18c1496931ca0b82c540f",
+   "timestep": 29440
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_30080.pt",
+   "sha256": "2f57ed94d57791f8ceafb1ee03daef73d17c09fdb5fc8b9249c2f1a069a635ab",
+   "timestep": 30080
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_30720.pt",
+   "sha256": "e984b368cd74f21b364497e0d2b609947ba33a258c560ba1c671ad3e1f66dd29",
+   "timestep": 30720
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_31360.pt",
+   "sha256": "7f071020c18faa1d9c02049d198bdcbc18a0ea8c3d790221d50656fa16548cdb",
+   "timestep": 31360
+  },
+  {
+   "path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_32000.pt",
+   "sha256": "36fc92f2b74c2316bbd5d668ff2bb4c384703e7ed0fa3c5f0152cd672a63b492",
+   "timestep": 32000
+  }
+ ],
+ "code_tree_sha256": "23e44b0964663118ed906d4463104b8d0bf2a08198ea6016d289a20e52d4d85e",
+ "completed_timesteps": 32000,
+ "concurrency": 1,
+ "divergence": null,
+ "divergence_checks": {
+  "agent_state": "models, optimizer and preprocessor state after every update and after any trainer exception",
+  "appearing_trigger_speed": {
+   "examples": [],
+   "outside_envelope": 0,
+   "rule": "J19 (v2.6.1): an appearing trigger whose pose speed lies outside the vessel envelope is recorded in the episode's stamp and counted here; never an infrastructure failure",
+   "stamps_seen": 0
+  },
+  "heartbeats_skipped": 0,
+  "loss_values_checked": 3000,
+  "observation_check": "all rows every step into a device-side flag, read at every step with a terminating row and at every iteration end (rollouts env steps); actions checked before every env.step",
+  "updates_checked": 1000
+ },
+ "final_checkpoint": {
+  "path": "final.pt",
+  "sha256": "36fc92f2b74c2316bbd5d668ff2bb4c384703e7ed0fa3c5f0152cd672a63b492",
+  "source_path": "skrl/ppo_path_following_blueboat_s42_mixture/checkpoints/agent_32000.pt",
+  "source_sha256": "36fc92f2b74c2316bbd5d668ff2bb4c384703e7ed0fa3c5f0152cd672a63b492"
+ },
+ "finished_utc": "2026-12-10T22:26:58Z",
+ "hazard_admission": {
+  "keys": [],
+  "prefetch": false,
+  "rule": "training only (G19b, IMPLEMENTATION_PLAN P3): a key whose mixture component is not this suite runs the family's D24 beyond-grid D0 object (no admission); a component key is admitted once on its E5 layout under the suite's evaluation admission code and runs its D1 assignment, or the D16 not-admitted D0 object",
+  "schema": "usvbench.training_admission_log/1",
+  "suites": {
+   "dynamic": {
+    "admission_wall_s_max": 0.0,
+    "admission_wall_s_mean": null,
+    "admission_wall_s_total": 0.0,
+    "admitted": 0,
+    "blocking_wall_s_total": 0.0,
+    "d0_keys_served": 6885,
+    "keys_served_d1": 0,
+    "not_admitted": 0,
+    "not_admitted_reasons": {},
+    "prefetched_served": 0
+   }
+  }
+ },
+ "host": {
+  "cpu": "x86_64",
+  "driver": "570.124.04",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "hostname_sha256": "cc3d1738928159994eeaba8749bbb452176f2a2b635b920133c6ffd94219332e",
+  "os": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "python": "3.11.15"
+ },
+ "host_class": "rental_4090",
+ "iterations": 1000,
+ "journal_id": "Isaac-USV-PathFollow-BlueBoat-Journal-Direct-v1",
+ "log_digests": {
+  "heartbeat.json": "f08ac8bd615ee25d6adb0a3d341cc68384c3734b283a1e99d387729529f8da64",
+  "ppo_fix.json": "c85d0c94dc93360c6242a63edf41aca11cd125480d8b89a7cd4fa8df5702d1c0",
+  "progress.log": "71db3ca31124e43df951001cf92f9d6871c404e48089cfa4b4f6777b873bcdef",
+  "skrl/ppo_path_following_blueboat_s42_mixture/events.out.tfevents.1796931784.<RENTED>.6535.0": "a78649e5cdc7ee74f6e338bf711e839ffac1e68be126657cbdfa2c0b8de231c2"
+ },
+ "mixture": {
+  "appearing_wired": true,
+  "assigned_episode_starts_by_level": {
+   "actuator.cap@D1": 85,
+   "actuator.cap@D2": 89,
+   "actuator.gain@D1": 80,
+   "actuator.gain@D2": 88,
+   "actuator.lag@D1": 91,
+   "actuator.lag@D2": 82,
+   "actuator.resistance@D1": 88,
+   "actuator.resistance@D2": 87,
+   "appearing@D1": 351,
+   "appearing@D2": 346,
+   "calm@D0": 2060,
+   "current@D1": 342,
+   "current@D2": 347,
+   "dynamic@D1": 343,
+   "dynamic@D2": 348,
+   "perception.bias@D1": 81,
+   "perception.bias@D2": 88,
+   "perception.dropout@D1": 91,
+   "perception.dropout@D2": 91,
+   "perception.latency@D1": 85,
+   "perception.latency@D2": 84,
+   "perception.noise@D1": 87,
+   "perception.noise@D2": 82,
+   "waves@D1": 345,
+   "waves@D2": 342,
+   "wind@D1": 334,
+   "wind@D2": 348
+  },
+  "block_length": 20,
+  "calm_slots": 6,
+  "combinations": "none (at most one component per episode)",
+  "hazard_rule": "state_anchored_v4",
+  "mixture_mode": {
+   "decision": "owner decision (train_mix_d2, 2026-12): all future training uses calm 30 %, single-suite D1 35 %, single-suite D2 35 %; 6-suite tasks calm 5 of 17 (approved by the project lead)",
+   "default_calm_slots": 6,
+   "exceptions_calm_rule": null,
+   "level_weights": {
+    "actuator.cap@D1": "1/80",
+    "actuator.cap@D2": "1/80",
+    "actuator.gain@D1": "1/80",
+    "actuator.gain@D2": "1/80",
+    "actuator.lag@D1": "1/80",
+    "actuator.lag@D2": "1/80",
+    "actuator.resistance@D1": "1/80",
+    "actuator.resistance@D2": "1/80",
+    "appearing@D1": "1/20",
+    "appearing@D2": "1/20",
+    "calm@D0": "3/10",
+    "current@D1": "1/20",
+    "current@D2": "1/20",
+    "dynamic@D1": "1/20",
+    "dynamic@D2": "1/20",
+    "perception.bias@D1": "1/80",
+    "perception.bias@D2": "1/80",
+    "perception.dropout@D1": "1/80",
+    "perception.dropout@D2": "1/80",
+    "perception.latency@D1": "1/80",
+    "perception.latency@D2": "1/80",
+    "perception.noise@D1": "1/80",
+    "perception.noise@D2": "1/80",
+    "waves@D1": "1/20",
+    "waves@D2": "1/20",
+    "wind@D1": "1/20",
+    "wind@D2": "1/20"
+   },
+   "slot_doses": {
+    "actuator": [
+     1,
+     2
+    ],
+    "appearing": [
+     1,
+     2
+    ],
+    "current": [
+     1,
+     2
+    ],
+    "dynamic": [
+     1,
+     2
+    ],
+    "perception": [
+     1,
+     2
+    ],
+    "waves": [
+     1,
+     2
+    ],
+    "wind": [
+     1,
+     2
+    ]
+   },
+   "slot_levels": [
+    1,
+    2
+   ],
+   "slot_preset_names": {
+    "D1": [
+     "journal.waves.D1",
+     "journal.wind.D1",
+     "journal.current.D1",
+     "journal.actuator.cap.D1",
+     "journal.actuator.gain.D1",
+     "journal.actuator.lag.D1",
+     "journal.actuator.resistance.D1",
+     "journal.perception.noise.D1",
+     "journal.perception.bias.D1",
+     "journal.perception.latency.D1",
+     "journal.perception.dropout.D1",
+     "dynamic=D1",
+     "appearing=D1"
+    ],
+    "D2": [
+     "journal.waves.D2",
+     "journal.wind.D2",
+     "journal.current.D2",
+     "journal.actuator.cap.D2",
+     "journal.actuator.gain.D2",
+     "journal.actuator.lag.D2",
+     "journal.actuator.resistance.D2",
+     "journal.perception.noise.D2",
+     "journal.perception.bias.D2",
+     "journal.perception.latency.D2",
+     "journal.perception.dropout.D2",
+     "dynamic=D2",
+     "appearing=D2"
+    ]
+   },
+   "slot_presets": {
+    "D2": {
+     "actuator.cap": {
+      "axis": "cap",
+      "level": 2,
+      "preset": "journal.actuator.cap.D2",
+      "provenance": "C7 STRATEGY.md:199 available fraction of BOTH per-motor forward and reverse limits; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "thrust_cap": 0.75
+       }
+      }
+     },
+     "actuator.gain": {
+      "axis": "gain",
+      "level": 2,
+      "preset": "journal.actuator.gain.D2",
+      "provenance": "C7 STRATEGY.md:201 one-sided delivered-thrust gain, healthy motor exactly 1, failing side balanced over scenario-ordinal pairs; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "motor_gain_one_sided": 0.85
+       }
+      }
+     },
+     "actuator.lag": {
+      "axis": "lag",
+      "level": 2,
+      "preset": "journal.actuator.lag.D2",
+      "provenance": "C7 STRATEGY.md:200 additional first-order time constant (s), cascaded after the nominal motor pole; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "additional_lag_s": 0.1,
+        "enabled": true
+       }
+      }
+     },
+     "actuator.resistance": {
+      "axis": "resistance",
+      "level": 2,
+      "preset": "journal.actuator.resistance.D2",
+      "provenance": "C7 STRATEGY.md:198 multiplier on surge/sway/yaw damping (fouling mechanism, Schultz 2007); heave/roll/pitch unchanged; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "resistance_scale": 1.25
+       }
+      }
+     },
+     "appearing": {
+      "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+      "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+      "level": 2,
+      "placement": "predict2s_v1 (training: online 2 s predictor)",
+      "release_rule": "predict2s_backstop_v1",
+      "rule": "state_anchored_v4",
+      "source": "tasks/_shared/conditions/sa_hazard/core.py HEADWAY_RATIOS[2]",
+      "suite": "appearing",
+      "values": {
+       "headway_ratio": 3.0
+      }
+     },
+     "current": {
+      "axis": "speed",
+      "level": 2,
+      "preset": "journal.current.D2",
+      "provenance": "C7 STRATEGY.md:181 ladder 0/0.25/0.50/1.00/1.50 m/s (0.49/0.97/1.94/2.92 kn), sheltered/coastal test magnitudes linked to NOAA current information; uniform water velocity (CONTEXT_R3 decision 10).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "current",
+      "values": {
+       "current": {
+        "direction_mode": "strata",
+        "enabled": true,
+        "speed_mps": 0.5
+       }
+      }
+     },
+     "dynamic": {
+      "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+      "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+      "level": 2,
+      "placement": "predict2s_v1 (training: online 2 s predictor)",
+      "release_rule": "predict2s_backstop_v1",
+      "rule": "state_anchored_v4",
+      "source": "tasks/_shared/conditions/sa_hazard/core.py TTC_RATIOS[2]",
+      "suite": "dynamic",
+      "values": {
+       "ttc_ratio": 3.0
+      }
+     },
+     "perception.bias": {
+      "axis": "bias",
+      "level": 2,
+      "preset": "journal.perception.bias.D2",
+      "provenance": "C7 STRATEGY.md:215 fixed position-bias magnitude (m) with scenario-balanced direction (compass-8 strata relative to the task axis).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "pos_bias_m": 0.2
+       }
+      }
+     },
+     "perception.dropout": {
+      "axis": "dropout",
+      "level": 2,
+      "preset": "journal.perception.dropout.D2",
+      "provenance": "C7 STRATEGY.md:217 one contiguous outage (s) holding the last estimate; start at the task's critical phase (station keeping) or, every other task, at f x T_ref with T_ref = reference route length / reference speed and f keyed uniform in [0.40, 0.60] (G28 rule, owner decision 2026-10-04).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "outage_s": 0.3
+       }
+      }
+     },
+     "perception.latency": {
+      "axis": "latency",
+      "level": 2,
+      "preset": "journal.perception.latency.D2",
+      "provenance": "C7 STRATEGY.md:216 added latency (s), applied consistently to every observed estimate group; ArduPilot EKF2 delay anchor.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "latency_s": 0.1
+       }
+      }
+     },
+     "perception.noise": {
+      "axis": "noise",
+      "level": 2,
+      "preset": "journal.perception.noise.D2",
+      "provenance": "C7 STRATEGY.md:214 per-axis position-estimate noise sigma (m), correlation time 0.2 s (stationary Gauss-Markov); u-blox F9P anchor (CEP = 1.177 sigma).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "pos_noise_correlation_s": 0.2,
+        "pos_noise_sigma_m": 0.1
+       }
+      }
+     },
+     "waves": {
+      "axis": "hs_ladder_A",
+      "level": 2,
+      "preset": "journal.waves.D2",
+      "provenance": "Ladder A (owner decision 2026-10-01, B1 / D-1): D9 DOSE_DESIGN.md section 5 / wave_presets_v2.py:41-42,168-176 and CONTEXT_R3 decision 8; JONSWAP gamma 3.3, uniform spreading +/-45 deg (DNV cos^4 variance), band [0.2, 4.0] fp raised to the vessel requirement, 1024 components; anchors WMO 2/3, UFC 4-152-07, BlueBoat 1 m.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "waves",
+      "values": {
+       "waves": {
+        "band_max_over_fp": 4.0,
+        "band_min_over_fp": 0.2,
+        "band_policy": "raise_to_vessel",
+        "direction_mode": "strata",
+        "enabled": true,
+        "gamma": 3.3,
+        "hs_m": 0.25,
+        "n_components": 1024,
+        "recurrence_min_s": 480.0,
+        "spreading_rad": 0.7853981633974483,
+        "steepness_rule": "dnv_rp_c205_3_5_4",
+        "tp_s": 4.0
+       }
+      }
+     },
+     "wind": {
+      "axis": "u10",
+      "level": 2,
+      "preset": "journal.wind.D2",
+      "provenance": "C7 STRATEGY.md:180 ladder 0/3/6/9/12 m/s re-based to U10 (CONTEXT_R3 decision 9, PENDING): neutral log profile z0 = 2e-4 m to the vessel lateral-centroid height (D5 registry); gusts C7:180 SD = 15 % of the mean, correlation time 2 s (proposed test parameters, not measured climatology); Beaufort 0/2/4/5/6 anchor (Met Office). D0 = module OFF.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "wind",
+      "values": {
+       "wind": {
+        "direction_mode": "strata",
+        "enabled": true,
+        "gust_correlation_time_s": 2.0,
+        "gust_intensity": 0.15,
+        "reference": "u10",
+        "u10_mps": 6.0
+       }
+      }
+     }
+    }
+   },
+   "slot_rule": "slot dose = max(slot level, J10 training level): D1 slot = the suite's training dose (D1, or D2 where D1 does not exist by design), D2 slot = the evaluation D2 preset; nothing trains above D2",
+   "slot_tokens": {
+    "D1": [
+     "waves=D1",
+     "wind=D1",
+     "current=D1",
+     "actuator=D1",
+     "perception=D1",
+     "dynamic=D1",
+     "appearing=D1"
+    ],
+    "D2": [
+     "waves=D2",
+     "wind=D2",
+     "current=D2",
+     "actuator=D2",
+     "perception=D2",
+     "dynamic=D2",
+     "appearing=D2"
+    ]
+   }
+  },
+  "mixture_sha256": "889f08eef261fadaf597bee7369012d811e42ddcf6bdcdcc6a8486640bf864d9",
+  "mode": "d1_d2",
+  "preset_names": [
+   "journal.waves.D1",
+   "journal.wind.D1",
+   "journal.current.D1",
+   "journal.actuator.cap.D1",
+   "journal.actuator.gain.D1",
+   "journal.actuator.lag.D1",
+   "journal.actuator.resistance.D1",
+   "journal.perception.noise.D1",
+   "journal.perception.bias.D1",
+   "journal.perception.latency.D1",
+   "journal.perception.dropout.D1",
+   "dynamic=D1",
+   "appearing=D1"
+  ],
+  "presets": {
+   "actuator.cap": {
+    "axis": "cap",
+    "level": 1,
+    "preset": "journal.actuator.cap.D1",
+    "provenance": "C7 STRATEGY.md:199 available fraction of BOTH per-motor forward and reverse limits; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "thrust_cap": 0.9
+     }
+    }
+   },
+   "actuator.gain": {
+    "axis": "gain",
+    "level": 1,
+    "preset": "journal.actuator.gain.D1",
+    "provenance": "C7 STRATEGY.md:201 one-sided delivered-thrust gain, healthy motor exactly 1, failing side balanced over scenario-ordinal pairs; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "motor_gain_one_sided": 0.95
+     }
+    }
+   },
+   "actuator.lag": {
+    "axis": "lag",
+    "level": 1,
+    "preset": "journal.actuator.lag.D1",
+    "provenance": "C7 STRATEGY.md:200 additional first-order time constant (s), cascaded after the nominal motor pole; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "additional_lag_s": 0.05,
+      "enabled": true
+     }
+    }
+   },
+   "actuator.resistance": {
+    "axis": "resistance",
+    "level": 1,
+    "preset": "journal.actuator.resistance.D1",
+    "provenance": "C7 STRATEGY.md:198 multiplier on surge/sway/yaw damping (fouling mechanism, Schultz 2007); heave/roll/pitch unchanged; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "resistance_scale": 1.1
+     }
+    }
+   },
+   "appearing": {
+    "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+    "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+    "level": 1,
+    "placement": "predict2s_v1 (training: online 2 s predictor)",
+    "release_rule": "predict2s_backstop_v1",
+    "rule": "state_anchored_v4",
+    "source": "tasks/_shared/conditions/sa_hazard/core.py HEADWAY_RATIOS[1]",
+    "suite": "appearing",
+    "values": {
+     "headway_ratio": 4.0
+    }
+   },
+   "current": {
+    "axis": "speed",
+    "level": 1,
+    "preset": "journal.current.D1",
+    "provenance": "C7 STRATEGY.md:181 ladder 0/0.25/0.50/1.00/1.50 m/s (0.49/0.97/1.94/2.92 kn), sheltered/coastal test magnitudes linked to NOAA current information; uniform water velocity (CONTEXT_R3 decision 10).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "current",
+    "values": {
+     "current": {
+      "direction_mode": "strata",
+      "enabled": true,
+      "speed_mps": 0.25
+     }
+    }
+   },
+   "dynamic": {
+    "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+    "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+    "level": 1,
+    "placement": "predict2s_v1 (training: online 2 s predictor)",
+    "release_rule": "predict2s_backstop_v1",
+    "rule": "state_anchored_v4",
+    "source": "tasks/_shared/conditions/sa_hazard/core.py TTC_RATIOS[1]",
+    "suite": "dynamic",
+    "values": {
+     "ttc_ratio": 4.0
+    }
+   },
+   "perception.bias": {
+    "axis": "bias",
+    "level": 1,
+    "preset": "journal.perception.bias.D1",
+    "provenance": "C7 STRATEGY.md:215 fixed position-bias magnitude (m) with scenario-balanced direction (compass-8 strata relative to the task axis).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "pos_bias_m": 0.05
+     }
+    }
+   },
+   "perception.dropout": {
+    "axis": "dropout",
+    "level": 1,
+    "preset": "journal.perception.dropout.D1",
+    "provenance": "C7 STRATEGY.md:217 one contiguous outage (s) holding the last estimate; start at the task's critical phase (station keeping) or, every other task, at f x T_ref with T_ref = reference route length / reference speed and f keyed uniform in [0.40, 0.60] (G28 rule, owner decision 2026-10-04).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "outage_s": 0.1
+     }
+    }
+   },
+   "perception.latency": {
+    "axis": "latency",
+    "level": 1,
+    "preset": "journal.perception.latency.D1",
+    "provenance": "C7 STRATEGY.md:216 added latency (s), applied consistently to every observed estimate group; ArduPilot EKF2 delay anchor.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "latency_s": 0.05
+     }
+    }
+   },
+   "perception.noise": {
+    "axis": "noise",
+    "level": 1,
+    "preset": "journal.perception.noise.D1",
+    "provenance": "C7 STRATEGY.md:214 per-axis position-estimate noise sigma (m), correlation time 0.2 s (stationary Gauss-Markov); u-blox F9P anchor (CEP = 1.177 sigma).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "pos_noise_correlation_s": 0.2,
+      "pos_noise_sigma_m": 0.02
+     }
+    }
+   },
+   "waves": {
+    "axis": "hs_ladder_A",
+    "level": 1,
+    "preset": "journal.waves.D1",
+    "provenance": "Ladder A (owner decision 2026-10-01, B1 / D-1): D9 DOSE_DESIGN.md section 5 / wave_presets_v2.py:41-42,168-176 and CONTEXT_R3 decision 8; JONSWAP gamma 3.3, uniform spreading +/-45 deg (DNV cos^4 variance), band [0.2, 4.0] fp raised to the vessel requirement, 1024 components; anchors WMO 2/3, UFC 4-152-07, BlueBoat 1 m.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "waves",
+    "values": {
+     "waves": {
+      "band_max_over_fp": 4.0,
+      "band_min_over_fp": 0.2,
+      "band_policy": "raise_to_vessel",
+      "direction_mode": "strata",
+      "enabled": true,
+      "gamma": 3.3,
+      "hs_m": 0.125,
+      "n_components": 1024,
+      "recurrence_min_s": 480.0,
+      "spreading_rad": 0.7853981633974483,
+      "steepness_rule": "dnv_rp_c205_3_5_4",
+      "tp_s": 4.0
+     }
+    }
+   },
+   "wind": {
+    "axis": "u10",
+    "level": 1,
+    "preset": "journal.wind.D1",
+    "provenance": "C7 STRATEGY.md:180 ladder 0/3/6/9/12 m/s re-based to U10 (CONTEXT_R3 decision 9, PENDING): neutral log profile z0 = 2e-4 m to the vessel lateral-centroid height (D5 registry); gusts C7:180 SD = 15 % of the mean, correlation time 2 s (proposed test parameters, not measured climatology); Beaufort 0/2/4/5/6 anchor (Met Office). D0 = module OFF.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "wind",
+    "values": {
+     "wind": {
+      "direction_mode": "strata",
+      "enabled": true,
+      "gust_correlation_time_s": 2.0,
+      "gust_intensity": 0.15,
+      "reference": "u10",
+      "u10_mps": 3.0
+     }
+    }
+   }
+  },
+  "purpose": "training",
+  "realised_episode_starts": {
+   "actuator.cap": 174,
+   "actuator.gain": 168,
+   "actuator.lag": 173,
+   "actuator.resistance": 175,
+   "appearing": 697,
+   "calm": 2060,
+   "current": 689,
+   "dynamic": 691,
+   "perception.bias": 169,
+   "perception.dropout": 182,
+   "perception.latency": 169,
+   "perception.noise": 169,
+   "waves": 687,
+   "wind": 682
+  },
+  "realised_hazard_delivery": {
+   "appearing@D1": {
+    "aborted": 0,
+    "assigned": 351,
+    "available": 351,
+    "not_released": 2,
+    "open": 5,
+    "released": 344,
+    "unavailable": 0,
+    "unavailable_reasons": {}
+   },
+   "appearing@D2": {
+    "aborted": 0,
+    "assigned": 346,
+    "available": 346,
+    "not_released": 2,
+    "open": 1,
+    "released": 343,
+    "unavailable": 0,
+    "unavailable_reasons": {}
+   },
+   "dynamic@D1": {
+    "aborted": 0,
+    "assigned": 343,
+    "available": 221,
+    "not_released": 0,
+    "open": 2,
+    "released": 219,
+    "unavailable": 122,
+    "unavailable_reasons": {
+     "beyond_sensing_range": 122
+    }
+   },
+   "dynamic@D2": {
+    "aborted": 0,
+    "assigned": 348,
+    "available": 219,
+    "not_released": 0,
+    "open": 0,
+    "released": 219,
+    "unavailable": 129,
+    "unavailable_reasons": {
+     "beyond_sensing_range": 129
+    }
+   }
+  },
+  "required_tokens": [
+   "waves=D1",
+   "wind=D1",
+   "current=D1",
+   "actuator=D1",
+   "perception=D1",
+   "dynamic=D1",
+   "appearing=D1"
+  ],
+  "sampler": "usvbench.training_mixture.block_balanced_d1_d2/1",
+  "scenario_protocol_version": 2,
+  "schema": "usvbench.training_mixture/1",
+  "seed": 42,
+  "stream_groups": [
+   "train.mix.d1d2/1",
+   "train.mix.d1d2.axis/1"
+  ],
+  "suites": [
+   "waves",
+   "wind",
+   "current",
+   "actuator",
+   "perception",
+   "dynamic",
+   "appearing"
+  ],
+  "task": "path_following",
+  "training_level": 1,
+  "training_level_decision": "owner decision J10 (2026-10-06): PPO training light dose = each suite's current D1 (appearing D1 = 5.0 m both boats); BlueBoat station keeping dynamic and appearing have no D1 by design and train at D2",
+  "training_levels": {
+   "actuator": 1,
+   "appearing": 1,
+   "current": 1,
+   "dynamic": 1,
+   "perception": 1,
+   "waves": 1,
+   "wind": 1
+  },
+  "vessel": "blueboat_v2",
+  "weights": {
+   "actuator.cap": "1/40",
+   "actuator.gain": "1/40",
+   "actuator.lag": "1/40",
+   "actuator.resistance": "1/40",
+   "appearing": "1/10",
+   "calm": "3/10",
+   "current": "1/10",
+   "dynamic": "1/10",
+   "perception.bias": "1/40",
+   "perception.dropout": "1/40",
+   "perception.latency": "1/40",
+   "perception.noise": "1/40",
+   "waves": "1/10",
+   "wind": "1/10"
+  }
+ },
+ "nonfinite_terminal": {
+  "alarm": {
+   "min_rows": 3,
+   "rate_per_episode": 0.0001,
+   "rule": "max(3, 1e-4 x finished episodes)"
+  },
+  "episodes_cut_validation": 0,
+  "episodes_finished": 6821,
+  "per_component": {},
+  "replacement_reward": -60.0,
+  "replacement_source": {
+   "a11_override": {
+    "field": "rw_terminal_dangerous",
+    "rule": "A11 rw_terminal tiers5: a code-9 row is the dangerous tier (-rw_terminal_dangerous)",
+    "value": 60.0
+   },
+   "carrier": "path_following",
+   "cfg_value": null,
+   "field": null,
+   "value_rule": "0.0: the family's journal reward has no termination penalty (its collision / out-of-bounds / failure exits are paid by the step shaping alone)"
+  },
+  "rows_replaced": 0,
+  "rule": "follow-up C1: a row terminating with code 9 (non_finite_state, a legal episode outcome) has a non-finite reward computed from its non-finite state; the training wrapper replaces it by the family's terminal failure penalty (replacement_source) before the agent sees it; every replacement is counted; more than the alarm limit is a divergence; any other non-finite action, reward, observation, loss or parameter is a divergence",
+  "termination_code": 9
+ },
+ "num_envs": 64,
+ "preflight_sha256": "394fe091c7a757679b0565cba9cffc269067614671b9988ae48624bb40889b7a",
+ "purpose": "training",
+ "re1_match": true,
+ "reference_environment": {
+  "id": "RE-1",
+  "match": true,
+  "mismatches": [],
+  "required": {
+   "hydra-core": "1.3.4",
+   "isaaclab": "2.3.2",
+   "isaacsim": "5.1.0.0",
+   "numpy": "1.26.0",
+   "omegaconf": "2.3.1",
+   "python": "3.11.15",
+   "skrl": "1.4.3",
+   "torch": "2.7.0+cu128"
+  },
+  "versions": {
+   "hydra-core": "1.3.4",
+   "isaaclab": "2.3.2",
+   "isaacsim": "5.1.0.0",
+   "numpy": "1.26.0",
+   "omegaconf": "2.3.1",
+   "python": "3.11.15",
+   "skrl": "1.4.3",
+   "torch": "2.7.0+cu128"
+  }
+ },
+ "registry": {
+  "block_id": "train-0042",
+  "candidate_index": 0,
+  "gate_sha256": "0546b25fc9dff1f654bc383fc1265671b6b205ad1716139c7326a564b7c2dda4",
+  "gate_status": "frozen",
+  "namespace": "training",
+  "purpose": "training",
+  "registry_sha256": "4d6e8df1f71d2ce3d973e4fd0c1e593022e819dba89cc3eaa1ce7a730385acee",
+  "registry_status": "frozen",
+  "registry_version": 3,
+  "seed": 42,
+  "selection_mode": "fixed_first_n",
+  "selection_mode_status": "owner confirmed 2026-10-03 17:0x (decision record 09, decision pack 02 item 6)",
+  "study_version": "usvbench-nc-journal-seeds-v1"
+ },
+ "release": {
+  "code_tree_sha256": "23e44b0964663118ed906d4463104b8d0bf2a08198ea6016d289a20e52d4d85e",
+  "record_path": "<LOCAL>/g77/pfmix/tools/release_record_g77s32a11dev-23e44b096466.json",
+  "record_sha256": "44ec77a2c272fd5c42b5438057eb0268e026ca5ff10a6739e575107cacdbf6f5",
+  "release_id": "g77s32a11dev-23e44b096466",
+  "task_versions": {
+   "carrier": "path_following",
+   "evaluation_route": "release",
+   "evaluation_set": [],
+   "observation": "released",
+   "task": "path_following",
+   "tied_fields": {},
+   "values": {
+    "journal_reward_version": 2
+   },
+   "version": "g77s26-task-versions-v1"
+  }
+ },
+ "rollouts": 32,
+ "sa_rule": {
+  "main_table_rule": "state_anchored_v4",
+  "rule": "state_anchored_v4",
+  "schema": "usvbench.sa_rule/1",
+  "source": "environment"
+ },
+ "schema": "usvbench.ppo_training_record/1",
+ "started_utc": "2026-12-10T19:43:00Z",
+ "status": "completed",
+ "task": "path_following",
+ "training_returns": {
+  "bins": [
+   {
+    "episodes": 3,
+    "mean_return": -70.05739278617936,
+    "percent": 0
+   },
+   {
+    "episodes": 53,
+    "mean_return": -30.096349235288866,
+    "percent": 1
+   },
+   {
+    "episodes": 11,
+    "mean_return": -31.060426935678564,
+    "percent": 2
+   },
+   {
+    "episodes": 60,
+    "mean_return": -30.51796400407243,
+    "percent": 3
+   },
+   {
+    "episodes": 6,
+    "mean_return": -37.88737399625461,
+    "percent": 4
+   },
+   {
+    "episodes": 60,
+    "mean_return": -27.589710542131176,
+    "percent": 5
+   },
+   {
+    "episodes": 5,
+    "mean_return": -36.86108297358733,
+    "percent": 6
+   },
+   {
+    "episodes": 60,
+    "mean_return": -17.824130280726575,
+    "percent": 7
+   },
+   {
+    "episodes": 10,
+    "mean_return": -38.34526349443968,
+    "percent": 8
+   },
+   {
+    "episodes": 59,
+    "mean_return": -22.400771481408842,
+    "percent": 9
+   },
+   {
+    "episodes": 58,
+    "mean_return": 33.18595266116442,
+    "percent": 10
+   },
+   {
+    "episodes": 65,
+    "mean_return": 42.46489836245684,
+    "percent": 11
+   },
+   {
+    "episodes": 70,
+    "mean_return": 63.54957503713978,
+    "percent": 12
+   },
+   {
+    "episodes": 67,
+    "mean_return": 69.17504780982372,
+    "percent": 13
+   },
+   {
+    "episodes": 71,
+    "mean_return": 71.32712090933263,
+    "percent": 14
+   },
+   {
+    "episodes": 70,
+    "mean_return": 66.60824322762365,
+    "percent": 15
+   },
+   {
+    "episodes": 76,
+    "mean_return": 67.02760015608688,
+    "percent": 16
+   },
+   {
+    "episodes": 72,
+    "mean_return": 68.51792637488172,
+    "percent": 17
+   },
+   {
+    "episodes": 70,
+    "mean_return": 67.68820665968752,
+    "percent": 18
+   },
+   {
+    "episodes": 75,
+    "mean_return": 70.26469158816549,
+    "percent": 19
+   },
+   {
+    "episodes": 72,
+    "mean_return": 75.22376645170577,
+    "percent": 20
+   },
+   {
+    "episodes": 73,
+    "mean_return": 69.65363297077126,
+    "percent": 21
+   },
+   {
+    "episodes": 75,
+    "mean_return": 69.66856321251852,
+    "percent": 22
+   },
+   {
+    "episodes": 68,
+    "mean_return": 78.21406250608001,
+    "percent": 23
+   },
+   {
+    "episodes": 73,
+    "mean_return": 65.34901074500985,
+    "percent": 24
+   },
+   {
+    "episodes": 76,
+    "mean_return": 68.30214286670093,
+    "percent": 25
+   },
+   {
+    "episodes": 70,
+    "mean_return": 71.45580321483503,
+    "percent": 26
+   },
+   {
+    "episodes": 69,
+    "mean_return": 67.88974624430327,
+    "percent": 27
+   },
+   {
+    "episodes": 71,
+    "mean_return": 64.25972733500873,
+    "percent": 28
+   },
+   {
+    "episodes": 65,
+    "mean_return": 65.89289292810096,
+    "percent": 29
+   },
+   {
+    "episodes": 71,
+    "mean_return": 72.06619885862587,
+    "percent": 30
+   },
+   {
+    "episodes": 75,
+    "mean_return": 71.79414447526196,
+    "percent": 31
+   },
+   {
+    "episodes": 74,
+    "mean_return": 72.93363161012167,
+    "percent": 32
+   },
+   {
+    "episodes": 68,
+    "mean_return": 69.79710649373962,
+    "percent": 33
+   },
+   {
+    "episodes": 71,
+    "mean_return": 74.20105912177888,
+    "percent": 34
+   },
+   {
+    "episodes": 79,
+    "mean_return": 75.40806451102164,
+    "percent": 35
+   },
+   {
+    "episodes": 68,
+    "mean_return": 75.77094747004075,
+    "percent": 36
+   },
+   {
+    "episodes": 71,
+    "mean_return": 71.61372746437567,
+    "percent": 37
+   },
+   {
+    "episodes": 65,
+    "mean_return": 68.4887024387255,
+    "percent": 38
+   },
+   {
+    "episodes": 72,
+    "mean_return": 71.56062021625605,
+    "percent": 39
+   },
+   {
+    "episodes": 76,
+    "mean_return": 72.33185998311221,
+    "percent": 40
+   },
+   {
+    "episodes": 75,
+    "mean_return": 70.39940370800115,
+    "percent": 41
+   },
+   {
+    "episodes": 72,
+    "mean_return": 75.82069819348261,
+    "percent": 42
+   },
+   {
+    "episodes": 78,
+    "mean_return": 76.50385278385819,
+    "percent": 43
+   },
+   {
+    "episodes": 70,
+    "mean_return": 73.23625445736506,
+    "percent": 44
+   },
+   {
+    "episodes": 73,
+    "mean_return": 74.42159965554255,
+    "percent": 45
+   },
+   {
+    "episodes": 73,
+    "mean_return": 70.14393202971077,
+    "percent": 46
+   },
+   {
+    "episodes": 81,
+    "mean_return": 74.55013547632018,
+    "percent": 47
+   },
+   {
+    "episodes": 72,
+    "mean_return": 75.30875705812387,
+    "percent": 48
+   },
+   {
+    "episodes": 68,
+    "mean_return": 69.04117008110349,
+    "percent": 49
+   },
+   {
+    "episodes": 73,
+    "mean_return": 71.25761394322114,
+    "percent": 50
+   },
+   {
+    "episodes": 73,
+    "mean_return": 76.342046830881,
+    "percent": 51
+   },
+   {
+    "episodes": 76,
+    "mean_return": 73.71715029762747,
+    "percent": 52
+   },
+   {
+    "episodes": 69,
+    "mean_return": 75.20138044298922,
+    "percent": 53
+   },
+   {
+    "episodes": 68,
+    "mean_return": 65.05877883349888,
+    "percent": 54
+   },
+   {
+    "episodes": 75,
+    "mean_return": 67.97243250015488,
+    "percent": 55
+   },
+   {
+    "episodes": 75,
+    "mean_return": 77.6262685116558,
+    "percent": 56
+   },
+   {
+    "episodes": 76,
+    "mean_return": 72.91633824208317,
+    "percent": 57
+   },
+   {
+    "episodes": 71,
+    "mean_return": 69.67306109558912,
+    "percent": 58
+   },
+   {
+    "episodes": 79,
+    "mean_return": 73.71497592013516,
+    "percent": 59
+   },
+   {
+    "episodes": 70,
+    "mean_return": 72.98472248341932,
+    "percent": 60
+   },
+   {
+    "episodes": 70,
+    "mean_return": 75.5889667893761,
+    "percent": 61
+   },
+   {
+    "episodes": 69,
+    "mean_return": 74.69553651946056,
+    "percent": 62
+   },
+   {
+    "episodes": 71,
+    "mean_return": 69.14466175299889,
+    "percent": 63
+   },
+   {
+    "episodes": 77,
+    "mean_return": 72.78268611083128,
+    "percent": 64
+   },
+   {
+    "episodes": 74,
+    "mean_return": 74.73170474743195,
+    "percent": 65
+   },
+   {
+    "episodes": 71,
+    "mean_return": 76.47430861460165,
+    "percent": 66
+   },
+   {
+    "episodes": 70,
+    "mean_return": 72.11827655853475,
+    "percent": 67
+   },
+   {
+    "episodes": 68,
+    "mean_return": 71.16968001747901,
+    "percent": 68
+   },
+   {
+    "episodes": 72,
+    "mean_return": 72.75792545946473,
+    "percent": 69
+   },
+   {
+    "episodes": 75,
+    "mean_return": 69.24064422835329,
+    "percent": 70
+   },
+   {
+    "episodes": 72,
+    "mean_return": 69.63539968411604,
+    "percent": 71
+   },
+   {
+    "episodes": 74,
+    "mean_return": 75.30089582910355,
+    "percent": 72
+   },
+   {
+    "episodes": 80,
+    "mean_return": 75.58156751444139,
+    "percent": 73
+   },
+   {
+    "episodes": 63,
+    "mean_return": 67.90309848532908,
+    "percent": 74
+   },
+   {
+    "episodes": 81,
+    "mean_return": 72.4459274590747,
+    "percent": 75
+   },
+   {
+    "episodes": 65,
+    "mean_return": 73.47706249040549,
+    "percent": 76
+   },
+   {
+    "episodes": 72,
+    "mean_return": 66.67981919952405,
+    "percent": 77
+   },
+   {
+    "episodes": 68,
+    "mean_return": 68.25938227314333,
+    "percent": 78
+   },
+   {
+    "episodes": 75,
+    "mean_return": 67.51133353557249,
+    "percent": 79
+   },
+   {
+    "episodes": 69,
+    "mean_return": 73.73396424144195,
+    "percent": 80
+   },
+   {
+    "episodes": 77,
+    "mean_return": 76.3781234805353,
+    "percent": 81
+   },
+   {
+    "episodes": 71,
+    "mean_return": 75.59819002392715,
+    "percent": 82
+   },
+   {
+    "episodes": 76,
+    "mean_return": 74.18361010891441,
+    "percent": 83
+   },
+   {
+    "episodes": 77,
+    "mean_return": 74.37192066576716,
+    "percent": 84
+   },
+   {
+    "episodes": 80,
+    "mean_return": 68.24564540710608,
+    "percent": 85
+   },
+   {
+    "episodes": 66,
+    "mean_return": 77.44649081170769,
+    "percent": 86
+   },
+   {
+    "episodes": 74,
+    "mean_return": 67.848272982189,
+    "percent": 87
+   },
+   {
+    "episodes": 70,
+    "mean_return": 75.86241638635018,
+    "percent": 88
+   },
+   {
+    "episodes": 78,
+    "mean_return": 70.63031341071971,
+    "percent": 89
+   },
+   {
+    "episodes": 75,
+    "mean_return": 70.93155149804545,
+    "percent": 90
+   },
+   {
+    "episodes": 67,
+    "mean_return": 66.4766798623494,
+    "percent": 91
+   },
+   {
+    "episodes": 75,
+    "mean_return": 69.62248239272333,
+    "percent": 92
+   },
+   {
+    "episodes": 72,
+    "mean_return": 76.61584270081923,
+    "percent": 93
+   },
+   {
+    "episodes": 76,
+    "mean_return": 75.26326389112164,
+    "percent": 94
+   },
+   {
+    "episodes": 74,
+    "mean_return": 75.86220837146283,
+    "percent": 95
+   },
+   {
+    "episodes": 71,
+    "mean_return": 66.70889191730463,
+    "percent": 96
+   },
+   {
+    "episodes": 73,
+    "mean_return": 73.81884292585563,
+    "percent": 97
+   },
+   {
+    "episodes": 75,
+    "mean_return": 75.29046171454935,
+    "percent": 98
+   },
+   {
+    "episodes": 68,
+    "mean_return": 60.87988013026418,
+    "percent": 99
+   }
+  ],
+  "first_10pct_mean_return": -26.971191085413167,
+  "last_10pct_mean_return": 71.29113716173939,
+  "per_component": {
+   "actuator.cap": {
+    "episodes": 173,
+    "mean_return": 74.56958554771035,
+    "termination_codes": {
+     "1": 162,
+     "3": 11
+    }
+   },
+   "actuator.gain": {
+    "episodes": 166,
+    "mean_return": 74.4863077797033,
+    "termination_codes": {
+     "1": 155,
+     "3": 11
+    }
+   },
+   "actuator.lag": {
+    "episodes": 171,
+    "mean_return": 68.65682319952258,
+    "termination_codes": {
+     "1": 151,
+     "3": 20
+    }
+   },
+   "actuator.resistance": {
+    "episodes": 175,
+    "mean_return": 77.62437301017728,
+    "termination_codes": {
+     "1": 169,
+     "3": 6
+    }
+   },
+   "appearing": {
+    "episodes": 684,
+    "mean_return": 20.951788182467865,
+    "termination_codes": {
+     "1": 295,
+     "2": 102,
+     "3": 286,
+     "4": 1
+    }
+   },
+   "calm": {
+    "episodes": 2045,
+    "mean_return": 75.43186315110702,
+    "termination_codes": {
+     "1": 1935,
+     "3": 110
+    }
+   },
+   "current": {
+    "episodes": 685,
+    "mean_return": 73.0843010835698,
+    "termination_codes": {
+     "1": 645,
+     "3": 33,
+     "4": 7
+    }
+   },
+   "dynamic": {
+    "episodes": 676,
+    "mean_return": 46.050695162464585,
+    "termination_codes": {
+     "1": 459,
+     "2": 52,
+     "3": 163,
+     "4": 2
+    }
+   },
+   "perception.bias": {
+    "episodes": 169,
+    "mean_return": 71.21401593229798,
+    "termination_codes": {
+     "1": 153,
+     "3": 16
+    }
+   },
+   "perception.dropout": {
+    "episodes": 178,
+    "mean_return": 76.27835084707816,
+    "termination_codes": {
+     "1": 170,
+     "3": 8
+    }
+   },
+   "perception.latency": {
+    "episodes": 169,
+    "mean_return": 76.10687610560602,
+    "termination_codes": {
+     "1": 161,
+     "3": 8
+    }
+   },
+   "perception.noise": {
+    "episodes": 169,
+    "mean_return": 73.62532123500503,
+    "termination_codes": {
+     "1": 156,
+     "3": 13
+    }
+   },
+   "waves": {
+    "episodes": 684,
+    "mean_return": 74.25373730224163,
+    "termination_codes": {
+     "1": 639,
+     "3": 45
+    }
+   },
+   "wind": {
+    "episodes": 677,
+    "mean_return": 74.47377277355137,
+    "termination_codes": {
+     "1": 632,
+     "3": 45
+    }
+   }
+  }
+ },
+ "training_seed": 42,
+ "vehicle": "blueboat_v2",
+ "vessel": "blueboat",
+ "wall_time_s": 9838.165
+}

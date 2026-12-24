@@ -1,0 +1,16 @@
+{
+ "models": {
+  "RE43M2": {
+   "checkpoint": "skrl/ppo_reach_blueboat_s43_mixture/checkpoints/agent_32000.pt",
+   "checkpoint_sha256": "761066a9559ca1f75cdcbdb4ad89d17ffefb7a21eb219265f2130c918559f145",
+   "results_tar_sha256": "bc644955b42d6d92dd16b44c57dc47ddef16165177daf94ac332e5e64a0dd1a5",
+   "role": "exam",
+   "run": "RE-BB-43M2",
+   "seed": 43,
+   "selected": "p100 agent_32000",
+   "training_record_sha256": "0ebd93929e1c3a1b084773d06085a39f6697c8bb59c3d3e2b1cf8d69734c0a6d"
+  }
+ },
+ "sheet": "RUN20261212-04",
+ "task": "reach"
+}

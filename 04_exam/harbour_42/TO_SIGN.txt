@@ -1,0 +1,6 @@
+NOT SIGNED. The controller copies single lines into SIGNED.txt; every line opens one step of one chain only.
+chain 42, the void cell once more:          HARBFORMAL CHAIN 42 REJUDGE SIGNED ce8b91647c68505a78675f3a5463fdfabcd48eadea6b32eba542519e6fb674bb e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+chain 42, exam (41041), after that:        HARBFORMAL CHAIN 42 EXAM SIGNED ce8b91647c68505a78675f3a5463fdfabcd48eadea6b32eba542519e6fb674bb e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+chain 43, gate (11001), after its smoke:   HARBFORMAL CHAIN 43 GATE SIGNED ce8b91647c68505a78675f3a5463fdfabcd48eadea6b32eba542519e6fb674bb e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+chain 43, exam (41041), after its gate:    HARBFORMAL CHAIN 43 EXAM SIGNED ce8b91647c68505a78675f3a5463fdfabcd48eadea6b32eba542519e6fb674bb e681c83456b6de9bfbab0c9c5d72bc1da06071a5fe0faff72552c7b8cbaa8b7c
+Chain 42's gate is passed (ACCEPTED.json). Chain 43 also needs CHECK_11004_4080.txt for its smoke, gate and exam.

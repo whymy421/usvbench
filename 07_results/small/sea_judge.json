@@ -1,0 +1,999 @@
+{
+ "cells": {
+  "sea16_pid_h01": {
+   "gates": 58,
+   "line": 58,
+   "danger": 6,
+   "off": 0.628,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.778,
+    "off_range": [
+     0.622,
+     0.933
+    ],
+    "line": 57,
+    "line_range": [
+     51,
+     62
+    ]
+   }
+  },
+  "sea16_mppi_h01": {
+   "gates": 58,
+   "line": 49,
+   "danger": 6,
+   "off": 0.701,
+   "hit_off": false,
+   "hit_line": false,
+   "pred": {
+    "off": 0.929,
+    "off_range": [
+     0.743,
+     1.115
+    ],
+    "line": 39,
+    "line_range": [
+     30,
+     47
+    ]
+   }
+  },
+  "sea16_ppo_h01": {
+   "gates": 58,
+   "line": 58,
+   "danger": 6,
+   "off": 0.44,
+   "hit_off": false,
+   "hit_line": true,
+   "pred": {
+    "off": 0.69,
+    "off_range": [
+     0.552,
+     0.828
+    ],
+    "line": 59,
+    "line_range": [
+     55,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h02": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.597,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.63,
+    "off_range": [
+     0.504,
+     0.756
+    ],
+    "line": 63,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h02": {
+   "gates": 64,
+   "line": 56,
+   "danger": 0,
+   "off": 0.638,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.706,
+    "off_range": [
+     0.565,
+     0.847
+    ],
+    "line": 53,
+    "line_range": [
+     47,
+     60
+    ]
+   }
+  },
+  "sea16_ppo_h02": {
+   "gates": 63,
+   "line": 63,
+   "danger": 0,
+   "off": 0.499,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.493,
+    "off_range": [
+     0.393,
+     0.593
+    ],
+    "line": 63,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h03": {
+   "gates": 63,
+   "line": 58,
+   "danger": 1,
+   "off": 0.805,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.831,
+    "off_range": [
+     0.665,
+     0.997
+    ],
+    "line": 56,
+    "line_range": [
+     50,
+     61
+    ]
+   }
+  },
+  "sea16_mppi_h03": {
+   "gates": 63,
+   "line": 45,
+   "danger": 1,
+   "off": 0.886,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.995,
+    "off_range": [
+     0.796,
+     1.194
+    ],
+    "line": 38,
+    "line_range": [
+     29,
+     46
+    ]
+   }
+  },
+  "sea16_ppo_h03": {
+   "gates": 62,
+   "line": 62,
+   "danger": 2,
+   "off": 0.634,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.745,
+    "off_range": [
+     0.596,
+     0.894
+    ],
+    "line": 61,
+    "line_range": [
+     56,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h04": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.559,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.601,
+    "off_range": [
+     0.481,
+     0.722
+    ],
+    "line": 64,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h04": {
+   "gates": 64,
+   "line": 61,
+   "danger": 0,
+   "off": 0.566,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.651,
+    "off_range": [
+     0.52,
+     0.781
+    ],
+    "line": 58,
+    "line_range": [
+     52,
+     63
+    ]
+   }
+  },
+  "sea16_ppo_h04": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.416,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.463,
+    "off_range": [
+     0.363,
+     0.563
+    ],
+    "line": 64,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h05": {
+   "gates": 64,
+   "line": 63,
+   "danger": 0,
+   "off": 0.728,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.782,
+    "off_range": [
+     0.626,
+     0.938
+    ],
+    "line": 58,
+    "line_range": [
+     53,
+     63
+    ]
+   }
+  },
+  "sea16_mppi_h05": {
+   "gates": 64,
+   "line": 49,
+   "danger": 0,
+   "off": 0.831,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.912,
+    "off_range": [
+     0.729,
+     1.094
+    ],
+    "line": 44,
+    "line_range": [
+     36,
+     52
+    ]
+   }
+  },
+  "sea16_ppo_h05": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.495,
+   "hit_off": false,
+   "hit_line": true,
+   "pred": {
+    "off": 0.67,
+    "off_range": [
+     0.536,
+     0.804
+    ],
+    "line": 63,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h06": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.668,
+   "hit_off": true,
+   "hit_line": false,
+   "pred": {
+    "off": 0.783,
+    "off_range": [
+     0.627,
+     0.94
+    ],
+    "line": 58,
+    "line_range": [
+     53,
+     63
+    ]
+   }
+  },
+  "sea16_mppi_h06": {
+   "gates": 64,
+   "line": 56,
+   "danger": 0,
+   "off": 0.719,
+   "hit_off": false,
+   "hit_line": false,
+   "pred": {
+    "off": 0.971,
+    "off_range": [
+     0.777,
+     1.165
+    ],
+    "line": 41,
+    "line_range": [
+     33,
+     49
+    ]
+   }
+  },
+  "sea16_ppo_h06": {
+   "gates": 63,
+   "line": 63,
+   "danger": 1,
+   "off": 0.566,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.682,
+    "off_range": [
+     0.546,
+     0.819
+    ],
+    "line": 62,
+    "line_range": [
+     58,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h07": {
+   "gates": 64,
+   "line": 63,
+   "danger": 0,
+   "off": 0.721,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.711,
+    "off_range": [
+     0.569,
+     0.853
+    ],
+    "line": 61,
+    "line_range": [
+     56,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h07": {
+   "gates": 64,
+   "line": 50,
+   "danger": 0,
+   "off": 0.868,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.83,
+    "off_range": [
+     0.664,
+     0.996
+    ],
+    "line": 48,
+    "line_range": [
+     41,
+     56
+    ]
+   }
+  },
+  "sea16_ppo_h07": {
+   "gates": 63,
+   "line": 63,
+   "danger": 0,
+   "off": 0.545,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.587,
+    "off_range": [
+     0.47,
+     0.704
+    ],
+    "line": 64,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h08": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.585,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.608,
+    "off_range": [
+     0.487,
+     0.73
+    ],
+    "line": 64,
+    "line_range": [
+     60,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h08": {
+   "gates": 64,
+   "line": 62,
+   "danger": 0,
+   "off": 0.58,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.671,
+    "off_range": [
+     0.537,
+     0.806
+    ],
+    "line": 56,
+    "line_range": [
+     50,
+     62
+    ]
+   }
+  },
+  "sea16_ppo_h08": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.437,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.464,
+    "off_range": [
+     0.364,
+     0.564
+    ],
+    "line": 64,
+    "line_range": [
+     60,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h09": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.632,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.611,
+    "off_range": [
+     0.489,
+     0.734
+    ],
+    "line": 64,
+    "line_range": [
+     60,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h09": {
+   "gates": 64,
+   "line": 59,
+   "danger": 0,
+   "off": 0.657,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.677,
+    "off_range": [
+     0.541,
+     0.812
+    ],
+    "line": 56,
+    "line_range": [
+     50,
+     62
+    ]
+   }
+  },
+  "sea16_ppo_h09": {
+   "gates": 63,
+   "line": 63,
+   "danger": 1,
+   "off": 0.538,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.467,
+    "off_range": [
+     0.367,
+     0.567
+    ],
+    "line": 64,
+    "line_range": [
+     60,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h10": {
+   "gates": 64,
+   "line": 63,
+   "danger": 0,
+   "off": 0.715,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.705,
+    "off_range": [
+     0.564,
+     0.846
+    ],
+    "line": 61,
+    "line_range": [
+     56,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h10": {
+   "gates": 64,
+   "line": 47,
+   "danger": 0,
+   "off": 0.883,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.796,
+    "off_range": [
+     0.637,
+     0.956
+    ],
+    "line": 49,
+    "line_range": [
+     42,
+     56
+    ]
+   }
+  },
+  "sea16_ppo_h10": {
+   "gates": 63,
+   "line": 63,
+   "danger": 0,
+   "off": 0.61,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.571,
+    "off_range": [
+     0.457,
+     0.686
+    ],
+    "line": 64,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h11": {
+   "gates": 64,
+   "line": 61,
+   "danger": 0,
+   "off": 0.804,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.829,
+    "off_range": [
+     0.663,
+     0.995
+    ],
+    "line": 56,
+    "line_range": [
+     50,
+     62
+    ]
+   }
+  },
+  "sea16_mppi_h11": {
+   "gates": 64,
+   "line": 47,
+   "danger": 0,
+   "off": 0.935,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.983,
+    "off_range": [
+     0.786,
+     1.179
+    ],
+    "line": 41,
+    "line_range": [
+     33,
+     49
+    ]
+   }
+  },
+  "sea16_ppo_h11": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.532,
+   "hit_off": false,
+   "hit_line": true,
+   "pred": {
+    "off": 0.737,
+    "off_range": [
+     0.59,
+     0.885
+    ],
+    "line": 63,
+    "line_range": [
+     58,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h12": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.652,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.692,
+    "off_range": [
+     0.554,
+     0.831
+    ],
+    "line": 61,
+    "line_range": [
+     57,
+     64
+    ]
+   }
+  },
+  "sea16_mppi_h12": {
+   "gates": 64,
+   "line": 51,
+   "danger": 0,
+   "off": 0.753,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.765,
+    "off_range": [
+     0.612,
+     0.918
+    ],
+    "line": 50,
+    "line_range": [
+     43,
+     57
+    ]
+   }
+  },
+  "sea16_ppo_h12": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.466,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.547,
+    "off_range": [
+     0.438,
+     0.657
+    ],
+    "line": 64,
+    "line_range": [
+     59,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h13": {
+   "gates": 64,
+   "line": 54,
+   "danger": 0,
+   "off": 0.876,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.87,
+    "off_range": [
+     0.696,
+     1.044
+    ],
+    "line": 51,
+    "line_range": [
+     45,
+     58
+    ]
+   }
+  },
+  "sea16_mppi_h13": {
+   "gates": 64,
+   "line": 45,
+   "danger": 0,
+   "off": 1.009,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 1.016,
+    "off_range": [
+     0.812,
+     1.219
+    ],
+    "line": 38,
+    "line_range": [
+     29,
+     46
+    ]
+   }
+  },
+  "sea16_ppo_h13": {
+   "gates": 62,
+   "line": 62,
+   "danger": 2,
+   "off": 0.7,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.834,
+    "off_range": [
+     0.667,
+     1.001
+    ],
+    "line": 62,
+    "line_range": [
+     58,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h14": {
+   "gates": 62,
+   "line": 55,
+   "danger": 2,
+   "off": 0.783,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.803,
+    "off_range": [
+     0.643,
+     0.964
+    ],
+    "line": 57,
+    "line_range": [
+     51,
+     62
+    ]
+   }
+  },
+  "sea16_mppi_h14": {
+   "gates": 62,
+   "line": 43,
+   "danger": 2,
+   "off": 0.926,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.964,
+    "off_range": [
+     0.772,
+     1.157
+    ],
+    "line": 40,
+    "line_range": [
+     31,
+     48
+    ]
+   }
+  },
+  "sea16_ppo_h14": {
+   "gates": 61,
+   "line": 61,
+   "danger": 3,
+   "off": 0.561,
+   "hit_off": false,
+   "hit_line": true,
+   "pred": {
+    "off": 0.713,
+    "off_range": [
+     0.571,
+     0.856
+    ],
+    "line": 61,
+    "line_range": [
+     57,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h15": {
+   "gates": 64,
+   "line": 59,
+   "danger": 0,
+   "off": 0.848,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 0.848,
+    "off_range": [
+     0.678,
+     1.017
+    ],
+    "line": 55,
+    "line_range": [
+     49,
+     61
+    ]
+   }
+  },
+  "sea16_mppi_h15": {
+   "gates": 64,
+   "line": 45,
+   "danger": 0,
+   "off": 1.001,
+   "hit_off": true,
+   "hit_line": true,
+   "pred": {
+    "off": 1.025,
+    "off_range": [
+     0.82,
+     1.231
+    ],
+    "line": 38,
+    "line_range": [
+     30,
+     47
+    ]
+   }
+  },
+  "sea16_ppo_h15": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.553,
+   "hit_off": false,
+   "hit_line": true,
+   "pred": {
+    "off": 0.777,
+    "off_range": [
+     0.622,
+     0.933
+    ],
+    "line": 62,
+    "line_range": [
+     58,
+     64
+    ]
+   }
+  },
+  "sea16_pid_h16": {
+   "gates": 64,
+   "line": 57,
+   "danger": 0,
+   "off": 0.907,
+   "hit_off": true,
+   "hit_line": false,
+   "pred": {
+    "off": 1.0,
+    "off_range": [
+     0.8,
+     1.201
+    ],
+    "line": 40,
+    "line_range": [
+     32,
+     49
+    ]
+   }
+  },
+  "sea16_mppi_h16": {
+   "gates": 64,
+   "line": 41,
+   "danger": 0,
+   "off": 1.05,
+   "hit_off": true,
+   "hit_line": false,
+   "pred": {
+    "off": 1.207,
+    "off_range": [
+     0.966,
+     1.448
+    ],
+    "line": 28,
+    "line_range": [
+     20,
+     36
+    ]
+   }
+  },
+  "sea16_ppo_h16": {
+   "gates": 64,
+   "line": 64,
+   "danger": 0,
+   "off": 0.575,
+   "hit_off": false,
+   "hit_line": true,
+   "pred": {
+    "off": 1.121,
+    "off_range": [
+     0.897,
+     1.346
+    ],
+    "line": 61,
+    "line_range": [
+     56,
+     64
+    ]
+   }
+  }
+ },
+ "invalid": {},
+ "pairs": {
+  "mppi h01": [],
+  "ppo h01": [],
+  "mppi h02": [],
+  "ppo h02": [],
+  "mppi h03": [],
+  "ppo h03": [],
+  "mppi h04": [],
+  "ppo h04": [],
+  "mppi h05": [],
+  "ppo h05": [],
+  "mppi h06": [],
+  "ppo h06": [],
+  "mppi h07": [],
+  "ppo h07": [],
+  "mppi h08": [],
+  "ppo h08": [],
+  "mppi h09": [],
+  "ppo h09": [],
+  "mppi h10": [],
+  "ppo h10": [],
+  "mppi h11": [],
+  "ppo h11": [],
+  "mppi h12": [],
+  "ppo h12": [],
+  "mppi h13": [],
+  "ppo h13": [],
+  "mppi h14": [],
+  "ppo h14": [],
+  "mppi h15": [],
+  "ppo h15": [],
+  "mppi h16": [],
+  "ppo h16": []
+ }
+}

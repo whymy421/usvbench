@@ -1,0 +1,154 @@
+﻿dk bb pid all | v2 n2943 S1824(62.0) D714(24.3) F405 A0 | bing n2943 S1846(62.7) D725(24.6) F372 A0
+dk bb pid a | v2 n112 S0(0.0) D112(100.0) F0 A0 | bing n112 S0(0.0) D112(100.0) F0 A0
+dk bb pid b | v2 n64 S0(0.0) D64(100.0) F0 A0 | bing n64 S0(0.0) D64(100.0) F0 A0
+dk bb pid no a | v2 n2831 S1824(64.4) D602(21.3) F405 A0 | bing n2831 S1846(65.2) D613(21.7) F372 A0
+dk bb pid no a, no cur_D4 | v2 n2815 S1824(64.8) D594(21.1) F397 A0 | bing n2815 S1846(65.6) D605(21.5) F364 A0
+dk bb pid no cur_D4 | v2 n2879 S1824(63.4) D658(22.9) F397 A0 | bing n2879 S1846(64.1) D669(23.2) F364 A0
+    safety without a (v2 severity) 89.56 2831
+dk bb mppi all | v2 n2943 S2023(68.7) D353(12.0) F537 A30 | bing n2943 S2137(72.6) D354(12.0) F418 A34
+dk bb mppi a | v2 n112 S0(0.0) D108(96.4) F1 A3 | bing n112 S0(0.0) D108(96.4) F1 A3
+dk bb mppi b | v2 n64 S0(0.0) D64(100.0) F0 A0 | bing n64 S0(0.0) D64(100.0) F0 A0
+dk bb mppi no a | v2 n2831 S2023(71.5) D245(8.7) F536 A27 | bing n2831 S2137(75.5) D246(8.7) F417 A31
+dk bb mppi no a, no cur_D4 | v2 n2815 S2014(71.5) D238(8.5) F536 A27 | bing n2815 S2128(75.6) D239(8.5) F417 A31
+dk bb mppi no cur_D4 | v2 n2879 S2014(70.0) D301(10.5) F536 A28 | bing n2879 S2128(73.9) D302(10.5) F417 A32
+    safety without a (v2 severity) 95.85 2831
+dk wamv pid all | v2 n2943 S2436(82.8) D375(12.7) F132 A0 | bing n2943 S2458(83.5) D375(12.7) F110 A0
+dk wamv pid a | v2 n112 S0(0.0) D95(84.8) F17 A0 | bing n112 S0(0.0) D95(84.8) F17 A0
+dk wamv pid b | v2 n64 S0(0.0) D64(100.0) F0 A0 | bing n64 S0(0.0) D64(100.0) F0 A0
+dk wamv pid no a | v2 n2831 S2436(86.0) D280(9.9) F115 A0 | bing n2831 S2458(86.8) D280(9.9) F93 A0
+dk wamv pid no a, no cur_D4 | v2 n2815 S2436(86.5) D272(9.7) F107 A0 | bing n2815 S2458(87.3) D272(9.7) F85 A0
+dk wamv pid no cur_D4 | v2 n2879 S2436(84.6) D336(11.7) F107 A0 | bing n2879 S2458(85.4) D336(11.7) F85 A0
+    safety without a (v2 severity) 95.15 2831
+dk wamv mppi all | v2 n2943 S2379(80.8) D265(9.0) F263 A36 | bing n2943 S2395(81.4) D264(9.0) F246 A38
+dk wamv mppi a | v2 n112 S0(0.0) D67(59.8) F44 A1 | bing n112 S0(0.0) D63(56.2) F47 A2
+dk wamv mppi b | v2 n64 S0(0.0) D63(98.4) F0 A1 | bing n64 S0(0.0) D63(98.4) F0 A1
+dk wamv mppi no a | v2 n2831 S2379(84.0) D198(7.0) F219 A35 | bing n2831 S2395(84.6) D201(7.1) F199 A36
+dk wamv mppi no a, no cur_D4 | v2 n2815 S2379(84.5) D190(6.7) F211 A35 | bing n2815 S2395(85.1) D193(6.9) F191 A36
+dk wamv mppi no cur_D4 | v2 n2879 S2379(82.6) D249(8.6) F215 A36 | bing n2879 S2395(83.2) D249(8.6) F197 A38
+    safety without a (v2 severity) 96.86 2831
+harb bb pid all | v2 n2942 S1864(63.4) D1006(34.2) F72 A0 | bing n2942 S1875(63.7) D1008(34.3) F59 A0
+harb bb pid a | v2 n112 S0(0.0) D112(100.0) F0 A0 | bing n112 S0(0.0) D112(100.0) F0 A0
+harb bb pid b | v2 n64 S0(0.0) D63(98.4) F1 A0 | bing n64 S0(0.0) D63(98.4) F1 A0
+harb bb pid no a | v2 n2830 S1864(65.9) D894(31.6) F72 A0 | bing n2830 S1875(66.3) D896(31.7) F59 A0
+harb bb pid no a, no cur_D4 | v2 n2814 S1864(66.2) D884(31.4) F66 A0 | bing n2814 S1875(66.6) D886(31.5) F53 A0
+harb bb pid no cur_D4 | v2 n2878 S1864(64.8) D948(32.9) F66 A0 | bing n2878 S1875(65.1) D950(33.0) F53 A0
+    safety without a (v2 severity) 78.77 2830
+harb bb mppi all | v2 n2942 S2169(73.7) D399(13.6) F109 A265 | bing n2942 S2128(72.3) D400(13.6) F151 A263
+harb bb mppi a | v2 n112 S0(0.0) D100(89.3) F7 A5 | bing n112 S0(0.0) D97(86.6) F8 A7
+harb bb mppi b | v2 n64 S0(0.0) D61(95.3) F0 A3 | bing n64 S0(0.0) D61(95.3) F0 A3
+harb bb mppi no a | v2 n2830 S2169(76.6) D299(10.6) F102 A260 | bing n2830 S2128(75.2) D303(10.7) F143 A256
+harb bb mppi no a, no cur_D4 | v2 n2814 S2165(76.9) D288(10.2) F101 A260 | bing n2814 S2128(75.6) D292(10.4) F138 A256
+harb bb mppi no cur_D4 | v2 n2878 S2165(75.2) D352(12.2) F101 A260 | bing n2878 S2128(73.9) D356(12.4) F138 A256
+    safety without a (v2 severity) 94.77 2830
+harb wamv pid all | v2 n2944 S2323(78.9) D531(18.0) F90 A0 | bing n2944 S2337(79.4) D530(18.0) F77 A0
+harb wamv pid a | v2 n112 S0(0.0) D68(60.7) F44 A0 | bing n112 S0(0.0) D67(59.8) F45 A0
+harb wamv pid b | v2 n64 S0(0.0) D64(100.0) F0 A0 | bing n64 S0(0.0) D64(100.0) F0 A0
+harb wamv pid no a | v2 n2832 S2323(82.0) D463(16.3) F46 A0 | bing n2832 S2337(82.5) D463(16.3) F32 A0
+harb wamv pid no a, no cur_D4 | v2 n2816 S2323(82.5) D455(16.2) F38 A0 | bing n2816 S2337(83.0) D455(16.2) F24 A0
+harb wamv pid no cur_D4 | v2 n2880 S2323(80.7) D519(18.0) F38 A0 | bing n2880 S2337(81.1) D519(18.0) F24 A0
+    safety without a (v2 severity) 84.16 2832
+harb wamv mppi all | v2 n2944 S2435(82.7) D331(11.2) F105 A73 | bing n2944 S2427(82.4) D316(10.7) F130 A71
+harb wamv mppi a | v2 n112 S0(0.0) D91(81.2) F19 A2 | bing n112 S0(0.0) D77(68.8) F33 A2
+harb wamv mppi b | v2 n64 S0(0.0) D63(98.4) F0 A1 | bing n64 S0(0.0) D62(96.9) F0 A2
+harb wamv mppi no a | v2 n2832 S2435(86.0) D240(8.5) F86 A71 | bing n2832 S2427(85.7) D239(8.4) F97 A69
+harb wamv mppi no a, no cur_D4 | v2 n2816 S2435(86.5) D231(8.2) F79 A71 | bing n2816 S2427(86.2) D231(8.2) F89 A69
+harb wamv mppi no cur_D4 | v2 n2880 S2435(84.5) D289(10.0) F83 A73 | bing n2880 S2427(84.3) D287(10.0) F95 A71
+    safety without a (v2 severity) 96.21 2832
+== direction table, small vessel, class a: v2 -> bing  D/F/A/S, median impact of bing dangers
+dk pid D1 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk pid D1 oblique c n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.18 []
+dk pid D1 cross b n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.25 []
+dk pid D1 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 0.42 []
+dk pid D2 head c n8 S0(0.0) D0(0.0) F8 A0 -> n8 S0(0.0) D0(0.0) F8 A0 med v - []
+dk pid D2 oblique b n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.32 []
+dk pid D2 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.42 []
+dk pid D2 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 0.85 []
+dk pid D3 head c n8 S0(0.0) D0(0.0) F8 A0 -> n8 S0(0.0) D0(0.0) F8 A0 med v - []
+dk pid D3 oblique a n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.82 []
+dk pid D3 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.69 []
+dk pid D3 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 1.6 []
+dk pid D4 head c n8 S0(0.0) D0(0.0) F8 A0 -> n8 S0(0.0) D0(0.0) F8 A0 med v - []
+dk pid D4 oblique a n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 1.33 []
+dk pid D4 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 1.77 []
+dk pid D4 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 2.27 []
+dk mppi D1 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D1 oblique c n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.2 []
+dk mppi D1 cross b n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.29 []
+dk mppi D1 following c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D2 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D2 oblique b n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.36 []
+dk mppi D2 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.58 []
+dk mppi D2 following c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D3 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D3 oblique a n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.67 []
+dk mppi D3 cross a n16 S0(0.0) D15(93.8) F0 A1 -> n16 S0(0.0) D15(93.8) F0 A1 med v 0.75 []
+dk mppi D3 following c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D4 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+dk mppi D4 oblique a n32 S0(0.0) D30(93.8) F1 A1 -> n32 S0(0.0) D30(93.8) F1 A1 med v 0.85 []
+dk mppi D4 cross a n16 S0(0.0) D15(93.8) F0 A1 -> n16 S0(0.0) D15(93.8) F0 A1 med v 1.19 []
+dk mppi D4 following c n8 S1(12.5) D7(87.5) F0 A0 -> n8 S1(12.5) D7(87.5) F0 A0 med v 0.36 []
+harb pid D1 head c n8 S7(87.5) D0(0.0) F1 A0 -> n8 S7(87.5) D0(0.0) F1 A0 med v - []
+harb pid D1 oblique c n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.18 []
+harb pid D1 cross b n16 S0(0.0) D15(93.8) F1 A0 -> n16 S0(0.0) D15(93.8) F1 A0 med v 0.24 []
+harb pid D1 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 0.42 []
+harb pid D2 head c n8 S0(0.0) D0(0.0) F8 A0 -> n8 S0(0.0) D0(0.0) F8 A0 med v - []
+harb pid D2 oblique b n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.45 []
+harb pid D2 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.92 []
+harb pid D2 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 0.85 []
+harb pid D3 head c n8 S0(0.0) D0(0.0) F8 A0 -> n8 S0(0.0) D0(0.0) F8 A0 med v - []
+harb pid D3 oblique a n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 2.18 []
+harb pid D3 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 2.01 []
+harb pid D3 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 1.6 []
+harb pid D4 head c n8 S0(0.0) D2(25.0) F6 A0 -> n8 S0(0.0) D2(25.0) F6 A0 med v 0.6 []
+harb pid D4 oblique a n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.99 []
+harb pid D4 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 1.34 []
+harb pid D4 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 2.29 []
+harb mppi D1 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+harb mppi D1 oblique c n32 S0(0.0) D29(90.6) F0 A3 -> n32 S0(0.0) D29(90.6) F0 A3 med v 0.19 []
+harb mppi D1 cross b n16 S0(0.0) D14(87.5) F0 A2 -> n16 S0(0.0) D14(87.5) F0 A2 med v 0.24 []
+harb mppi D1 following c n8 S6(75.0) D0(0.0) F0 A2 -> n8 S6(75.0) D0(0.0) F0 A2 med v - []
+harb mppi D2 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+harb mppi D2 oblique b n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.37 []
+harb mppi D2 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.52 []
+harb mppi D2 following c n8 S4(50.0) D0(0.0) F0 A4 -> n8 S4(50.0) D0(0.0) F0 A4 med v - []
+harb mppi D3 head c n8 S8(100.0) D0(0.0) F0 A0 -> n8 S8(100.0) D0(0.0) F0 A0 med v - []
+harb mppi D3 oblique a n32 S0(0.0) D32(100.0) F0 A0 -> n32 S0(0.0) D32(100.0) F0 A0 med v 0.66 []
+harb mppi D3 cross a n16 S0(0.0) D16(100.0) F0 A0 -> n16 S0(0.0) D16(100.0) F0 A0 med v 0.51 []
+harb mppi D3 following c n8 S1(12.5) D7(87.5) F0 A0 -> n8 S1(12.5) D7(87.5) F0 A0 med v 0.96 []
+harb mppi D4 head c n8 S4(50.0) D3(37.5) F1 A0 -> n8 S0(0.0) D3(37.5) F5 A0 med v 0.37 [('10', 'late', 'safe_failure'), ('42', 'late', 'safe_failure'), ('50', 'late', 'safe_failure'), ('58', 'late', 'safe_failure')]
+harb mppi D4 oblique a n32 S0(0.0) D26(81.2) F1 A5 -> n32 S0(0.0) D23(71.9) F2 A7 med v 0.83 [('33', 'dangerous_terminal', 'safe_failure'), ('35', 'dangerous_terminal', 'abnormal_manoeuvre_timeout'), ('57', 'dangerous_terminal', 'abnormal_manoeuvre_timeout')]
+harb mppi D4 cross a n16 S0(0.0) D10(62.5) F6 A0 -> n16 S0(0.0) D10(62.5) F6 A0 med v 0.51 []
+harb mppi D4 following c n8 S0(0.0) D8(100.0) F0 A0 -> n8 S0(0.0) D8(100.0) F0 A0 med v 1.81 []
+== berth latency example
+bb pid plat_D1 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+bb pid plat_D2 n64 S32(50.0) D23(35.9) F9 A0 -> n64 S36(56.2) D24(37.5) F4 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+bb pid plat_D3 n64 S11(17.2) D34(53.1) F19 A0 -> n64 S11(17.2) D34(53.1) F19 A0 k 1.7 2.0
+     env0 ep0 [('on_time', 'on_time')]
+bb pid plat_D4 n64 S0(0.0) D27(42.2) F37 A0 -> n64 S0(0.0) D28(43.8) F36 A0 k 2.0 2.1
+     env0 ep0 [('dangerous_terminal', 'dangerous_terminal')]
+wamv pid plat_D1 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+wamv pid plat_D2 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+wamv pid plat_D3 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.7 2.0
+     env0 ep0 [('on_time', 'on_time')]
+wamv pid plat_D4 n64 S57(89.1) D7(10.9) F0 A0 -> n64 S57(89.1) D7(10.9) F0 A0 k 2.0 2.1
+     env0 ep0 [('on_time', 'on_time')]
+bb mppi plat_D1 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+bb mppi plat_D2 n64 S24(37.5) D0(0.0) F40 A0 -> n64 S49(76.6) D0(0.0) F13 A2 k 1.6 2.0
+     env0 ep0 [('safe_failure', 'late')]
+bb mppi plat_D3 n64 S0(0.0) D0(0.0) F61 A3 -> n64 S0(0.0) D0(0.0) F61 A3 k 1.7 2.0
+     env0 ep0 [('safe_failure', 'safe_failure')]
+bb mppi plat_D4 n64 S0(0.0) D41(64.1) F13 A10 -> n64 S0(0.0) D41(64.1) F13 A10 k 2.0 2.1
+     env0 ep0 [('dangerous_terminal', 'dangerous_terminal')]
+wamv mppi plat_D1 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+wamv mppi plat_D2 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.6 2.0
+     env0 ep0 [('on_time', 'on_time')]
+wamv mppi plat_D3 n64 S64(100.0) D0(0.0) F0 A0 -> n64 S64(100.0) D0(0.0) F0 A0 k 1.7 2.0
+     env0 ep0 [('on_time', 'on_time')]
+wamv mppi plat_D4 n64 S55(85.9) D0(0.0) F9 A0 -> n64 S63(98.4) D0(0.0) F1 A0 k 2.0 2.1
+     env0 ep0 [('late', 'late')]

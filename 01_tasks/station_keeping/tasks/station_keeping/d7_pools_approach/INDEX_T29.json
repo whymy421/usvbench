@@ -1,0 +1,103 @@
+{
+ "pools": {
+  "blueboat_v2/tier2/seed41041__t29_top_speed_v1_ft1": {
+   "file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft1.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "0f74d35b8dc77cc90bd98a02884c259705112b40ae3ce0796d76698c450a454d",
+   "seed": 41041,
+   "sha256": "d65556c7813fd1704c687db15f00be50d954baa942850f002bb16aa810e9442f",
+   "witness_file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft1.witnesses.json",
+   "witness_sha256": "2a16d435cee0e1a65d02d7ac3ca450d861f3e2b41360d588b445a9023fb1aa75"
+  },
+  "blueboat_v2/tier2/seed41041__t29_top_speed_v1_ft2": {
+   "file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft2.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "0f74d35b8dc77cc90bd98a02884c259705112b40ae3ce0796d76698c450a454d",
+   "seed": 41041,
+   "sha256": "927efad59b05fe6aa0c3af60438c3a709951e17cdd5fba18388d2c72babf0cb9",
+   "witness_file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft2.witnesses.json",
+   "witness_sha256": "2a16d435cee0e1a65d02d7ac3ca450d861f3e2b41360d588b445a9023fb1aa75"
+  },
+  "blueboat_v2/tier2/seed41041__t29_top_speed_v1_ft3": {
+   "file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft3.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "0f74d35b8dc77cc90bd98a02884c259705112b40ae3ce0796d76698c450a454d",
+   "seed": 41041,
+   "sha256": "d9613cc82ab8e4f4178672c34f010dc8394d6236dcdad109719ac64190b91135",
+   "witness_file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft3.witnesses.json",
+   "witness_sha256": "2a16d435cee0e1a65d02d7ac3ca450d861f3e2b41360d588b445a9023fb1aa75"
+  },
+  "blueboat_v2/tier2/seed41041__t29_top_speed_v1_ft4": {
+   "file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft4.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "0f74d35b8dc77cc90bd98a02884c259705112b40ae3ce0796d76698c450a454d",
+   "seed": 41041,
+   "sha256": "eee1011342b6de5cf7063dfdf53b7a3b9cbf48f1cb65a9e32f27e071a7778c86",
+   "witness_file": "station_keeping_blueboat_v2_tier2_seed41041__t29_top_speed_v1_ft4.witnesses.json",
+   "witness_sha256": "2a16d435cee0e1a65d02d7ac3ca450d861f3e2b41360d588b445a9023fb1aa75"
+  },
+  "wamv_vrx_v2_opt1/tier2/seed41041__t29_top_speed_v1_ft1": {
+   "file": "station_keeping_wamv_vrx_v2_opt1_tier2_seed41041__t29_top_speed_v1_ft1.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "0f74d35b8dc77cc90bd98a02884c259705112b40ae3ce0796d76698c450a454d",
+   "seed": 41041,
+   "sha256": "115912557d93867679e88a71f9369a911cc1f973f675799f3dd6d7c30273e58d",
+   "witness_file": "station_keeping_wamv_vrx_v2_opt1_tier2_seed41041__t29_top_speed_v1_ft1.witnesses.json",
+   "witness_sha256": "f448d9b0f90708f8714ed01b856d8e571856dbc75bb443daa4cca6f02e4b6fff"
+  },
+  "wamv_vrx_v2_opt1/tier2/seed41041__t29_top_speed_v1_ft2": {
+   "file": "station_keeping_wamv_vrx_v2_opt1_tier2_seed41041__t29_top_speed_v1_ft2.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "0f74d35b8dc77cc90bd98a02884c259705112b40ae3ce0796d76698c450a454d",
+   "seed": 41041,
+   "sha256": "ac6e18e1e260cf49cc89dc62116122ccfda77aa05080b85f3f2150124b75c413",
+   "witness_file": "station_keeping_wamv_vrx_v2_opt1_tier2_seed41041__t29_top_speed_v1_ft2.witnesses.json",
+   "witness_sha256": "f448d9b0f90708f8714ed01b856d8e571856dbc75bb443daa4cca6f02e4b6fff"
+  },
+  "wamv_vrx_v2_opt1/tier2/seed41041__t29_top_speed_v1_ft3": {
+   "file": "station_keeping_wamv_vrx_v2_opt1_tier2_seed41041__t29_top_speed_v1_ft3.json",
+   "grid": {
+    "episodes": 2,
+    "episodes_admitted": 3,
+    "num_envs": 64,
+    "overflow_episodes": 1
+   },
+   "pool_digest": "4e4d1edf6e7618f0aca601c769332a735a8800d387439332386d747e9ad6c1ac",
+   "seed": 41041,
+   "sha256": "cac877d8b48d51f903c3f6d72b7a2bf47f2f2a7e914a282ef439b1d0b5f23f05",
+   "witness_file": "station_keeping_wamv_vrx_v2_opt1_tier2_seed41041__t29_top_speed_v1_ft3.witnesses.json",
+   "witness_sha256": "0739a2b6bed671042123b95e4ebb4b0f750190bbcffaddd51dbae2142e58869c"
+  }
+ },
+ "schema": "usvbench.f4.station_d7_pool_index/1"
+}

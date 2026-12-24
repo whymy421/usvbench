@@ -1,0 +1,14 @@
+﻿group,condition,unit,D1,D2,D3,D4
+Environment,Wind,m/s,3,6,9,12
+Environment,Waves,m,0.125,0.25,0.5,1.0
+Environment,Current,m/s,0.25,0.5,1.0,1.5
+Actuation,Thrust ceiling,% remaining,90,75,50,25
+Actuation,One-sided thrust loss,% remaining,95,85,70,50
+Actuation,Actuator lag,s,0.05,0.1,0.25,0.5
+Actuation,Added drag,× baseline,1.1,1.25,1.5,2.0
+Sensing,Position noise,m,0.02,0.1,0.4,1.0
+Sensing,Position bias,m,0.05,0.2,0.5,1.0
+Sensing,Sensing delay,s,0.05,0.1,0.25,0.5
+Sensing,Sensing dropout,s,0.1,0.3,1.0,3.0
+Obstacle hazards,Approaching vessel,× avoidance time,—,—,2,1.25
+Obstacle hazards,Appearing obstacle,× avoidance time,4,3,2,1.25

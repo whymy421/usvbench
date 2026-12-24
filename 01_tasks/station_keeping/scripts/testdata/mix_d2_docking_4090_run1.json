@@ -1,0 +1,803 @@
+{
+ "files": {
+  "docking_park": {
+   "lines": [
+    {
+     "a11": {
+      "control_dt_s": 0.016666666666666666,
+      "has_lines": true,
+      "switches": {
+       "budget_rule": "old",
+       "curriculum": "off",
+       "curriculum_promote_on": "success",
+       "decision_hz": 10,
+       "dock_circle_rule": "old",
+       "dock_curriculum": "formal",
+       "dock_danger_by_stage": "off",
+       "dock_promote_by": "validation",
+       "dock_promote_count": "referee",
+       "dock_promote_on": "success",
+       "dock_top_mix": "mixed",
+       "gamma_rule": "vnext",
+       "mixture_exceptions": "old",
+       "obs_clock": "on",
+       "obs_dock_motion": "on",
+       "obs_frames": 1,
+       "obs_frames_reproject": "interp_fill",
+       "obs_line": "off",
+       "obs_sk_timer": "off",
+       "obs_speed_norm": "vessel_top",
+       "obs_yawrate_norm": "fixed",
+       "route_starts": "off",
+       "rw_astern": "vnext",
+       "rw_astern_event": "vnext",
+       "rw_circle": "on",
+       "rw_dock_bowl": "off",
+       "rw_dock_entry": "off",
+       "rw_dock_hold": "off",
+       "rw_dock_r1": "on",
+       "rw_line": "off",
+       "rw_obstacle": "vnext",
+       "rw_offline": "off",
+       "rw_progress_amp": "vnext",
+       "rw_progress_clawback": "off",
+       "rw_route": "off",
+       "rw_scale": "old",
+       "rw_sk_window": "off",
+       "rw_terminal": "tiers5",
+       "rw_terminal_dangerous": 5.0,
+       "rw_time_cost": "vnext"
+      },
+      "tiers5": true,
+      "uncapped": true
+     },
+     "appearing_wired": false,
+     "code_tree_sha256": "57f7522fa7e0f221ca186c14f49ea5e4542c707303c082835bd73de471296dbb",
+     "control_dt_s": 0.016666666666666666,
+     "hazard_rule": "state_anchored_v4",
+     "headway_ratios": null,
+     "health_steps": 20,
+     "hs_m": {
+      "1": 0.125,
+      "2": 0.25
+     },
+     "kind": "header",
+     "meta": {
+      "probe": {
+       "driver": "park",
+       "steps": 8400
+      },
+      "purpose": "training_smoke"
+     },
+     "mixture_sha256": "6f7c079bffa39bbbb01c9bec45e300563815793d476d4ec294157f232d94f6ed",
+     "mode": "d1_d2",
+     "physics_dt_s": 0.008333333333333333,
+     "referee": "vnext",
+     "referee_inputs": {
+      "a11_kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+      "dwell_s": 5.0,
+      "kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+      "runtime_margin": 1.2,
+      "u_top_mps": 3.000326502719915
+     },
+     "run": "e08a0ade81fc45a6b7ac87f0663043f5",
+     "sa_channels": [],
+     "sa_mode": null,
+     "sa_rule": null,
+     "schema": "usvbench.mix_d2_evidence/7",
+     "task": "docking",
+     "ttc_ratios": null,
+     "vessel": "blueboat_v2"
+    },
+    {
+     "component": "calm",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.583333333333332,
+       "episode_deadline_s": 21.583333333333332,
+       "extreme_time_s": 21.573196268780187,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.25,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.125
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.583333333333332,
+     "env": 41,
+     "episode": 0,
+     "kind": "episode",
+     "level": 0,
+     "line_short": null,
+     "run": "e08a0ade81fc45a6b7ac87f0663043f5",
+     "runtime_cap": {
+      "components": [],
+      "extended": false,
+      "extreme_time_s": 21.573196268780187,
+      "frozen_deadline_s": 43.25,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.25,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.887835522536225
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "perception.dropout",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.616666666666667,
+       "episode_deadline_s": 21.616666666666667,
+       "extreme_time_s": 21.616524886476345,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.35,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.175
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.616666666666667,
+     "env": 63,
+     "episode": 0,
+     "kind": "episode",
+     "level": 1,
+     "line_short": null,
+     "run": "e08a0ade81fc45a6b7ac87f0663043f5",
+     "runtime_cap": {
+      "components": [
+       "perception.dropout_D1"
+      ],
+      "extended": false,
+      "extreme_time_s": 21.616524886476345,
+      "frozen_deadline_s": 43.35,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.35,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.939829863771614
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "perception.noise",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.633333333333333,
+       "episode_deadline_s": 21.633333333333333,
+       "extreme_time_s": 21.63096775904173,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.38333333333333,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.191666666666666
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.633333333333333,
+     "env": 19,
+     "episode": 0,
+     "kind": "episode",
+     "level": 2,
+     "line_short": null,
+     "run": "e08a0ade81fc45a6b7ac87f0663043f5",
+     "runtime_cap": {
+      "components": [
+       "perception.noise_D2"
+      ],
+      "extended": false,
+      "extreme_time_s": 21.63096775904173,
+      "frozen_deadline_s": 43.38333333333333,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.38333333333333,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.957161310850076
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "assigned_episode_starts_by_level": {
+      "actuator.cap@D1": 9,
+      "actuator.cap@D2": 6,
+      "actuator.gain@D1": 6,
+      "actuator.gain@D2": 10,
+      "actuator.lag@D1": 5,
+      "actuator.lag@D2": 8,
+      "actuator.resistance@D1": 10,
+      "actuator.resistance@D2": 10,
+      "calm@D0": 131,
+      "current@D1": 40,
+      "current@D2": 31,
+      "perception.bias@D1": 7,
+      "perception.bias@D2": 3,
+      "perception.dropout@D1": 6,
+      "perception.dropout@D2": 4,
+      "perception.latency@D1": 10,
+      "perception.latency@D2": 2,
+      "perception.noise@D1": 13,
+      "perception.noise@D2": 9,
+      "waves@D1": 29,
+      "waves@D2": 38,
+      "wind@D1": 27,
+      "wind@D2": 33
+     },
+     "delivery": null,
+     "kind": "end",
+     "run": "e08a0ade81fc45a6b7ac87f0663043f5"
+    }
+   ],
+   "lines_total": 519,
+   "sha256": "6fe71baa83b28a263c18fd0a5a3fabb0b218507109ff5253a9f721bef372ad8b"
+  },
+  "docking_seek": {
+   "lines": [
+    {
+     "a11": {
+      "control_dt_s": 0.016666666666666666,
+      "has_lines": true,
+      "switches": {
+       "budget_rule": "old",
+       "curriculum": "off",
+       "curriculum_promote_on": "success",
+       "decision_hz": 10,
+       "dock_circle_rule": "old",
+       "dock_curriculum": "formal",
+       "dock_danger_by_stage": "off",
+       "dock_promote_by": "validation",
+       "dock_promote_count": "referee",
+       "dock_promote_on": "success",
+       "dock_top_mix": "mixed",
+       "gamma_rule": "vnext",
+       "mixture_exceptions": "old",
+       "obs_clock": "on",
+       "obs_dock_motion": "on",
+       "obs_frames": 1,
+       "obs_frames_reproject": "interp_fill",
+       "obs_line": "off",
+       "obs_sk_timer": "off",
+       "obs_speed_norm": "vessel_top",
+       "obs_yawrate_norm": "fixed",
+       "route_starts": "off",
+       "rw_astern": "vnext",
+       "rw_astern_event": "vnext",
+       "rw_circle": "on",
+       "rw_dock_bowl": "off",
+       "rw_dock_entry": "off",
+       "rw_dock_hold": "off",
+       "rw_dock_r1": "on",
+       "rw_line": "off",
+       "rw_obstacle": "vnext",
+       "rw_offline": "off",
+       "rw_progress_amp": "vnext",
+       "rw_progress_clawback": "off",
+       "rw_route": "off",
+       "rw_scale": "old",
+       "rw_sk_window": "off",
+       "rw_terminal": "tiers5",
+       "rw_terminal_dangerous": 5.0,
+       "rw_time_cost": "vnext"
+      },
+      "tiers5": true,
+      "uncapped": true
+     },
+     "appearing_wired": false,
+     "code_tree_sha256": "57f7522fa7e0f221ca186c14f49ea5e4542c707303c082835bd73de471296dbb",
+     "control_dt_s": 0.016666666666666666,
+     "hazard_rule": "state_anchored_v4",
+     "headway_ratios": null,
+     "health_steps": 20,
+     "hs_m": {
+      "1": 0.125,
+      "2": 0.25
+     },
+     "kind": "header",
+     "meta": {
+      "probe": {
+       "driver": "seek",
+       "steps": 8400
+      },
+      "purpose": "training_smoke"
+     },
+     "mixture_sha256": "6f7c079bffa39bbbb01c9bec45e300563815793d476d4ec294157f232d94f6ed",
+     "mode": "d1_d2",
+     "physics_dt_s": 0.008333333333333333,
+     "referee": "vnext",
+     "referee_inputs": {
+      "a11_kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+      "dwell_s": 5.0,
+      "kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+      "runtime_margin": 1.2,
+      "u_top_mps": 3.000326502719915
+     },
+     "run": "ae6757e9d54241dca3cae71e68f86ba9",
+     "sa_channels": [],
+     "sa_mode": null,
+     "sa_rule": null,
+     "schema": "usvbench.mix_d2_evidence/7",
+     "task": "docking",
+     "ttc_ratios": null,
+     "vessel": "blueboat_v2"
+    },
+    {
+     "component": "calm",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.583333333333332,
+       "episode_deadline_s": 21.583333333333332,
+       "extreme_time_s": 21.573196268780187,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.25,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.125
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.583333333333332,
+     "env": 41,
+     "episode": 0,
+     "kind": "episode",
+     "level": 0,
+     "line_short": null,
+     "run": "ae6757e9d54241dca3cae71e68f86ba9",
+     "runtime_cap": {
+      "components": [],
+      "extended": false,
+      "extreme_time_s": 21.573196268780187,
+      "frozen_deadline_s": 43.25,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.25,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.887835522536225
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "perception.dropout",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.616666666666667,
+       "episode_deadline_s": 21.616666666666667,
+       "extreme_time_s": 21.616524886476345,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.35,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.175
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.616666666666667,
+     "env": 63,
+     "episode": 0,
+     "kind": "episode",
+     "level": 1,
+     "line_short": null,
+     "run": "ae6757e9d54241dca3cae71e68f86ba9",
+     "runtime_cap": {
+      "components": [
+       "perception.dropout_D1"
+      ],
+      "extended": false,
+      "extreme_time_s": 21.616524886476345,
+      "frozen_deadline_s": 43.35,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.35,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.939829863771614
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "perception.noise",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.633333333333333,
+       "episode_deadline_s": 21.633333333333333,
+       "extreme_time_s": 21.63096775904173,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.38333333333333,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.191666666666666
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.633333333333333,
+     "env": 19,
+     "episode": 0,
+     "kind": "episode",
+     "level": 2,
+     "line_short": null,
+     "run": "ae6757e9d54241dca3cae71e68f86ba9",
+     "runtime_cap": {
+      "components": [
+       "perception.noise_D2"
+      ],
+      "extended": false,
+      "extreme_time_s": 21.63096775904173,
+      "frozen_deadline_s": 43.38333333333333,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.38333333333333,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.957161310850076
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "assigned_episode_starts_by_level": {
+      "actuator.cap@D1": 9,
+      "actuator.cap@D2": 6,
+      "actuator.gain@D1": 6,
+      "actuator.gain@D2": 10,
+      "actuator.lag@D1": 5,
+      "actuator.lag@D2": 8,
+      "actuator.resistance@D1": 10,
+      "actuator.resistance@D2": 10,
+      "calm@D0": 131,
+      "current@D1": 40,
+      "current@D2": 31,
+      "perception.bias@D1": 7,
+      "perception.bias@D2": 3,
+      "perception.dropout@D1": 6,
+      "perception.dropout@D2": 4,
+      "perception.latency@D1": 10,
+      "perception.latency@D2": 2,
+      "perception.noise@D1": 13,
+      "perception.noise@D2": 9,
+      "waves@D1": 29,
+      "waves@D2": 38,
+      "wind@D1": 27,
+      "wind@D2": 33
+     },
+     "delivery": null,
+     "kind": "end",
+     "run": "ae6757e9d54241dca3cae71e68f86ba9"
+    }
+   ],
+   "lines_total": 519,
+   "sha256": "740c10e68d1954fa5dbc9eeae54a2cc5e0d6d39c8dfffe337e870a093f58419a"
+  },
+  "docking_train": {
+   "lines": [
+    {
+     "a11": {
+      "control_dt_s": 0.016666666666666666,
+      "has_lines": true,
+      "switches": {
+       "budget_rule": "old",
+       "curriculum": "off",
+       "curriculum_promote_on": "success",
+       "decision_hz": 10,
+       "dock_circle_rule": "old",
+       "dock_curriculum": "formal",
+       "dock_danger_by_stage": "off",
+       "dock_promote_by": "validation",
+       "dock_promote_count": "referee",
+       "dock_promote_on": "success",
+       "dock_top_mix": "mixed",
+       "gamma_rule": "vnext",
+       "mixture_exceptions": "old",
+       "obs_clock": "on",
+       "obs_dock_motion": "on",
+       "obs_frames": 1,
+       "obs_frames_reproject": "interp_fill",
+       "obs_line": "off",
+       "obs_sk_timer": "off",
+       "obs_speed_norm": "vessel_top",
+       "obs_yawrate_norm": "fixed",
+       "route_starts": "off",
+       "rw_astern": "vnext",
+       "rw_astern_event": "vnext",
+       "rw_circle": "on",
+       "rw_dock_bowl": "off",
+       "rw_dock_entry": "off",
+       "rw_dock_hold": "off",
+       "rw_dock_r1": "on",
+       "rw_line": "off",
+       "rw_obstacle": "vnext",
+       "rw_offline": "off",
+       "rw_progress_amp": "vnext",
+       "rw_progress_clawback": "off",
+       "rw_route": "off",
+       "rw_scale": "old",
+       "rw_sk_window": "off",
+       "rw_terminal": "tiers5",
+       "rw_terminal_dangerous": 5.0,
+       "rw_time_cost": "vnext"
+      },
+      "tiers5": true,
+      "uncapped": true
+     },
+     "appearing_wired": false,
+     "code_tree_sha256": "57f7522fa7e0f221ca186c14f49ea5e4542c707303c082835bd73de471296dbb",
+     "control_dt_s": 0.016666666666666666,
+     "hazard_rule": "state_anchored_v4",
+     "headway_ratios": null,
+     "health_steps": 20,
+     "hs_m": {
+      "1": 0.125,
+      "2": 0.25
+     },
+     "kind": "header",
+     "meta": {
+      "probe": null,
+      "purpose": "training_smoke"
+     },
+     "mixture_sha256": "6f7c079bffa39bbbb01c9bec45e300563815793d476d4ec294157f232d94f6ed",
+     "mode": "d1_d2",
+     "physics_dt_s": 0.008333333333333333,
+     "referee": "vnext",
+     "referee_inputs": {
+      "a11_kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+      "dwell_s": 5.0,
+      "kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+      "runtime_margin": 1.2,
+      "u_top_mps": 3.000326502719915
+     },
+     "run": "7212fb8670b94a15ab07bed6d39ca78e",
+     "sa_channels": [],
+     "sa_mode": null,
+     "sa_rule": null,
+     "schema": "usvbench.mix_d2_evidence/7",
+     "task": "docking",
+     "ttc_ratios": null,
+     "vessel": "blueboat_v2"
+    },
+    {
+     "component": "calm",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.583333333333332,
+       "episode_deadline_s": 21.583333333333332,
+       "extreme_time_s": 21.573196268780187,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.25,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.125
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.583333333333332,
+     "env": 41,
+     "episode": 0,
+     "kind": "episode",
+     "level": 0,
+     "line_short": null,
+     "run": "7212fb8670b94a15ab07bed6d39ca78e",
+     "runtime_cap": {
+      "components": [],
+      "extended": false,
+      "extreme_time_s": 21.573196268780187,
+      "frozen_deadline_s": 43.25,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.25,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.887835522536225
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "perception.dropout",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.616666666666667,
+       "episode_deadline_s": 21.616666666666667,
+       "extreme_time_s": 21.616524886476345,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.35,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.175
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.616666666666667,
+     "env": 63,
+     "episode": 0,
+     "kind": "episode",
+     "level": 1,
+     "line_short": null,
+     "run": "7212fb8670b94a15ab07bed6d39ca78e",
+     "runtime_cap": {
+      "components": [
+       "perception.dropout_D1"
+      ],
+      "extended": false,
+      "extreme_time_s": 21.616524886476345,
+      "frozen_deadline_s": 43.35,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.35,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.939829863771614
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "perception.noise",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 21.633333333333333,
+       "episode_deadline_s": 21.633333333333333,
+       "extreme_time_s": 21.63096775904173,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 43.38333333333333,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.191666666666666
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 21.633333333333333,
+     "env": 19,
+     "episode": 0,
+     "kind": "episode",
+     "level": 2,
+     "line_short": null,
+     "run": "7212fb8670b94a15ab07bed6d39ca78e",
+     "runtime_cap": {
+      "components": [
+       "perception.noise_D2"
+      ],
+      "extended": false,
+      "extreme_time_s": 21.63096775904173,
+      "frozen_deadline_s": 43.38333333333333,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 43.38333333333333,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 25.957161310850076
+     },
+     "sa_channels": [],
+     "termination": "timeout",
+     "validation": false
+    },
+    {
+     "component": "calm",
+     "deadline": {
+      "a11_lines": {
+       "a11_deadline_s": 22.066666666666666,
+       "episode_deadline_s": 22.066666666666666,
+       "extreme_time_s": 22.05703249972061,
+       "extreme_uncapped": true,
+       "frozen_deadline_s": 44.36666666666667,
+       "k_extreme": 2.6,
+       "k_source": "calm",
+       "route_length_m": 19.683333333333334
+      },
+      "clock_offset_s": 0.0,
+      "route_starts": false,
+      "rule": "a11_tiers5",
+      "twin_deadline_s": null
+     },
+     "elapsed_s": 14.683333333333334,
+     "env": 55,
+     "episode": 6,
+     "kind": "episode",
+     "level": 0,
+     "line_short": null,
+     "run": "7212fb8670b94a15ab07bed6d39ca78e",
+     "runtime_cap": {
+      "components": [],
+      "extended": false,
+      "extreme_time_s": 22.05703249972061,
+      "frozen_deadline_s": 44.36666666666667,
+      "k_extreme": 2.6,
+      "k_extreme_source": "calm",
+      "route_length_source": "frozen_deadline",
+      "rule": "max(frozen deadline, first control tick >= 1.2 x extreme time); extreme not capped (owner decision 2026-11-26; margin todo D01)",
+      "runtime_cap_s": 44.36666666666667,
+      "runtime_margin": 1.2,
+      "runtime_margin_time_s": 26.46843899966473
+     },
+     "sa_channels": [],
+     "termination": "collision",
+     "validation": true
+    },
+    {
+     "assigned_episode_starts_by_level": {
+      "actuator.cap@D1": 16,
+      "actuator.cap@D2": 13,
+      "actuator.gain@D1": 11,
+      "actuator.gain@D2": 15,
+      "actuator.lag@D1": 13,
+      "actuator.lag@D2": 14,
+      "actuator.resistance@D1": 21,
+      "actuator.resistance@D2": 18,
+      "calm@D0": 251,
+      "current@D1": 58,
+      "current@D2": 58,
+      "perception.bias@D1": 20,
+      "perception.bias@D2": 11,
+      "perception.dropout@D1": 13,
+      "perception.dropout@D2": 15,
+      "perception.latency@D1": 14,
+      "perception.latency@D2": 15,
+      "perception.noise@D1": 20,
+      "perception.noise@D2": 20,
+      "waves@D1": 60,
+      "waves@D2": 66,
+      "wind@D1": 68,
+      "wind@D2": 58
+     },
+     "delivery": null,
+     "kind": "end",
+     "run": "7212fb8670b94a15ab07bed6d39ca78e"
+    }
+   ],
+   "lines_total": 1027,
+   "sha256": "044010af04e81a9ae3a815844760646da86c321223b4c725332a0c4fbfa41b29"
+  }
+ },
+ "source": "4090 smoke <LOCAL>/dockmix_local_smoke_6cae350\\run_1\\smoke (tree 57f7522f, 2026-12-11)"
+}

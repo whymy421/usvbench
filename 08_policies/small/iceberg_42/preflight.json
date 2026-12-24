@@ -1,0 +1,1436 @@
+{
+ "a11": {
+  "budget": {
+   "control_ticks_per_env": 192000,
+   "explicit": true,
+   "hold_ticks": 6,
+   "old_default_ppo_steps_per_env": 96000,
+   "old_default_simulated_s_per_env": 1600.0,
+   "ppo_steps_per_env": 32000,
+   "rule": "simulated seconds per env = PPO steps x hold ticks / 60 Hz; same simulated time as the old runs = old default steps / hold ticks (controller decision 2026-11-26 no. 3)",
+   "simulated_s_per_env": 3200.0,
+   "simulated_time_ratio_to_old_default": 2.0
+  },
+  "carrier": "hazard_nav",
+  "code9_reward": -60.0,
+  "control_hz": 60,
+  "curriculum": null,
+  "dock_danger_values": null,
+  "dock_r1_params": null,
+  "gamma_vnext": {
+   "N": 1147.7667503447283,
+   "decision_hz": 10,
+   "dwell_s": 0.0,
+   "extreme_time_max_s": 114.77667503447282,
+   "gamma": 0.999805603480516,
+   "k_extreme_max": 5.3,
+   "kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+   "max_deadline_s": 129.95,
+   "route_length_max_m": 64.975,
+   "route_length_source": "frozen_deadline",
+   "rule": "gamma = 0.8 ** (1 / N), N = T_ext_max x decision_hz; T_ext_max = k_max x L_max / U_top + dwell",
+   "task": "iceberg",
+   "top_speed_mps": 3.000326502719915,
+   "vessel": "blueboat"
+  },
+  "hold_ticks": 6,
+  "kext_table_sha256": "d696b50e82aa3324b0ec62ccde16e33e27d5c232416cf58ce6b25943c180cf36",
+  "line_params": null,
+  "obs_base": 42,
+  "obs_dim": 44,
+  "obs_extra": 2,
+  "progress_gamma_source": {
+   "g46_gamma": 0.999805603480516,
+   "hold_ticks": 6,
+   "rule": "gamma_tick = g46 gamma ** (1 / hold ticks)"
+  },
+  "progress_gamma_tick": 0.9999675979554682,
+  "requested": {
+   "budget_rule": null,
+   "curriculum": null,
+   "curriculum_promote_on": null,
+   "decision_hz": "10",
+   "dock_circle_rule": null,
+   "dock_curriculum": null,
+   "dock_danger_by_stage": null,
+   "dock_promote_by": null,
+   "dock_promote_count": null,
+   "dock_promote_on": null,
+   "dock_top_mix": null,
+   "gamma_rule": "vnext",
+   "mixture_exceptions": null,
+   "obs_clock": "on",
+   "obs_dock_motion": null,
+   "obs_frames": null,
+   "obs_frames_reproject": null,
+   "obs_line": null,
+   "obs_sk_timer": null,
+   "obs_speed_norm": "vessel_top",
+   "obs_yawrate_norm": null,
+   "route_starts": "on",
+   "rw_astern": "vnext",
+   "rw_astern_event": "vnext",
+   "rw_circle": "on",
+   "rw_dock_bowl": null,
+   "rw_dock_entry": null,
+   "rw_dock_hold": null,
+   "rw_dock_r1": null,
+   "rw_line": null,
+   "rw_obstacle": "vnext",
+   "rw_offline": null,
+   "rw_progress_amp": "vnext",
+   "rw_progress_clawback": "off",
+   "rw_route": "on",
+   "rw_scale": "old",
+   "rw_sk_window": null,
+   "rw_terminal": "tiers5",
+   "rw_terminal_dangerous": null,
+   "rw_time_cost": "vnext"
+  },
+  "reward_scale": {
+   "changed": false,
+   "field": "agent.rewards_shaper_scale",
+   "per_step_clipping": false,
+   "switch": "--a11-rw-scale",
+   "value": 1.0,
+   "yaml": 1.0
+  },
+  "rw_terminal_dangerous": 60.0,
+  "shared_version": "a11-vnext-stage3-v19",
+  "stage3": {
+   "env_active": true,
+   "obs_switches": {
+    "obs_clock": "on",
+    "obs_dock_motion": "off",
+    "obs_frames": 1,
+    "obs_frames_reproject": "interp_fill",
+    "obs_line": "off",
+    "obs_sk_timer": "off",
+    "obs_speed_norm": "vessel_top",
+    "obs_yawrate_norm": "fixed"
+   },
+   "pending": {},
+   "rule_answers": "owner answers 2026-11-26 (\u603b\u5f85\u529e 1.9): CLI -> cfg attributes; en-route + claw-back only with tiers5; circling on route progress",
+   "switches": {
+    "budget_rule": "old",
+    "curriculum": "off",
+    "curriculum_promote_on": "success",
+    "dock_circle_rule": "old",
+    "dock_curriculum": "off",
+    "dock_danger_by_stage": "off",
+    "dock_promote_by": "training",
+    "dock_promote_count": "journal",
+    "dock_promote_on": "on_time",
+    "dock_top_mix": "mixed",
+    "mixture_exceptions": "old",
+    "obs_dock_motion": "off",
+    "obs_frames": 1,
+    "obs_frames_reproject": "interp_fill",
+    "obs_line": "off",
+    "obs_sk_timer": "off",
+    "obs_speed_norm": "vessel_top",
+    "obs_yawrate_norm": "fixed",
+    "route_starts": "on",
+    "rw_astern": "vnext",
+    "rw_astern_event": "vnext",
+    "rw_circle": "on",
+    "rw_dock_bowl": "off",
+    "rw_dock_entry": "off",
+    "rw_dock_hold": "off",
+    "rw_dock_r1": "off",
+    "rw_line": "off",
+    "rw_obstacle": "vnext",
+    "rw_offline": "off",
+    "rw_progress_amp": "vnext",
+    "rw_progress_clawback": "off",
+    "rw_route": "on",
+    "rw_sk_window": "off",
+    "rw_time_cost": "vnext"
+   }
+  },
+  "switches": {
+   "budget_rule": "old",
+   "curriculum": "off",
+   "curriculum_promote_on": "success",
+   "decision_hz": 10,
+   "dock_circle_rule": "old",
+   "dock_curriculum": "off",
+   "dock_danger_by_stage": "off",
+   "dock_promote_by": "training",
+   "dock_promote_count": "journal",
+   "dock_promote_on": "on_time",
+   "dock_top_mix": "mixed",
+   "gamma_rule": "vnext",
+   "mixture_exceptions": "old",
+   "obs_clock": "on",
+   "obs_dock_motion": "off",
+   "obs_frames": 1,
+   "obs_frames_reproject": "interp_fill",
+   "obs_line": "off",
+   "obs_sk_timer": "off",
+   "obs_speed_norm": "vessel_top",
+   "obs_yawrate_norm": "fixed",
+   "route_starts": "on",
+   "rw_astern": "vnext",
+   "rw_astern_event": "vnext",
+   "rw_circle": "on",
+   "rw_dock_bowl": "off",
+   "rw_dock_entry": "off",
+   "rw_dock_hold": "off",
+   "rw_dock_r1": "off",
+   "rw_line": "off",
+   "rw_obstacle": "vnext",
+   "rw_offline": "off",
+   "rw_progress_amp": "vnext",
+   "rw_progress_clawback": "off",
+   "rw_route": "on",
+   "rw_scale": "old",
+   "rw_sk_window": "off",
+   "rw_terminal": "tiers5",
+   "rw_time_cost": "vnext"
+  },
+  "task": "iceberg",
+  "timeout": "A11 rw_terminal tiers5: the episode ends at the applied extreme time and that end is a TRUE terminal: agent._time_limit_bootstrap stays False (ppo_bootstrap_g77d not installed) and every done row reaches skrl terminated (TIMEOUT rows moved from truncated to terminated by StepHold)",
+  "trainer_penalty": "none (env settles; A11 rw_terminal tiers5: the env settles every episode once (spec 4 tiers, dangerous = -rw_terminal_dangerous); the trainer adds NO failure penalty of its own (ppo_penalty_g77c not installed); failure rows are only counted)",
+  "vehicle": "blueboat_v2",
+  "version": "a11-trainer-stage3-v11",
+  "yaml_gamma": 0.999
+ },
+ "admission": {
+  "appearing": {
+   "dose": 1,
+   "enabled": true,
+   "gap_override_m": null,
+   "plan_dt_s": 0.25,
+   "slot": 4,
+   "version": "g3_appearing_gap_v7m",
+   "vessel_id": "blueboat_v2",
+   "witness_beam_width": 48,
+   "witness_clearance_m": 0.02,
+   "witness_dt_s": 0.25,
+   "witness_fallback_beam_width": 192,
+   "witness_substeps": 4
+  },
+  "contract": "journal_v3_ray36",
+  "dynamic": {
+   "allow_unsensed": false,
+   "dose": 1,
+   "drift_speed_mps": 0.1,
+   "enabled": true,
+   "intruder_size_beams": 0.5,
+   "intruder_speed_mps": 0.5,
+   "joint_dose_admission": true,
+   "journal_ray_sensor_all_tasks": true,
+   "native_fixed_nu": 0.0,
+   "native_nu_policy": "tied",
+   "plan_dt_s": 0.25,
+   "reveal_kind": "detection_horizon",
+   "static_margin_m": 0.05,
+   "unforced_window_rule": "abs_yaw_rate_lt_1e-6_rad_s_and_abs_accel_lt_1e-6_m_s2/1",
+   "verify_witness_on_reset": false,
+   "version": "d7_ttc_dose_v3",
+   "vessel_id": "blueboat_v2",
+   "visibility_sample_dt_s": 0.05,
+   "witness_beam_width": 48,
+   "witness_clearance_m": 0.02,
+   "witness_dt_s": 0.25,
+   "witness_substeps": 4
+  },
+  "family": "hazard_nav",
+  "levels": {
+   "actuator.cap": 1,
+   "actuator.gain": 1,
+   "actuator.lag": 1,
+   "actuator.resistance": 1,
+   "appearing": 1,
+   "current": 1,
+   "dynamic": 1,
+   "perception.bias": 1,
+   "perception.dropout": 1,
+   "perception.latency": 1,
+   "perception.noise": 1,
+   "waves": 1,
+   "wind": 1
+  },
+  "parameters_sha256": "53cbdd4bb33d5987fa20ce4a42acaf6d06de08b54f028bd65901c64bc88b928b",
+  "resolved": {
+   "actuator": {
+    "additional_lag_s": 0.05,
+    "enabled": true,
+    "mass_payload": "rejected under hydro_v2 (decision 11)",
+    "motor_gain_one_sided": 0.95,
+    "resistance_scale": 1.1,
+    "side_balance": "thruster_mixer.one_sided_motor_gains over scenario ordinal pairs (2j, 2j+1), balance_seed = seed",
+    "thrust_cap": 0.9
+   },
+   "current": {
+    "direction_mode": "strata",
+    "enabled": true,
+    "law": "uniform water velocity into the single water-relative hull law",
+    "speed_mps": 0.25,
+    "speed_table": []
+   },
+   "perception": {
+    "active_axes": {
+     "latency": true,
+     "outage": true,
+     "pos_bias": true,
+     "pos_noise": true,
+     "ray_noise": false,
+     "vel_noise": false
+    },
+    "enabled": true,
+    "groups": [
+     "pos",
+     "ray",
+     "vel"
+    ],
+    "latency_frames": 3,
+    "outage_frames": 6,
+    "pos_noise_ar1_coefficient": 0.9200444146293233
+   },
+   "waves": {
+    "band_max_over_fp": 8.29,
+    "band_min_over_fp": 0.2,
+    "band_policy": "raise_to_vessel",
+    "band_requested_max_over_fp": 4.0,
+    "band_required_max_over_fp": 8.284134890407731,
+    "calm": false,
+    "direction_mode": "strata",
+    "direction_rad": 0.0,
+    "enabled": true,
+    "gamma": 3.3,
+    "grid_rule": "C2 SeaState v2 midpoint grid over [lo, hi] * fp, per realisation",
+    "group_repeat_s": 506.30407911001237,
+    "hs_m": 0.125,
+    "n_components": 1024,
+    "source": "SpectralWaves.from_sea_state(C2 SeaState v2); never SeaState.forces",
+    "spectrum": "JONSWAP, Hs renormalised per realisation (C2)",
+    "spreading_rad": 0.7853981633974483,
+    "steepness": {
+     "dnv_admitted": true,
+     "generator_admitted": true,
+     "sp": 0.005003810928882825,
+     "ss": 0.008273625253730156,
+     "tz_s": 3.1107314068
+    },
+    "steepness_rule": "dnv_rp_c205_3_5_4",
+    "tp_s": 4.0
+   },
+   "wind": {
+    "applied_vessel_height_speed_mps": 1.7007758957443433,
+    "backend": "C3 tasks/_shared/wind.py Wind (Fossen first harmonic)",
+    "enabled": true,
+    "gust_correlation_time_s": 2.0,
+    "gust_intensity": 0.15,
+    "gust_sigma_mps": 0.25511638436165146,
+    "heel_lever": "roll_lever_com_m (lateral centroid z minus COM z; D2 item 16)",
+    "profile_law": "neutral_log U(z) = U10 ln(z/z0)/ln(10/z0), z0 = 0.0002 m",
+    "reference": "u10",
+    "reference_height_m": 0.09225607385873219,
+    "rng_protocol": "usvbench.wind.ou.v2",
+    "u10_mps": 3.0,
+    "windage": {
+     "air_density_kg_m3": 1.225,
+     "c_n0": 0.1,
+     "c_x0": 0.9,
+     "c_y0": 0.9,
+     "centroid_height_m": 0.08524920028589819,
+     "frontal_area_m2": 0.07707993855574476,
+     "lateral_area_m2": 0.18762166553550066,
+     "length_m": 1.2,
+     "longitudinal_cp_m": 0.04258429802338042,
+     "status": "hull silhouettes from CAD (C3 method) + UNVERIFIED superstructure band estimate; coefficients 0.9/0.9/0.1 are C3 engineering assumptions"
+    }
+   }
+  },
+  "task": "iceberg",
+  "vessel": "blueboat_v2"
+ },
+ "admission_d2": {
+  "admission": {
+   "appearing": {
+    "dose": 2,
+    "enabled": true,
+    "gap_override_m": null,
+    "plan_dt_s": 0.25,
+    "slot": 4,
+    "version": "g3_appearing_gap_v7m",
+    "vessel_id": "blueboat_v2",
+    "witness_beam_width": 48,
+    "witness_clearance_m": 0.02,
+    "witness_dt_s": 0.25,
+    "witness_fallback_beam_width": 192,
+    "witness_substeps": 4
+   },
+   "contract": "journal_v3_ray36",
+   "dynamic": {
+    "allow_unsensed": false,
+    "dose": 2,
+    "drift_speed_mps": 0.1,
+    "enabled": true,
+    "intruder_size_beams": 0.5,
+    "intruder_speed_mps": 0.5,
+    "joint_dose_admission": true,
+    "journal_ray_sensor_all_tasks": true,
+    "native_fixed_nu": 0.0,
+    "native_nu_policy": "tied",
+    "plan_dt_s": 0.25,
+    "reveal_kind": "detection_horizon",
+    "static_margin_m": 0.05,
+    "unforced_window_rule": "abs_yaw_rate_lt_1e-6_rad_s_and_abs_accel_lt_1e-6_m_s2/1",
+    "verify_witness_on_reset": false,
+    "version": "d7_ttc_dose_v3",
+    "vessel_id": "blueboat_v2",
+    "visibility_sample_dt_s": 0.05,
+    "witness_beam_width": 48,
+    "witness_clearance_m": 0.02,
+    "witness_dt_s": 0.25,
+    "witness_substeps": 4
+   },
+   "family": "hazard_nav",
+   "levels": {
+    "actuator.cap": 2,
+    "actuator.gain": 2,
+    "actuator.lag": 2,
+    "actuator.resistance": 2,
+    "appearing": 2,
+    "current": 2,
+    "dynamic": 2,
+    "perception.bias": 2,
+    "perception.dropout": 2,
+    "perception.latency": 2,
+    "perception.noise": 2,
+    "waves": 2,
+    "wind": 2
+   },
+   "parameters_sha256": "6cc9a5f4005c2bb90553273dc38a59d8d32a1a129d3a35160bcc49298da0dede",
+   "resolved": {
+    "actuator": {
+     "additional_lag_s": 0.1,
+     "enabled": true,
+     "mass_payload": "rejected under hydro_v2 (decision 11)",
+     "motor_gain_one_sided": 0.85,
+     "resistance_scale": 1.25,
+     "side_balance": "thruster_mixer.one_sided_motor_gains over scenario ordinal pairs (2j, 2j+1), balance_seed = seed",
+     "thrust_cap": 0.75
+    },
+    "current": {
+     "direction_mode": "strata",
+     "enabled": true,
+     "law": "uniform water velocity into the single water-relative hull law",
+     "speed_mps": 0.5,
+     "speed_table": []
+    },
+    "perception": {
+     "active_axes": {
+      "latency": true,
+      "outage": true,
+      "pos_bias": true,
+      "pos_noise": true,
+      "ray_noise": false,
+      "vel_noise": false
+     },
+     "enabled": true,
+     "groups": [
+      "pos",
+      "ray",
+      "vel"
+     ],
+     "latency_frames": 6,
+     "outage_frames": 18,
+     "pos_noise_ar1_coefficient": 0.9200444146293233
+    },
+    "waves": {
+     "band_max_over_fp": 8.29,
+     "band_min_over_fp": 0.2,
+     "band_policy": "raise_to_vessel",
+     "band_requested_max_over_fp": 4.0,
+     "band_required_max_over_fp": 8.284134890407731,
+     "calm": false,
+     "direction_mode": "strata",
+     "direction_rad": 0.0,
+     "enabled": true,
+     "gamma": 3.3,
+     "grid_rule": "C2 SeaState v2 midpoint grid over [lo, hi] * fp, per realisation",
+     "group_repeat_s": 506.30407911001237,
+     "hs_m": 0.25,
+     "n_components": 1024,
+     "source": "SpectralWaves.from_sea_state(C2 SeaState v2); never SeaState.forces",
+     "spectrum": "JONSWAP, Hs renormalised per realisation (C2)",
+     "spreading_rad": 0.7853981633974483,
+     "steepness": {
+      "dnv_admitted": true,
+      "generator_admitted": true,
+      "sp": 0.01000762185776565,
+      "ss": 0.016547250507460313,
+      "tz_s": 3.1107314068
+     },
+     "steepness_rule": "dnv_rp_c205_3_5_4",
+     "tp_s": 4.0
+    },
+    "wind": {
+     "applied_vessel_height_speed_mps": 3.4015517914886866,
+     "backend": "C3 tasks/_shared/wind.py Wind (Fossen first harmonic)",
+     "enabled": true,
+     "gust_correlation_time_s": 2.0,
+     "gust_intensity": 0.15,
+     "gust_sigma_mps": 0.5102327687233029,
+     "heel_lever": "roll_lever_com_m (lateral centroid z minus COM z; D2 item 16)",
+     "profile_law": "neutral_log U(z) = U10 ln(z/z0)/ln(10/z0), z0 = 0.0002 m",
+     "reference": "u10",
+     "reference_height_m": 0.09225607385873219,
+     "rng_protocol": "usvbench.wind.ou.v2",
+     "u10_mps": 6.0,
+     "windage": {
+      "air_density_kg_m3": 1.225,
+      "c_n0": 0.1,
+      "c_x0": 0.9,
+      "c_y0": 0.9,
+      "centroid_height_m": 0.08524920028589819,
+      "frontal_area_m2": 0.07707993855574476,
+      "lateral_area_m2": 0.18762166553550066,
+      "length_m": 1.2,
+      "longitudinal_cp_m": 0.04258429802338042,
+      "status": "hull silhouettes from CAD (C3 method) + UNVERIFIED superstructure band estimate; coefficients 0.9/0.9/0.1 are C3 engineering assumptions"
+     }
+    }
+   },
+   "task": "iceberg",
+   "vessel": "blueboat_v2"
+  },
+  "stack_parameters_sha256": "6cc9a5f4005c2bb90553273dc38a59d8d32a1a129d3a35160bcc49298da0dede",
+  "stack_tokens": [
+   "actuator.cap=D2",
+   "actuator.gain=D2",
+   "actuator.lag=D2",
+   "actuator.resistance=D2",
+   "appearing=D2",
+   "current=D2",
+   "dynamic=D2",
+   "perception.bias=D2",
+   "perception.dropout=D2",
+   "perception.latency=D2",
+   "perception.noise=D2",
+   "waves=D2",
+   "wind=D2"
+  ]
+ },
+ "agent": {
+  "base_config_sha256": "6ecdc3b8c3612d27949efce797058fa3946ba39f450a61a52a303a340bbc26ed",
+  "entry_point": "hazard_nav.agents:skrl_ppo_cfg.yaml",
+  "experiment_name": "ppo_iceberg_blueboat_s42_mixture",
+  "overrides": [
+   {
+    "path": "seed",
+    "value": 42
+   },
+   {
+    "path": "trainer.timesteps",
+    "value": 32000
+   },
+   {
+    "path": "trainer.close_environment_at_exit",
+    "value": false
+   },
+   {
+    "path": "agent.experiment.directory",
+    "value": "/root/autodl-tmp/g77/icemix/runs/HZR-IB-BB-42M2/skrl"
+   },
+   {
+    "path": "agent.experiment.experiment_name",
+    "value": "ppo_iceberg_blueboat_s42_mixture"
+   },
+   {
+    "path": "agent.experiment.checkpoint_interval",
+    "value": 640
+   },
+   {
+    "path": "agent.experiment.write_interval",
+    "value": 320
+   },
+   {
+    "path": "agent.experiment.wandb",
+    "value": false
+   }
+  ],
+  "path": "tasks/hazard_nav/agents/skrl_ppo_cfg.yaml",
+  "planned_config_sha256": "a4ba17a2ef801b64bd484059700e379945de0be8d9b7c4ac34393fff175561ae",
+  "yaml_sha256": "5e9ed52f3e3dbecd0a6c0c4b2327cfc282116061334558aeb46d4938b5fcafd8"
+ },
+ "appearing_wired": true,
+ "arm": "mixture",
+ "budget_timesteps": 32000,
+ "calm_slots": 6,
+ "carrier": "hazard_nav",
+ "checkpoint_every": 640,
+ "code9": {
+  "alarm": {
+   "min_rows": 3,
+   "rate_per_episode": 0.0001,
+   "rule": "max(3, 1e-4 x finished episodes)"
+  },
+  "penalty_field": "reward_contact_entry_penalty",
+  "rule": "the family's terminal failure penalty: -env_cfg.<CODE9_PENALTY_FIELD[carrier]> (the reward the family assigns to a collision termination), or 0.0 for a family without one"
+ },
+ "code_tree_sha256": "3fe051fce08282261e0daf266c5a5cba053e1cae657ad7096bdc5d66cec521e1",
+ "concurrency": 1,
+ "device": "cuda:0",
+ "g44": {
+  "base_learning_rate": 0.0005,
+  "failure_codes": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lr_floor_fraction": 0.1,
+  "plan_params": {
+   "gate_radius_m": null,
+   "length_scale": 1.0,
+   "segment_count": null
+  },
+  "version": "g44-ppo-fixes-v1",
+  "warmup_timesteps": 1600
+ },
+ "g46": {
+  "checkpoint_parts": 50,
+  "gamma": 0.999805603480516,
+  "init_checkpoint": "g46_init/agent_0.pt",
+  "lr_floor": null,
+  "lr_mode": {
+   "lr": null,
+   "mode": "kl"
+  },
+  "lr_rule": "v2.6.4 P1-a: no learning-rate floor; the registration yaml's KLAdaptiveLR unchanged (no learning-rate mode switch)",
+  "penalty_rule": "G46 P1-b: a row terminating with a failure code (2, 4, 5, 6, 7, 8, 9) gets P = -(H x L + E) (per episode -(A + B x D), D = layout bounds diagonal) added to its step reward before the agent sees it; H = min(ceil(1/(1 - gamma)), N) control steps, L = largest loss per control step (progress at the vessel's top speed), E = what the failure step itself can earn; failing is then never worth more, in the discounted return, than any continuation that does not fail",
+  "recommended_checkpoint_every": 640,
+  "top_speed_mps": 3.000326502719915,
+  "validation_blocks": [
+   {
+    "block_id": "selection-02",
+    "namespace": "selection",
+    "seed": 11002
+   }
+  ],
+  "validation_rule": "v2.6.4: every periodic checkpoint (every 2 percent of the budget) is evaluated by the protocol evaluator (calm, 64 x 1) on the validation seed: campaign runs (purpose training) on the selection namespace block selection-02 (seed 11002) only; training-smoke runs on selection-02 or the diagnostic seed 42; seeds of the final_test / pilot / calibration namespaces are never used for selection; best = highest successes, tie -> the later checkpoint; the final checkpoint is evaluated and reported too",
+  "vehicle_profile": "blueboat_v2",
+  "version": "v264-ppo-final-v1",
+  "warmup_fraction": 0.05
+ },
+ "g77": {
+  "base_release": "2c04042a7a99-64e5932b737f (v2.6.6)",
+  "csv": "g77_lr_per_update.csv",
+  "lr_watch": 1e-05,
+  "rule": "G77 step 1: skrl PPO calls the KLAdaptiveLR step after every learning epoch; here the per-epoch KL values of an update are recorded and the yaml KLAdaptiveLR steps ONCE per update, on their mean, after the last epoch (kl_threshold, factors, min_lr, max_lr as in the registration yaml; no floor, no fixed rate)",
+  "skrl_call_site": "skrl 1.4.3 agents/torch/ppo/ppo.py: epoch loop line 438, scheduler.step(kl) line 528",
+  "version": "g77-lr-once-per-update-v1"
+ },
+ "g77b": {
+  "csv": "g77b_action_stats.csv",
+  "end_line_frac_mean_outside": 0.1,
+  "end_window_updates": 30,
+  "env_clamp": "tasks/_shared/journal_env_mixin.py:429 actions.clamp(-1.0, 1.0) before action_in",
+  "rule": "G77 step 1b: GaussianMixin samples and scores UNCLIPPED actions (policy._g_clip_actions False); the memory stores the unclipped action and its log-probability; the env clamps to [-1, 1] (journal_env_mixin.journal_pre_physics); plus step 1 (KLAdaptiveLR once per update)",
+  "version": "g77b-unclipped-policy-actions-v1"
+ },
+ "g77c": {
+  "carrier": "hazard_nav",
+  "rule": "G77 step 2: every failure-terminated row costs exactly one contact-entry penalty in total (TARGET = -reward_contact_entry_penalty = -25): the env's own contact-entry charge counts, the wrapper tops up rows the env did not charge (out of bounds, oracle-only collisions, codes 5-9) with TARGET; out of bounds = collision; carriers without an env charge (path_following, station_keeping) get TARGET on every failure row",
+  "v2": "hazard_nav: env contact-entry charge counts, wrapper tops up to -reward_contact_entry_penalty; path_following / station_keeping (no env termination charge): every failure row gets -25 (raw reward units, before the yaml rewards_shaper_scale)",
+  "v3": "docking / harbor_mission / path_hazard as hazard_nav; env charge seen through ('counter', '_ep_contact_entries')",
+  "v4": "path_following / station_keeping at task reward version 2 charge their own failure rows (env counter _jfail_charges, no top-up; code 9 still topped up); version 1 generic as v2",
+  "version": "g77c-flat-failure-penalty-v4"
+ },
+ "g77d": {
+  "env": "termination_reason.py:140-150 (TIMEOUT -> truncated), direct_rl_env.py:391/418, skrl isaaclab_envs.py:62-64",
+  "rule": "G77 step 3: skrl time_limit_bootstrap ON (agent._time_limit_bootstrap True): truncated rows (journal TIMEOUT, code 3) get reward += gamma x V(s_t) (skrl ppo.py:298-299); every done row is checked against its journal code (code 3 <-> truncated only)",
+  "skrl": "agents/torch/ppo/ppo.py:160 (flag), :298-299 (reward += gamma V truncated), :419 (GAE dones)",
+  "version": "g77d-time-limit-bootstrap-v1"
+ },
+ "g77e": {
+  "clip": 5.0,
+  "csv": "g77e_norm_stats.csv",
+  "end_window_updates": 30,
+  "freeze_warmup_timesteps": 320001,
+  "nav_dims": 6,
+  "rule": "G77 step 4: the RunningStandardScaler is never frozen (G44 NormaliserFreeze warm-up moved beyond the budget); share of normalised elements at +-5 logged per update",
+  "version": "g77e-normaliser-not-frozen-v1"
+ },
+ "g77f": {
+  "recipe": "C5 = 1b + step-2 penalty + step-3 bootstrap + step-4 unfrozen normaliser",
+  "version": "g77f-c5-v1"
+ },
+ "g77s26": {
+  "carrier": "hazard_nav",
+  "charged_failure_codes": [
+   2,
+   4
+  ],
+  "class_defaults": {
+   "journal_reward_version": 4
+  },
+  "descriptions": {
+   "journal_reward_version": "hazard_nav reward version 4 (D23: version 2 with the geodesic progress potential held on fallback cells)"
+  },
+  "evaluation_route": {
+   "eval_set": [],
+   "route": "release",
+   "why": "reward-only versions: observation, dynamics, geometry, contract and pools are the released task's"
+  },
+  "g77dev_16_values": {
+   "journal_reward_version": 1
+  },
+  "observation": "released rays",
+  "requested": {},
+  "rule": "G77 D26: the run's task versions are part of the task (computed in tasks/); the trainer sets the selected cfg fields before the training pools and make_env, states them in preflight.json ('g77s26' and release.task_versions), training_record.json (release.task_versions) and ppo_fix.json ('g77s26_task_versions'), and checks after make_env and the G77C wrapper that the env runs them",
+  "same_as_g77dev_16": false,
+  "switches": [],
+  "task": "iceberg",
+  "tied_fields": {
+   "reward_progress_geodesic": true
+  },
+  "values": {
+   "journal_reward_version": 4
+  },
+  "version": "g77s26-task-versions-v1",
+  "vessel": "blueboat"
+ },
+ "g77s6": {
+  "field": "agent.discount_factor",
+  "gamma": 0.999805603480516,
+  "lambda": 0.99,
+  "lambda_changed": false,
+  "rule": "G77 step 6: the PPO discount factor is overridden by the single-purpose switch --g77s6-discount-factor (agent.discount_factor only; registration yaml unchanged; lambda unchanged); the planned agent config, the g46 block, the skrl agent (GAE and time-limit bootstrap), the discounted penalty terms and the record all carry the same value",
+  "source": "A11 gamma_rule vnext (tasks/_shared/ppo_vnext_a11.gamma_vnext)",
+  "switch": "--a11-gamma-rule",
+  "switch_text": "0.999805603480516",
+  "version": "g77s6-discount-override-v1",
+  "yaml_gamma": 0.999
+ },
+ "host_class": "rental_4090",
+ "in_tree_registry_sha256": "4d6e8df1f71d2ce3d973e4fd0c1e593022e819dba89cc3eaa1ce7a730385acee",
+ "iterations": 1000,
+ "journal_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+ "mixture": {
+  "appearing_wired": true,
+  "block_length": 20,
+  "calm_slots": 6,
+  "combinations": "none (at most one component per episode)",
+  "hazard_rule": "state_anchored_v4",
+  "mixture_mode": {
+   "decision": "owner decision (train_mix_d2, 2026-12): all future training uses calm 30 %, single-suite D1 35 %, single-suite D2 35 %; 6-suite tasks calm 5 of 17 (approved by the project lead)",
+   "default_calm_slots": 6,
+   "exceptions_calm_rule": null,
+   "level_weights": {
+    "actuator.cap@D1": "1/80",
+    "actuator.cap@D2": "1/80",
+    "actuator.gain@D1": "1/80",
+    "actuator.gain@D2": "1/80",
+    "actuator.lag@D1": "1/80",
+    "actuator.lag@D2": "1/80",
+    "actuator.resistance@D1": "1/80",
+    "actuator.resistance@D2": "1/80",
+    "appearing@D1": "1/20",
+    "appearing@D2": "1/20",
+    "calm@D0": "3/10",
+    "current@D1": "1/20",
+    "current@D2": "1/20",
+    "dynamic@D1": "1/20",
+    "dynamic@D2": "1/20",
+    "perception.bias@D1": "1/80",
+    "perception.bias@D2": "1/80",
+    "perception.dropout@D1": "1/80",
+    "perception.dropout@D2": "1/80",
+    "perception.latency@D1": "1/80",
+    "perception.latency@D2": "1/80",
+    "perception.noise@D1": "1/80",
+    "perception.noise@D2": "1/80",
+    "waves@D1": "1/20",
+    "waves@D2": "1/20",
+    "wind@D1": "1/20",
+    "wind@D2": "1/20"
+   },
+   "slot_doses": {
+    "actuator": [
+     1,
+     2
+    ],
+    "appearing": [
+     1,
+     2
+    ],
+    "current": [
+     1,
+     2
+    ],
+    "dynamic": [
+     1,
+     2
+    ],
+    "perception": [
+     1,
+     2
+    ],
+    "waves": [
+     1,
+     2
+    ],
+    "wind": [
+     1,
+     2
+    ]
+   },
+   "slot_levels": [
+    1,
+    2
+   ],
+   "slot_preset_names": {
+    "D1": [
+     "journal.waves.D1",
+     "journal.wind.D1",
+     "journal.current.D1",
+     "journal.actuator.cap.D1",
+     "journal.actuator.gain.D1",
+     "journal.actuator.lag.D1",
+     "journal.actuator.resistance.D1",
+     "journal.perception.noise.D1",
+     "journal.perception.bias.D1",
+     "journal.perception.latency.D1",
+     "journal.perception.dropout.D1",
+     "dynamic=D1",
+     "appearing=D1"
+    ],
+    "D2": [
+     "journal.waves.D2",
+     "journal.wind.D2",
+     "journal.current.D2",
+     "journal.actuator.cap.D2",
+     "journal.actuator.gain.D2",
+     "journal.actuator.lag.D2",
+     "journal.actuator.resistance.D2",
+     "journal.perception.noise.D2",
+     "journal.perception.bias.D2",
+     "journal.perception.latency.D2",
+     "journal.perception.dropout.D2",
+     "dynamic=D2",
+     "appearing=D2"
+    ]
+   },
+   "slot_presets": {
+    "D2": {
+     "actuator.cap": {
+      "axis": "cap",
+      "level": 2,
+      "preset": "journal.actuator.cap.D2",
+      "provenance": "C7 STRATEGY.md:199 available fraction of BOTH per-motor forward and reverse limits; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "thrust_cap": 0.75
+       }
+      }
+     },
+     "actuator.gain": {
+      "axis": "gain",
+      "level": 2,
+      "preset": "journal.actuator.gain.D2",
+      "provenance": "C7 STRATEGY.md:201 one-sided delivered-thrust gain, healthy motor exactly 1, failing side balanced over scenario-ordinal pairs; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "motor_gain_one_sided": 0.85
+       }
+      }
+     },
+     "actuator.lag": {
+      "axis": "lag",
+      "level": 2,
+      "preset": "journal.actuator.lag.D2",
+      "provenance": "C7 STRATEGY.md:200 additional first-order time constant (s), cascaded after the nominal motor pole; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "additional_lag_s": 0.1,
+        "enabled": true
+       }
+      }
+     },
+     "actuator.resistance": {
+      "axis": "resistance",
+      "level": 2,
+      "preset": "journal.actuator.resistance.D2",
+      "provenance": "C7 STRATEGY.md:198 multiplier on surge/sway/yaw damping (fouling mechanism, Schultz 2007); heave/roll/pitch unchanged; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "actuator",
+      "values": {
+       "actuator": {
+        "enabled": true,
+        "resistance_scale": 1.25
+       }
+      }
+     },
+     "appearing": {
+      "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+      "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+      "level": 2,
+      "placement": "predict2s_v1 (training: online 2 s predictor)",
+      "release_rule": "predict2s_backstop_v1",
+      "rule": "state_anchored_v4",
+      "source": "tasks/_shared/conditions/sa_hazard/core.py HEADWAY_RATIOS[2]",
+      "suite": "appearing",
+      "values": {
+       "headway_ratio": 3.0
+      }
+     },
+     "current": {
+      "axis": "speed",
+      "level": 2,
+      "preset": "journal.current.D2",
+      "provenance": "C7 STRATEGY.md:181 ladder 0/0.25/0.50/1.00/1.50 m/s (0.49/0.97/1.94/2.92 kn), sheltered/coastal test magnitudes linked to NOAA current information; uniform water velocity (CONTEXT_R3 decision 10).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "current",
+      "values": {
+       "current": {
+        "direction_mode": "strata",
+        "enabled": true,
+        "speed_mps": 0.5
+       }
+      }
+     },
+     "dynamic": {
+      "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+      "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+      "level": 2,
+      "placement": "predict2s_v1 (training: online 2 s predictor)",
+      "release_rule": "predict2s_backstop_v1",
+      "rule": "state_anchored_v4",
+      "source": "tasks/_shared/conditions/sa_hazard/core.py TTC_RATIOS[2]",
+      "suite": "dynamic",
+      "values": {
+       "ttc_ratio": 3.0
+      }
+     },
+     "perception.bias": {
+      "axis": "bias",
+      "level": 2,
+      "preset": "journal.perception.bias.D2",
+      "provenance": "C7 STRATEGY.md:215 fixed position-bias magnitude (m) with scenario-balanced direction (compass-8 strata relative to the task axis).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "pos_bias_m": 0.2
+       }
+      }
+     },
+     "perception.dropout": {
+      "axis": "dropout",
+      "level": 2,
+      "preset": "journal.perception.dropout.D2",
+      "provenance": "C7 STRATEGY.md:217 one contiguous outage (s) holding the last estimate; start at the task's critical phase (station keeping) or, every other task, at f x T_ref with T_ref = reference route length / reference speed and f keyed uniform in [0.40, 0.60] (G28 rule, owner decision 2026-10-04).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "outage_s": 0.3
+       }
+      }
+     },
+     "perception.latency": {
+      "axis": "latency",
+      "level": 2,
+      "preset": "journal.perception.latency.D2",
+      "provenance": "C7 STRATEGY.md:216 added latency (s), applied consistently to every observed estimate group; ArduPilot EKF2 delay anchor.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "latency_s": 0.1
+       }
+      }
+     },
+     "perception.noise": {
+      "axis": "noise",
+      "level": 2,
+      "preset": "journal.perception.noise.D2",
+      "provenance": "C7 STRATEGY.md:214 per-axis position-estimate noise sigma (m), correlation time 0.2 s (stationary Gauss-Markov); u-blox F9P anchor (CEP = 1.177 sigma).",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "perception",
+      "values": {
+       "perception": {
+        "enabled": true,
+        "pos_noise_correlation_s": 0.2,
+        "pos_noise_sigma_m": 0.1
+       }
+      }
+     },
+     "waves": {
+      "axis": "hs_ladder_A",
+      "level": 2,
+      "preset": "journal.waves.D2",
+      "provenance": "Ladder A (owner decision 2026-10-01, B1 / D-1): D9 DOSE_DESIGN.md section 5 / wave_presets_v2.py:41-42,168-176 and CONTEXT_R3 decision 8; JONSWAP gamma 3.3, uniform spreading +/-45 deg (DNV cos^4 variance), band [0.2, 4.0] fp raised to the vessel requirement, 1024 components; anchors WMO 2/3, UFC 4-152-07, BlueBoat 1 m.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "waves",
+      "values": {
+       "waves": {
+        "band_max_over_fp": 4.0,
+        "band_min_over_fp": 0.2,
+        "band_policy": "raise_to_vessel",
+        "direction_mode": "strata",
+        "enabled": true,
+        "gamma": 3.3,
+        "hs_m": 0.25,
+        "n_components": 1024,
+        "recurrence_min_s": 480.0,
+        "spreading_rad": 0.7853981633974483,
+        "steepness_rule": "dnv_rp_c205_3_5_4",
+        "tp_s": 4.0
+       }
+      }
+     },
+     "wind": {
+      "axis": "u10",
+      "level": 2,
+      "preset": "journal.wind.D2",
+      "provenance": "C7 STRATEGY.md:180 ladder 0/3/6/9/12 m/s re-based to U10 (CONTEXT_R3 decision 9, PENDING): neutral log profile z0 = 2e-4 m to the vessel lateral-centroid height (D5 registry); gusts C7:180 SD = 15 % of the mean, correlation time 2 s (proposed test parameters, not measured climatology); Beaufort 0/2/4/5/6 anchor (Met Office). D0 = module OFF.",
+      "registry": "usvbench.journal_presets.v1",
+      "status": "PROVISIONAL",
+      "suite": "wind",
+      "values": {
+       "wind": {
+        "direction_mode": "strata",
+        "enabled": true,
+        "gust_correlation_time_s": 2.0,
+        "gust_intensity": 0.15,
+        "reference": "u10",
+        "u10_mps": 6.0
+       }
+      }
+     }
+    }
+   },
+   "slot_rule": "slot dose = max(slot level, J10 training level): D1 slot = the suite's training dose (D1, or D2 where D1 does not exist by design), D2 slot = the evaluation D2 preset; nothing trains above D2",
+   "slot_tokens": {
+    "D1": [
+     "waves=D1",
+     "wind=D1",
+     "current=D1",
+     "actuator=D1",
+     "perception=D1",
+     "dynamic=D1",
+     "appearing=D1"
+    ],
+    "D2": [
+     "waves=D2",
+     "wind=D2",
+     "current=D2",
+     "actuator=D2",
+     "perception=D2",
+     "dynamic=D2",
+     "appearing=D2"
+    ]
+   }
+  },
+  "mixture_sha256": "c2dec6deb5d55e571ce88fb0fe011b85dc64e0a310f26f6e2f26c185efa726c7",
+  "mode": "d1_d2",
+  "preset_names": [
+   "journal.waves.D1",
+   "journal.wind.D1",
+   "journal.current.D1",
+   "journal.actuator.cap.D1",
+   "journal.actuator.gain.D1",
+   "journal.actuator.lag.D1",
+   "journal.actuator.resistance.D1",
+   "journal.perception.noise.D1",
+   "journal.perception.bias.D1",
+   "journal.perception.latency.D1",
+   "journal.perception.dropout.D1",
+   "dynamic=D1",
+   "appearing=D1"
+  ],
+  "presets": {
+   "actuator.cap": {
+    "axis": "cap",
+    "level": 1,
+    "preset": "journal.actuator.cap.D1",
+    "provenance": "C7 STRATEGY.md:199 available fraction of BOTH per-motor forward and reverse limits; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "thrust_cap": 0.9
+     }
+    }
+   },
+   "actuator.gain": {
+    "axis": "gain",
+    "level": 1,
+    "preset": "journal.actuator.gain.D1",
+    "provenance": "C7 STRATEGY.md:201 one-sided delivered-thrust gain, healthy motor exactly 1, failing side balanced over scenario-ordinal pairs; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "motor_gain_one_sided": 0.95
+     }
+    }
+   },
+   "actuator.lag": {
+    "axis": "lag",
+    "level": 1,
+    "preset": "journal.actuator.lag.D1",
+    "provenance": "C7 STRATEGY.md:200 additional first-order time constant (s), cascaded after the nominal motor pole; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "additional_lag_s": 0.05,
+      "enabled": true
+     }
+    }
+   },
+   "actuator.resistance": {
+    "axis": "resistance",
+    "level": 1,
+    "preset": "journal.actuator.resistance.D1",
+    "provenance": "C7 STRATEGY.md:198 multiplier on surge/sway/yaw damping (fouling mechanism, Schultz 2007); heave/roll/pitch unchanged; CONTEXT_R3 decision 11 (four live axes under hydro_v2; centred mass and eccentric payload rejected).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "actuator",
+    "values": {
+     "actuator": {
+      "enabled": true,
+      "resistance_scale": 1.1
+     }
+    }
+   },
+   "appearing": {
+    "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+    "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+    "level": 1,
+    "placement": "predict2s_v1 (training: online 2 s predictor)",
+    "release_rule": "predict2s_backstop_v1",
+    "rule": "state_anchored_v4",
+    "source": "tasks/_shared/conditions/sa_hazard/core.py HEADWAY_RATIOS[1]",
+    "suite": "appearing",
+    "values": {
+     "headway_ratio": 4.0
+    }
+   },
+   "current": {
+    "axis": "speed",
+    "level": 1,
+    "preset": "journal.current.D1",
+    "provenance": "C7 STRATEGY.md:181 ladder 0/0.25/0.50/1.00/1.50 m/s (0.49/0.97/1.94/2.92 kn), sheltered/coastal test magnitudes linked to NOAA current information; uniform water velocity (CONTEXT_R3 decision 10).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "current",
+    "values": {
+     "current": {
+      "direction_mode": "strata",
+      "enabled": true,
+      "speed_mps": 0.25
+     }
+    }
+   },
+   "dynamic": {
+    "availability": "decided per key at the reset by the SA bridge (sa_hazard/bridge.py na_reason and core.dose_window): an unavailable key runs no hazard on that channel; the training record counts assigned, unavailable and released channels per suite and dose separately (mixture stamp realised_hazard_delivery)",
+    "definition": "dynamic: T_k = ttc_ratio_k x the per-class basis (head-on / being-overtaken: reaction + measured swerve at top speed; crossings: reaction + measured crash stop at the hardest speed); appearing: tau_k = headway_ratio_k x tau_app (as in v3)",
+    "level": 1,
+    "placement": "predict2s_v1 (training: online 2 s predictor)",
+    "release_rule": "predict2s_backstop_v1",
+    "rule": "state_anchored_v4",
+    "source": "tasks/_shared/conditions/sa_hazard/core.py TTC_RATIOS[1]",
+    "suite": "dynamic",
+    "values": {
+     "ttc_ratio": 4.0
+    }
+   },
+   "perception.bias": {
+    "axis": "bias",
+    "level": 1,
+    "preset": "journal.perception.bias.D1",
+    "provenance": "C7 STRATEGY.md:215 fixed position-bias magnitude (m) with scenario-balanced direction (compass-8 strata relative to the task axis).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "pos_bias_m": 0.05
+     }
+    }
+   },
+   "perception.dropout": {
+    "axis": "dropout",
+    "level": 1,
+    "preset": "journal.perception.dropout.D1",
+    "provenance": "C7 STRATEGY.md:217 one contiguous outage (s) holding the last estimate; start at the task's critical phase (station keeping) or, every other task, at f x T_ref with T_ref = reference route length / reference speed and f keyed uniform in [0.40, 0.60] (G28 rule, owner decision 2026-10-04).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "outage_s": 0.1
+     }
+    }
+   },
+   "perception.latency": {
+    "axis": "latency",
+    "level": 1,
+    "preset": "journal.perception.latency.D1",
+    "provenance": "C7 STRATEGY.md:216 added latency (s), applied consistently to every observed estimate group; ArduPilot EKF2 delay anchor.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "latency_s": 0.05
+     }
+    }
+   },
+   "perception.noise": {
+    "axis": "noise",
+    "level": 1,
+    "preset": "journal.perception.noise.D1",
+    "provenance": "C7 STRATEGY.md:214 per-axis position-estimate noise sigma (m), correlation time 0.2 s (stationary Gauss-Markov); u-blox F9P anchor (CEP = 1.177 sigma).",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "perception",
+    "values": {
+     "perception": {
+      "enabled": true,
+      "pos_noise_correlation_s": 0.2,
+      "pos_noise_sigma_m": 0.02
+     }
+    }
+   },
+   "waves": {
+    "axis": "hs_ladder_A",
+    "level": 1,
+    "preset": "journal.waves.D1",
+    "provenance": "Ladder A (owner decision 2026-10-01, B1 / D-1): D9 DOSE_DESIGN.md section 5 / wave_presets_v2.py:41-42,168-176 and CONTEXT_R3 decision 8; JONSWAP gamma 3.3, uniform spreading +/-45 deg (DNV cos^4 variance), band [0.2, 4.0] fp raised to the vessel requirement, 1024 components; anchors WMO 2/3, UFC 4-152-07, BlueBoat 1 m.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "waves",
+    "values": {
+     "waves": {
+      "band_max_over_fp": 4.0,
+      "band_min_over_fp": 0.2,
+      "band_policy": "raise_to_vessel",
+      "direction_mode": "strata",
+      "enabled": true,
+      "gamma": 3.3,
+      "hs_m": 0.125,
+      "n_components": 1024,
+      "recurrence_min_s": 480.0,
+      "spreading_rad": 0.7853981633974483,
+      "steepness_rule": "dnv_rp_c205_3_5_4",
+      "tp_s": 4.0
+     }
+    }
+   },
+   "wind": {
+    "axis": "u10",
+    "level": 1,
+    "preset": "journal.wind.D1",
+    "provenance": "C7 STRATEGY.md:180 ladder 0/3/6/9/12 m/s re-based to U10 (CONTEXT_R3 decision 9, PENDING): neutral log profile z0 = 2e-4 m to the vessel lateral-centroid height (D5 registry); gusts C7:180 SD = 15 % of the mean, correlation time 2 s (proposed test parameters, not measured climatology); Beaufort 0/2/4/5/6 anchor (Met Office). D0 = module OFF.",
+    "registry": "usvbench.journal_presets.v1",
+    "status": "PROVISIONAL",
+    "suite": "wind",
+    "values": {
+     "wind": {
+      "direction_mode": "strata",
+      "enabled": true,
+      "gust_correlation_time_s": 2.0,
+      "gust_intensity": 0.15,
+      "reference": "u10",
+      "u10_mps": 3.0
+     }
+    }
+   }
+  },
+  "purpose": "training",
+  "required_tokens": [
+   "waves=D1",
+   "wind=D1",
+   "current=D1",
+   "actuator=D1",
+   "perception=D1",
+   "dynamic=D1",
+   "appearing=D1"
+  ],
+  "sampler": "usvbench.training_mixture.block_balanced_d1_d2/1",
+  "scenario_protocol_version": 2,
+  "schema": "usvbench.training_mixture/1",
+  "seed": 42,
+  "stream_groups": [
+   "train.mix.d1d2/1",
+   "train.mix.d1d2.axis/1"
+  ],
+  "suites": [
+   "waves",
+   "wind",
+   "current",
+   "actuator",
+   "perception",
+   "dynamic",
+   "appearing"
+  ],
+  "task": "iceberg",
+  "training_level": 1,
+  "training_level_decision": "owner decision J10 (2026-10-06): PPO training light dose = each suite's current D1 (appearing D1 = 5.0 m both boats); BlueBoat station keeping dynamic and appearing have no D1 by design and train at D2",
+  "training_levels": {
+   "actuator": 1,
+   "appearing": 1,
+   "current": 1,
+   "dynamic": 1,
+   "perception": 1,
+   "waves": 1,
+   "wind": 1
+  },
+  "vessel": "blueboat_v2",
+  "weights": {
+   "actuator.cap": "1/40",
+   "actuator.gain": "1/40",
+   "actuator.lag": "1/40",
+   "actuator.resistance": "1/40",
+   "appearing": "1/10",
+   "calm": "3/10",
+   "current": "1/10",
+   "dynamic": "1/10",
+   "perception.bias": "1/40",
+   "perception.dropout": "1/40",
+   "perception.latency": "1/40",
+   "perception.noise": "1/40",
+   "waves": "1/10",
+   "wind": "1/10"
+  }
+ },
+ "mixture_mode": "d1_d2",
+ "num_envs": 64,
+ "out": "/root/autodl-tmp/g77/icemix/runs/HZR-IB-BB-42M2",
+ "prefetch": false,
+ "purpose": "training",
+ "re1_match": true,
+ "reference_environment": {
+  "id": "RE-1",
+  "match": true,
+  "mismatches": [],
+  "required": {
+   "hydra-core": "1.3.4",
+   "isaaclab": "2.3.2",
+   "isaacsim": "5.1.0.0",
+   "numpy": "1.26.0",
+   "omegaconf": "2.3.1",
+   "python": "3.11.15",
+   "skrl": "1.4.3",
+   "torch": "2.7.0+cu128"
+  },
+  "versions": {
+   "hydra-core": "1.3.4",
+   "isaaclab": "2.3.2",
+   "isaacsim": "5.1.0.0",
+   "numpy": "1.26.0",
+   "omegaconf": "2.3.1",
+   "python": "3.11.15",
+   "skrl": "1.4.3",
+   "torch": "2.7.0+cu128"
+  }
+ },
+ "registry": {
+  "block_id": "train-0042",
+  "candidate_index": 0,
+  "gate_sha256": "0546b25fc9dff1f654bc383fc1265671b6b205ad1716139c7326a564b7c2dda4",
+  "gate_status": "frozen",
+  "namespace": "training",
+  "purpose": "training",
+  "registry_sha256": "4d6e8df1f71d2ce3d973e4fd0c1e593022e819dba89cc3eaa1ce7a730385acee",
+  "registry_status": "frozen",
+  "registry_version": 3,
+  "seed": 42,
+  "selection_mode": "fixed_first_n",
+  "selection_mode_status": "owner confirmed 2026-10-03 17:0x (decision record 09, decision pack 02 item 6)",
+  "study_version": "usvbench-nc-journal-seeds-v1"
+ },
+ "release": {
+  "code_tree_sha256": "3fe051fce08282261e0daf266c5a5cba053e1cae657ad7096bdc5d66cec521e1",
+  "record_path": "/root/autodl-tmp/g77/icemix/tools/release_record_g77s32a11dev-3fe051fce082.json",
+  "record_sha256": "69837df9d7b0abad1b63f12bd2046d61d8e0dcaa5926953c3a02d3a999cb8791",
+  "release_id": "g77s32a11dev-3fe051fce082",
+  "task_versions": {
+   "carrier": "hazard_nav",
+   "evaluation_route": "release",
+   "evaluation_set": [],
+   "observation": "released rays",
+   "task": "iceberg",
+   "tied_fields": {
+    "reward_progress_geodesic": true
+   },
+   "values": {
+    "journal_reward_version": 4
+   },
+   "version": "g77s26-task-versions-v1"
+  }
+ },
+ "rollouts": 32,
+ "sa_rule": {
+  "main_table_rule": "state_anchored_v4",
+  "rule": "state_anchored_v4",
+  "schema": "usvbench.sa_rule/1",
+  "source": "environment"
+ },
+ "schema": "usvbench.train_preflight/1",
+ "stack_parameters_sha256": "53cbdd4bb33d5987fa20ce4a42acaf6d06de08b54f028bd65901c64bc88b928b",
+ "stack_tokens": [
+  "actuator.cap=D1",
+  "actuator.gain=D1",
+  "actuator.lag=D1",
+  "actuator.resistance=D1",
+  "appearing=D1",
+  "current=D1",
+  "dynamic=D1",
+  "perception.bias=D1",
+  "perception.dropout=D1",
+  "perception.latency=D1",
+  "perception.noise=D1",
+  "waves=D1",
+  "wind=D1"
+ ],
+ "task": "iceberg",
+ "trainer_version": "g19b-train-journal-ppo-v1",
+ "training_pool_module": "hazard_nav.training_pool",
+ "training_seed": 42,
+ "utc": "2026-12-11T03:14:41Z",
+ "vehicle": "blueboat_v2",
+ "vessel": "blueboat"
+}

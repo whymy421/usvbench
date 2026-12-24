@@ -1,0 +1,123 @@
+{
+  "schema": "usvbench-referee-vnext-kext/1",
+  "status": "WAM-V training reward only, lead decision 2026-12-21",
+  "rule": "WAM-V training reward only (rw_arrive 50-point line; no verdict, no clock): k = tight k x WAM-V fence / BlueBoat fence, ceil 0.1, non-decreasing in dose, floor = calm, no data = previous dose, capped at the WAM-V extreme of the same cell. Fences: wamv_columns_v2.csv sha256 4dfb4be28a6351325729723a52d677d6566e28f15fd0f603522025d7d08866b8. Builder build_wamv_arrive_kext.py sha256 c00d6d0660a50cc4d42ceaad3c998a236849ffa2110da329b2ecb83fcba3324c",
+  "source": "WAM-V training reward only (rw_arrive 50-point line; no verdict, no clock): k = tight k x WAM-V fence / BlueBoat fence, ceil 0.1, non-decreasing in dose, floor = calm, no data = previous dose, capped at the WAM-V extreme of the same cell. Fences: wamv_columns_v2.csv sha256 4dfb4be28a6351325729723a52d677d6566e28f15fd0f603522025d7d08866b8. Builder build_wamv_arrive_kext.py sha256 c00d6d0660a50cc4d42ceaad3c998a236849ffa2110da329b2ecb83fcba3324c",
+  "k_standard": 1.5,
+  "k_standard_fortress": 3.6,
+  "fortress_extreme_note": "max of the per-vessel MPPI calm Tukey fences on D01 fortress (bb 3.845 (64 successes), wamv 3.633 (63 successes)) rounded up to 0.1; single overall value (owner 2026-12-09); v1 5.4 only as a labelled comparison",
+  "k_extreme_fortress_calm": 3.9,
+  "k_extreme": {
+    "calm": {
+      "0": 2.0
+    },
+    "waves": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.2,
+      "4": 2.3
+    },
+    "wind": {
+      "1": 2.0,
+      "2": 2.1,
+      "3": 2.2,
+      "4": 2.9
+    },
+    "current": {
+      "1": 2.2,
+      "2": 2.5,
+      "3": 3.0,
+      "4": 4.8
+    },
+    "actuator.cap": {
+      "1": 2.0,
+      "2": 2.1,
+      "3": 2.5,
+      "4": 3.3
+    },
+    "actuator.gain": {
+      "1": 2.0,
+      "2": 2.1,
+      "3": 2.4,
+      "4": 3.6
+    },
+    "actuator.lag": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "actuator.resistance": {
+      "1": 2.1,
+      "2": 2.3,
+      "3": 2.5,
+      "4": 2.9
+    },
+    "perception.noise": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "perception.bias": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "perception.latency": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "perception.dropout": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.0,
+      "4": 2.0
+    },
+    "dynamic": {
+      "1": 2.0,
+      "2": 2.0,
+      "3": 2.2,
+      "4": 2.2
+    },
+    "appearing": {
+      "1": 2.4,
+      "2": 2.6,
+      "3": 2.6,
+      "4": 2.6
+    }
+  },
+  "k_extreme_named_combinations": {
+    "allsuites": 2.5
+  },
+  "not_refit_no_d01_data": [],
+  "named_combination_components": {
+    "allsuites": [
+      "actuator.cap_D1",
+      "actuator.gain_D1",
+      "actuator.lag_D1",
+      "actuator.resistance_D1",
+      "current_D1",
+      "perception.bias_D1",
+      "perception.dropout_D1",
+      "perception.latency_D1",
+      "perception.noise_D1",
+      "waves_D1",
+      "wind_D1"
+    ]
+  },
+  "named_combination_rule": "an episode whose recorded referee_vnext.components, sorted, equal a list in named_combination_components gets that name in k_extreme(combinations=...): its k is max(component values, calm, named value[, fortress]). The allsuites value is the Tukey fence of the D01 MPPI regular-9 allsuites_no_intruder successes (1040 of 1152)",
+  "name": "WAM-V tight table for the rw_arrive 50-point line",
+  "vessel": "wamv",
+  "tight_parent_sha256": "922b0da69ff6d6bb6ed8049663a6572b5c18b734587c481ca3efc9a60e48a723",
+  "extreme_table_sha256": "65e58fe184448753009cab5e98e0d3622a61901d561bbda03da4e827df7af0a5",
+  "capped_at_the_extreme": [
+    "current_D2 2.8 -> 2.5",
+    "current_D3 3.5 -> 3.0",
+    "current_D4 8.6 -> 4.8",
+    "actuator.cap_D4 3.9 -> 3.3"
+  ]
+}

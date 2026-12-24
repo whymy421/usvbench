@@ -1,0 +1,8 @@
+RUN20261216-02 docking seed 42 v2c formal suite, 46 cells, 5070
+SIGNED by USVB controller (big PC) 2026-12-16T05:42:46Z
+basis: docking 42 full suite after the curve is flat, same exam as docking 43 (RUN20261215-08)
+sheet e579745ac04587d04357e52d4e06957c12199eaec616a11b033650b7cb61e722
+plan c16ffe088691076fcf752cc4d24cf7edb4d0bdf99697a3179d0fee093018303a
+reference 706e588f84f868bff4f207bd25f585490743d00767576591d8896f4c7b00885b
+checkpoint 0b29259854630552911b79d2aeb127a024d27181af265d4b25a3071970b1be6e (step 9600)
+budget: 0 yuan, no rental

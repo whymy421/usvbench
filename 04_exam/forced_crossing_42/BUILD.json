@@ -1,0 +1,44 @@
+{
+ "codes": [
+  "FCB42M2"
+ ],
+ "common_tar_sha256": "d4566549697b6301b79137108926c2dc9dd6722149002ad442c755a7ddfe27bb",
+ "deadman_hours": 11,
+ "fill_sha256": "bd251e05ad2ef693abf706b4280b947ba48ce91e0802f22a5a92713f7f4e64a4",
+ "manifest_sha256": "ade39613b3f061186a8de8941fa4a91c6c24a7848da5ab71022d7b79b66655b3",
+ "models": {
+  "FC42n": {
+   "checkpoint": "skrl/ppo_forced_crossing_blueboat_s42_mixture/checkpoints/agent_16000.pt",
+   "checkpoint_sha256": "134c7860fa432ed40531423ee63a390900e36d5195f08c31a274ffcb4dc16d67",
+   "control_of": "RUN20261209-09 FC42 (examined on the 4080)",
+   "parity_ref": "parity_ref_FC42n.json",
+   "parity_ref_sha256": "5dcdc073ec80fb9cf665f33966541d869606d5062c7cfd69c867294e047d6df8",
+   "role": "parity",
+   "run": "HZR-FC-BB-42nx1",
+   "seed": 42,
+   "training_record_sha256": "f6066476d041b412a2494e5c37c285f1b1e7aa67e62702a98216a9cdaecb892d"
+  },
+  "FCB42M2": {
+   "after_parity": "FC42n",
+   "checkpoint": "skrl/ppo_forced_crossing_blueboat_s42_mixture/checkpoints/agent_32000.pt",
+   "checkpoint_sha256": "e9733f6c26927406838c15b959f9a980619593c492e0cd9955f1bf0606ad9e4d",
+   "kext_table": "bing",
+   "results_tar": "results_feb0b2d7.tar",
+   "results_tar_sha256": "feb0b2d718b775448cff9cdcfcb4342a554a93487aae7d3e70d15a9921824a26",
+   "role": "exam",
+   "run": "FCB-BB-42M2",
+   "seed": 42,
+   "selected": "p100 agent_32000",
+   "training_record_sha256": "95e987c746ad37c3d11ff044e3d31b735e8358b24337c3cd79a59f2391a5211a"
+  }
+ },
+ "models_json_sha256": "418692f24a3a5e2aa9ace49c1f2d9195cc90298948b58abd5afdbb9fffca6f02",
+ "name": "fcb42",
+ "program_sha256": "8ce5cb67755ada88add72f18a5964cde5ef8924c85ae90e232125e36c00f5ce9",
+ "stage2": "stage2_ade39613.tar",
+ "stage2_bytes": 71680,
+ "stage2_sha256": "e8c6d4e85502938f8ca58ccecad6d502c64cd317e17e855c916566c68af91265",
+ "template_sha256": "49a763d46e11454474e09380999002d8cffb8d22bb6793bdc87ae6b9148a7c0f",
+ "utc": "2026-12-15T22:15:41Z",
+ "with_runs": false
+}

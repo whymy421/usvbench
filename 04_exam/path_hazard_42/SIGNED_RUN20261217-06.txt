@@ -1,0 +1,4 @@
+RUN20261217-06 task 11 seed 42 formal exam, step 14400, 53 cells
+SIGNED by USVB controller (big PC) 2026-12-17T10:10:07Z
+sheet 59e08affcfe8ee08f8582ffd6a19d53085f5a6164022ea34b51bf4bee15f0ab5
+machine 4080 after ring 44 exam, 0 yuan; stop if the 11002 replay does not match
