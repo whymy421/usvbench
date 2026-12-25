@@ -1,0 +1,10 @@
+{
+ "trees": {
+  "wamv_scale_20261221/trial_ab/ring42_tree_aad52527": "aad52527c3b58ff35a87c8b9b82f6a26748bc7f271de843f921a0ab784e364ea",
+  "reach_reward_scale_20261219/tree": "99ff5aa9819a11a5172f3c9c8085972346a8fecef894789fe2c2a10baa704e9e",
+  "reach_reward_scale_20261219/forced_crossing_src/tree": "d6cd215bc681ba3d392933ef82e67ba316dba22e233a982c9f58d2731a3ee19b",
+  "reach_reward_scale_20261219/scatter_src/tree": "ba28b11ac54e6441a88a34cf8f26334c4b979e89d426e4c2c2e12a51e79070dc",
+  "reach_reward_scale_20261219/docking_src/tree": "96cee8799576f812ae6a1d567ce658a72d8bd249a47fa9547f7aa5caa2cc6964",
+  "wamv_scale_20261221/trial_ab/harbour_sim_tree": "b9b5a40f5e48bce66009f54890d68850550418182ffd12fb6aad66d76ca34248"
+ }
+}

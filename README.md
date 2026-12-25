@@ -4,9 +4,9 @@
 
 **In English.** USVBench is a simulation benchmark for small unmanned surface vessels. It has twelve tasks, from reaching a point to docking, sailed by two vessels under eleven kinds of disturbance, and it compares three controllers: PPO, PID and MPPI. This branch holds the code, results, trained policies and figures behind the current paper. To trace a number, open `00_index/总索引.csv`, search for the table, figure or task, and read the row: it gives the result file, the examination program and the policy. In that file 成绩 means result, 图表 means table or figure, 已考 means examined, and 待考 means not examined yet. The folder names are in English.
 
-**状态（2026-12-25）：现在放了十道题的代码。小船的港口和堡垒已经考完，成绩放了，代码还没放。这份代码没有在新机器上从头跑过。**
+**状态（2026-12-25）：十二道题的代码都放了。小船的港口、堡垒和冰山分档都已考完，成绩也放了。大船的强化学习还没有正式成绩。这份代码没有在新机器上从头跑过。**
 
-**Status (25 December 2026).** The code of ten tasks is here. The small vessel's harbour and fortress examinations are finished and their results are here; the code of these two tasks is not here yet. This copy of the code has not been run from scratch on a new machine.
+**Status (25 December 2026).** The code of all twelve tasks is here. The small vessel's harbour and fortress examinations and its iceberg examination with narrower gaps are finished, and their results are here. There are no formal PPO results for the large vessel yet. This copy of the code has not been run from scratch on a new machine.
 
 ## 想找什么，去哪找
 
@@ -15,7 +15,7 @@
 | 论文某张表、某张图的数从哪来 | `00_index/总索引.csv` 的"图表"那几行 |
 | 某一题、某个控制器的正式成绩 | `00_index/总索引.csv` 的"成绩"那几行 |
 | 某颗策略用的是哪个存档 | `00_index/总索引.csv` 的"策略"一栏，存档在 `08_policies/` |
-| 某一题的代码（港口、堡垒还没放） | `01_tasks/<题名>/` |
+| 某一题的代码 | `01_tasks/<题名>/` |
 | 准时线、极限线、奖励分值 | `02_reward_and_limits/`，小船和大船分开放 |
 | 怎么训练 | `03_training/` |
 | 怎么考试 | `04_exam/` |
@@ -81,11 +81,11 @@ python -B scripts/run_cell.py --task journal:reach --vessel blueboat --controlle
 - 判分程序也有缺的：`matched_pairs.py` 缺 `pairs`，`score.py` 缺 `quality_score`、`safety_score`、`trace_reader`，`station_hold/make_rows.py` 缺 `check_printed`。
 - 考试程序是给我们自己的机器写的，会用到各题代码里的模块，也有几个模块没放。它们放在这里是为了说明当时怎么考的，不保证拿来就能跑。
 - 有些代码文件里原来有登录名、机器名或租用机器的编号，已经换成 `<LOCAL>`、`<HOST>`、`<RENTED>` 这样的记号，所以指纹和考试时用的不一样。改了哪些文件、哪几处、原来的指纹，都写在 `10_docs/改过的代码.csv`。
-- 堡垒和窄门分档的考试程序会核对机器名。看到它因为机器名停下，不是程序坏了。要改三处：程序里的 `HOST` 填你自己的主机名，全部用大写；`HOME` 填程序所在文件夹的完整路径，用反斜杠；再把 `MANIFEST.txt` 里这个程序的指纹重算一遍。冰山分档的考试程序也核对机器名，名字写在 `MACHINE.json` 里，这个文件没放。
+- 堡垒和窄门分档的考试程序会核对机器名。看到它因为机器名停下，不是程序坏了。要改三处：程序里的 `HOST` 填你自己的主机名，全部用大写；`HOME` 填程序所在文件夹的完整路径，用反斜杠；再把 `MANIFEST.txt` 里这个程序的指纹重算一遍。冰山分档的考试程序也核对机器名，名字写在 `MACHINE.json` 里，这个文件没放。港口的考试程序也一样，主机名在 `MACHINES` 那一行，文件夹在 `HOME`、`LOOK` 两行；它要的策略、另外几棵训练代码和 `bundle_manifest.tsv` 没放在一起，光这个文件夹跑不起来。
 
 ## 还没有的
 
-- 小船：冰山分档还没考完。堡垒考完了，用的是到点 43，路线是手工给定的，不是学出来的，写在 `00_index/目录说明.md`。靠泊 43 有补练前、补练后两个存档，哪场用哪个写在 `00_index/目录说明.md`。圆环 42 没学会，它的静水正式考试还没做。
+- 小船：堡垒用的是到点 43，路线是手工给定的，不是学出来的，写在 `00_index/目录说明.md`。靠泊 43 有补练前、补练后两个存档，哪场用哪个写在 `00_index/目录说明.md`。圆环 42 没学会，它的静水正式考试还没做。
 - 大船：强化学习的正式成绩一格都没有。
 - 八个来源不明的模型没放进来，名单在 `10_docs/没放进来的.md`。
 - 每一步的逐拍记录不公开，这里只有每一局的结果和汇总表。

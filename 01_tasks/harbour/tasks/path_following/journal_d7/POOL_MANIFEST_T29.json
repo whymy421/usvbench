@@ -1,0 +1,174 @@
+{
+ "pools": {
+  "d7_pool_path_following_blueboat_v2_seed41041__t29_top_speed_v1_ft1.d7pool.xz": {
+   "bytes": 7764,
+   "container_sha256": "c0573312093416121b722f71213af8a50d4e97f71ed334494274fd1c84db5d13",
+   "episodes": 2,
+   "file_sha256": "867f544c2551ee5e164138cbcb79b9ca481cae717d0109a4ff3cd7a6658df1d5",
+   "geometry_tier": 2,
+   "geometry_version_digest": "91c4a6d69f66c6118e90b23b06043e0609232e252636445b78ab139c444fffa1",
+   "keys_admitted": 0,
+   "keys_not_admitted": 128,
+   "keys_offered": 128,
+   "num_envs": 64,
+   "per_dose_counts": [
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ]
+   ],
+   "pool_digest": "ba748661650d549eb9631a7b52bcec9174d02204e8d1d2edb4ebcc94e847d592",
+   "seed": 41041,
+   "vessel": "blueboat_v2"
+  },
+  "d7_pool_path_following_blueboat_v2_seed41041__t29_top_speed_v1_ft2.d7pool.xz": {
+   "bytes": 7764,
+   "container_sha256": "4770719398c8ed17084e2a5117d1d361afe065c6da09f43567d8e14aeea611a2",
+   "episodes": 2,
+   "file_sha256": "d9e11a488b9245652cc20d74829eabcbed9b22b621bb65d78be886044d5e6b69",
+   "geometry_tier": 2,
+   "geometry_version_digest": "91c4a6d69f66c6118e90b23b06043e0609232e252636445b78ab139c444fffa1",
+   "keys_admitted": 0,
+   "keys_not_admitted": 128,
+   "keys_offered": 128,
+   "num_envs": 64,
+   "per_dose_counts": [
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ],
+    [
+     128,
+     0,
+     128
+    ]
+   ],
+   "pool_digest": "ba748661650d549eb9631a7b52bcec9174d02204e8d1d2edb4ebcc94e847d592",
+   "seed": 41041,
+   "vessel": "blueboat_v2"
+  },
+  "d7_pool_path_following_blueboat_v2_seed41041__t29_top_speed_v1_ft3.d7pool.xz": {
+   "bytes": 1126320,
+   "container_sha256": "c07a1f599139f40f7a00247ed0cf00c23a35b80e4de3cc5a6564a5aa02395263",
+   "episodes": 2,
+   "file_sha256": "645d95b667f3a56c79219d330418ff6053fdbb215ea7b73637cbb648049185ea",
+   "geometry_tier": 2,
+   "geometry_version_digest": "91c4a6d69f66c6118e90b23b06043e0609232e252636445b78ab139c444fffa1",
+   "keys_admitted": 103,
+   "keys_not_admitted": 25,
+   "keys_offered": 128,
+   "num_envs": 64,
+   "per_dose_counts": [
+    [
+     128,
+     103,
+     25
+    ],
+    [
+     128,
+     103,
+     25
+    ],
+    [
+     128,
+     103,
+     25
+    ],
+    [
+     128,
+     103,
+     25
+    ],
+    [
+     128,
+     103,
+     25
+    ]
+   ],
+   "pool_digest": "0c5978372740b9f735803c672cac8afce03fd58d31648da86e4d70ae816bb2be",
+   "seed": 41041,
+   "vessel": "blueboat_v2"
+  },
+  "d7_pool_path_following_wamv_vrx_v2_opt1_seed41041__t29_top_speed_v1_ft1.d7pool.xz": {
+   "bytes": 6287424,
+   "container_sha256": "75e996f1bcfe2067af0424472d5cb9321e8018d1e59a38efa936d2fade21d726",
+   "episodes": 2,
+   "file_sha256": "f2ab7cc13c57b6b7b1c03cfc0d335c04281becc0fb3b2edc00c832e1fef6582b",
+   "geometry_tier": 2,
+   "geometry_version_digest": "91c4a6d69f66c6118e90b23b06043e0609232e252636445b78ab139c444fffa1",
+   "keys_admitted": 127,
+   "keys_not_admitted": 1,
+   "keys_offered": 128,
+   "num_envs": 64,
+   "per_dose_counts": [
+    [
+     128,
+     127,
+     1
+    ],
+    [
+     128,
+     127,
+     1
+    ],
+    [
+     128,
+     127,
+     1
+    ],
+    [
+     128,
+     127,
+     1
+    ],
+    [
+     128,
+     127,
+     1
+    ]
+   ],
+   "pool_digest": "6ae7631068f12971d274c78b52c238db1e5ea6e3d1e538f60bd0ceb878f201e4",
+   "seed": 41041,
+   "vessel": "wamv_vrx_v2_opt1"
+  }
+ },
+ "schema": "usvbench.f3.d7_pool_manifest/1",
+ "task": "path_following"
+}

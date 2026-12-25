@@ -1,0 +1,113 @@
+{
+  "schema": "usvbench-referee-vnext-kext/1",
+  "status": "CANDIDATE r4 (KREFIT 2026-12-09, not in force until RUN20261209-07 is signed): same-batch calibration on the 41041 exam batch (owner \u53f2\u8fdb 2026-12-09: the rulebook line '41041 \u4e0d\u53c2\u4e0e\u8c03\u53c2\u3001\u6311\u5b58\u6863\u3001\u5b9a\u6863' does not apply to setting the referee limit lines); combined disturbance fitted separately (option \u4e59)",
+  "rule": "per suite x dose: Tukey upper fence (Q3 + 1.5 IQR) of MPPI success time ratios k = (time - dwell) / direct_run on the 9 regular tasks, non-decreasing in dose (floor = calm), rounded up to 0.1",
+  "source": "reward_audit_20261112/KREFIT_20261209/refit_k.py on data/d01_episodes.csv.gz (sha256 fab69ef6a11b465d27de97a17c555eb1b7276f7ffc4e677b5d984e64d2897c9e), D01_totals_20261205/cells_index.json selection; seed 41041 final-01",
+  "k_standard": 1.5,
+  "k_standard_fortress": 3.6,
+  "fortress_extreme_note": "max of the per-vessel MPPI calm Tukey fences on D01 fortress (bb 3.845 (64 successes), wamv 3.633 (63 successes)) rounded up to 0.1; single overall value (owner 2026-12-09); v1 5.4 only as a labelled comparison",
+  "k_extreme_fortress_calm": 3.9,
+  "k_extreme": {
+    "calm": {
+      "0": 1.6
+    },
+    "waves": {
+      "1": 1.6,
+      "2": 1.6,
+      "3": 1.7,
+      "4": 1.7
+    },
+    "wind": {
+      "1": 1.6,
+      "2": 1.7,
+      "3": 1.7,
+      "4": 2.0
+    },
+    "current": {
+      "1": 1.8,
+      "2": 2.2,
+      "3": 3.2,
+      "4": 5.4
+    },
+    "actuator.cap": {
+      "1": 1.6,
+      "2": 1.8,
+      "3": 2.2,
+      "4": 3.6
+    },
+    "actuator.gain": {
+      "1": 1.6,
+      "2": 1.7,
+      "3": 1.9,
+      "4": 2.6
+    },
+    "actuator.lag": {
+      "1": 1.6,
+      "2": 1.6,
+      "3": 1.7,
+      "4": 1.8
+    },
+    "actuator.resistance": {
+      "1": 1.7,
+      "2": 1.8,
+      "3": 2.0,
+      "4": 2.3
+    },
+    "perception.noise": {
+      "1": 1.6,
+      "2": 1.6,
+      "3": 1.6,
+      "4": 1.7
+    },
+    "perception.bias": {
+      "1": 1.6,
+      "2": 1.6,
+      "3": 1.6,
+      "4": 1.6
+    },
+    "perception.latency": {
+      "1": 1.6,
+      "2": 1.6,
+      "3": 1.7,
+      "4": 2.0
+    },
+    "perception.dropout": {
+      "1": 1.6,
+      "2": 1.6,
+      "3": 1.6,
+      "4": 1.6
+    },
+    "dynamic": {
+      "1": 1.7,
+      "2": 1.7,
+      "3": 1.8,
+      "4": 2.1
+    },
+    "appearing": {
+      "1": 1.8,
+      "2": 1.9,
+      "3": 2.0,
+      "4": 2.1
+    }
+  },
+  "k_extreme_named_combinations": {
+    "allsuites": 2.1
+  },
+  "not_refit_no_d01_data": [],
+  "named_combination_components": {
+    "allsuites": [
+      "actuator.cap_D1",
+      "actuator.gain_D1",
+      "actuator.lag_D1",
+      "actuator.resistance_D1",
+      "current_D1",
+      "perception.bias_D1",
+      "perception.dropout_D1",
+      "perception.latency_D1",
+      "perception.noise_D1",
+      "waves_D1",
+      "wind_D1"
+    ]
+  },
+  "named_combination_rule": "an episode whose recorded referee_vnext.components, sorted, equal a list in named_combination_components gets that name in k_extreme(combinations=...): its k is max(component values, calm, named value[, fortress]). The allsuites value is the Tukey fence of the D01 MPPI regular-9 allsuites_no_intruder successes (1040 of 1152)"
+}

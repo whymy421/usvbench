@@ -1,0 +1,1007 @@
+{
+ "built_by": "reward_audit_20261112/vnext_field_fix_20261126/build_fixture.py",
+ "rule": "expected verdicts computed by hand in build_fixture.py (not by cert_v3)",
+ "samples": [
+  {
+   "expected": {
+    "extreme_time_s": 18.082476451863002,
+    "standard_time_s": 10.432197952997885,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "planner_los_pid_mem_v2",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-Reach-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "rsn_reach_pid_on_time",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 41.733333333333334
+      }
+     }
+    },
+    "env": 49,
+    "ep": 0,
+    "episode_elapsed_s": 6.533333333333333,
+    "referee_vnext": {
+     "actual_time_s": null,
+     "late": false,
+     "on_time": false,
+     "success_vnext": false,
+     "task": "reach"
+    },
+    "route_geodesic_m": 20.86117172241211,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 6.5333333015441895
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "RSN_certs_20261126/rsn_bb_pid_reach_all.json",
+   "source_sha256": "e1c89a39b724e46a6d0c5711adf76a60e828f60159c536b0e33e5b5fd5b7b3b8",
+   "task": "reach"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 24.625097723982762,
+    "standard_time_s": 14.206787148451593,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "planner_los_pid_mem_v2",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-HazardCross-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "rsn_forced_crossing_pid_on_time",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 56.833333333333336
+      }
+     }
+    },
+    "env": 9,
+    "ep": 0,
+    "episode_elapsed_s": 8.916666666666666,
+    "referee_vnext": {
+     "actual_time_s": null,
+     "late": false,
+     "on_time": false,
+     "success_vnext": false,
+     "task": "forced_crossing"
+    },
+    "route_geodesic_m": 28.411060333251953,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 8.916666984558105
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "RSN_certs_20261126/rsn_bb_pid_forced_crossing_all.json",
+   "source_sha256": "1e1b4d2d37f55ba3c04cc687906ef8ae76df89191b9fb9ab49ded5806d408ce9",
+   "task": "forced_crossing"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 24.906733739007784,
+    "standard_time_s": 14.369269464812183,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "planner_los_pid_mem_v2",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-HazardCross-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "rsn_forced_crossing_pid_fail",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 57.483333333333334
+      }
+     }
+    },
+    "env": 32,
+    "ep": 0,
+    "episode_elapsed_s": 5.183333333333334,
+    "referee_vnext": {
+     "actual_time_s": 5.183333333333334,
+     "late": false,
+     "on_time": false,
+     "success_vnext": false,
+     "task": "forced_crossing"
+    },
+    "route_geodesic_m": 28.7353572845459,
+    "success": false,
+    "termination_reason": "collision",
+    "tts_s": null
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "RSN_certs_20261126/rsn_bb_pid_forced_crossing_all.json",
+   "source_sha256": "1e1b4d2d37f55ba3c04cc687906ef8ae76df89191b9fb9ab49ded5806d408ce9",
+   "task": "forced_crossing"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 55.59061650416989,
+    "standard_time_s": 32.07150952163647,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "los_pid_avoid_v2",
+    "evaluator_member": "scripts/classical_baseline.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-PathFollow-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "rsn_path_following_pid_on_time",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 128.3
+      }
+     }
+    },
+    "env": 41,
+    "ep": 0,
+    "episode_elapsed_s": 20.483333333333334,
+    "journal_contract": {
+     "journal_episode_results": {
+      "deadline_s": 128.3,
+      "episode_path_length": 62.42323035990518,
+      "episode_success": true,
+      "full_episode_path_length_m": 62.42323035990518,
+      "gate_times_s": [
+       4.966666666666667,
+       10.166666666666666,
+       15.383333333333333,
+       20.483333333333334
+      ],
+      "integrated_squared_thrust_n2s": null,
+      "min_clearance_m": null,
+      "nonfinite_seen": false,
+      "ordered_gates_completed": 4,
+      "ordered_gates_total": 4,
+      "path_cross_track_error_integral_m_s": 14.995826980562978,
+      "path_length_valid_prefix_only": false,
+      "success_prefix_path_length_m": 62.42323035990518,
+      "termination_reason": 1,
+      "termination_reason_name": "success",
+      "time_to_success": 20.483333333333334
+     }
+    },
+    "referee_vnext": {
+     "actual_time_s": 20.483333333333334,
+     "late": false,
+     "on_time": true,
+     "success_vnext": true,
+     "task": "path_following"
+    },
+    "route_geodesic_m": 64.0,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 20.483333587646484
+   },
+   "shape": "path_following: journal_episode_results",
+   "source": "RSN_certs_20261126/rsn_bb_pid_path_following_all.json",
+   "source_sha256": "6ab7e8cc2902a4403c9f94be7c92591e1b80f76bbee9030c0d3612af33942c3b",
+   "task": "path_following"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 140.69132536376944,
+    "standard_time_s": 62.069702366368865,
+    "verdict": "late"
+   },
+   "header": {
+    "controller": "mppi",
+    "evaluator_member": "scripts/eval_mppi.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {
+       "appearing": 4
+      }
+     }
+    },
+    "task_id": "Isaac-USV-Reach-WAMVVRX-Journal-Direct-v1",
+    "vessel": "wamv_vrx_v2_opt1"
+   },
+   "name": "b03_mppi_reach_wamv_appD4_late",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 186.95
+      }
+     }
+    },
+    "env": 4,
+    "ep": 0,
+    "episode_elapsed_s": 68.8,
+    "route_geodesic_m": 93.47429656982422,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 68.80000305175781
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "B03_certs_20261126/certs/b03_mppi_reach_wamv_appearingD4.json",
+   "source_sha256": "8592ac00517a36339580efe03ec19997136c41adad759510fd523037d0c3e402",
+   "task": "reach"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 17.389218568724484,
+    "standard_time_s": 10.032241481956433,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "mppi",
+    "evaluator_member": "scripts/eval_mppi.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-Reach-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_mppi_reach_bb_calm_on_time",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 40.13333333333333
+      }
+     }
+    },
+    "env": 0,
+    "ep": 0,
+    "episode_elapsed_s": 8.066666666666666,
+    "route_geodesic_m": 20.06395149230957,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 8.066666603088379
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "B03_certs_20261126/certs/b03_mppi_reach_blueboat_calm.json",
+   "source_sha256": "09b8dbc563f48658cb27f7c56bebedd2d1a56adbf86ec1ab7a7b3d3eb61b35f6",
+   "task": "reach"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 49.030219388892725,
+    "standard_time_s": 21.630979142158555,
+    "verdict": "late"
+   },
+   "header": {
+    "controller": "mppi",
+    "evaluator_member": "scripts/eval_mppi.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {
+       "appearing": 4
+      }
+     }
+    },
+    "task_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_mppi_iceberg_bb_appD4_late",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 86.53333333333333
+      }
+     }
+    },
+    "env": 12,
+    "ep": 0,
+    "episode_elapsed_s": 21.733333333333334,
+    "route_geodesic_m": 43.264564514160156,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 21.733333587646484
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "B03_certs_20261126/certs/b03_mppi_iceberg_blueboat_appearingD4.json",
+   "source_sha256": "8deebf9b56f8b9ba5b5d9f7c5bcbf9256d9b196929c2e7612b7db64d7d8d497a",
+   "task": "iceberg"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 49.35129555592322,
+    "standard_time_s": 21.77263039231907,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "mppi",
+    "evaluator_member": "scripts/eval_mppi.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {
+       "appearing": 4
+      }
+     }
+    },
+    "task_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_mppi_iceberg_bb_appD4_fail",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 87.1
+      }
+     }
+    },
+    "env": 1,
+    "ep": 0,
+    "episode_elapsed_s": 87.1,
+    "route_geodesic_m": 43.543392181396484,
+    "success": false,
+    "termination_reason": "timeout",
+    "tts_s": null
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "B03_certs_20261126/certs/b03_mppi_iceberg_blueboat_appearingD4.json",
+   "source_sha256": "8deebf9b56f8b9ba5b5d9f7c5bcbf9256d9b196929c2e7612b7db64d7d8d497a",
+   "task": "iceberg"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 34.91564442682013,
+    "standard_time_s": 20.14364101547315,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "planner_los_pid_mem_v2",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_pid_iceberg_bb_calm_on_time",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 80.58333333333333
+      }
+     }
+    },
+    "env": 15,
+    "ep": 0,
+    "episode_elapsed_s": 14.4,
+    "route_geodesic_m": 40.28459167480469,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 14.399999618530273
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "B03_certs_20261126/certs/b03_classical_iceberg_blueboat_calm.json",
+   "source_sha256": "c6b02f74f41cd68258f3beaf0fce7efa133b3a5a004d4ea6239d48d7766c99d7",
+   "task": "iceberg"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 36.020524178072144,
+    "standard_time_s": 20.781071641195467,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "planner_los_pid_mem_v2",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_pid_iceberg_bb_calm_fail",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 83.13333333333333
+      }
+     }
+    },
+    "env": 4,
+    "ep": 0,
+    "episode_elapsed_s": 5.033333333333333,
+    "route_geodesic_m": 41.56394577026367,
+    "success": false,
+    "termination_reason": "collision",
+    "tts_s": null
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "B03_certs_20261126/certs/b03_classical_iceberg_blueboat_calm.json",
+   "source_sha256": "c6b02f74f41cd68258f3beaf0fce7efa133b3a5a004d4ea6239d48d7766c99d7",
+   "task": "iceberg"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 56.65216763772573,
+    "standard_time_s": 32.68394286791869,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "mppi",
+    "evaluator_member": "scripts/eval_mppi.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-PathHazard-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_mppi_path_hazard_bb_calm_None",
+   "note": "fix 2026-11-26 (RESULT_path_hazard_route_length_20261126): L = 130.75 / 2 = 65.375 m, td = L / 3.000326502719915, standard 1.5 td, extreme 2.6 td (calm), tts 28.8167 <= standard -> on_time (was null: route length unverified); the name keeps its old suffix",
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 130.75
+      }
+     }
+    },
+    "env": 2,
+    "ep": 0,
+    "episode_elapsed_s": 28.816666666666666,
+    "route_geodesic_m": 64.0,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 28.816667556762695
+   },
+   "shape": "path_hazard: record success+tts_s (L = frozen deadline / 2 from the D7 assignment)",
+   "source": "B03_certs_20261126/certs/b03_mppi_path_hazard_blueboat_calm.json",
+   "source_sha256": "a8b361575b9d77ac1bac2859931852dc7ee65b6e6932c59fd5bf16b846fdcbb6",
+   "task": "path_hazard"
+  },
+  {
+   "expected": {
+    "verdict": null
+   },
+   "header": {
+    "controller": "classical",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-PathHazard-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "b03_classical_path_hazard_bb_calm_notadmitted_None",
+   "note": "added 2026-11-26 (RESULT_path_hazard_route_length_20261126): a NOT-admitted D7 key (no assignment deadline_s); this reduced header has no layout key inputs (eval_seed, geometry tier, scenario protocol) and the record no scenario_hashes, so the frozen deadline cannot be rebuilt: route length missing (no polyline-geodesic stand-in) -> null verdict",
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "admitted": false,
+       "dose": 0
+      }
+     }
+    },
+    "env": 0,
+    "ep": 0,
+    "episode_elapsed_s": 6.4,
+    "route_geodesic_m": 64.0,
+    "success": false,
+    "termination_reason": "collision",
+    "tts_s": null
+   },
+   "shape": "path_hazard: not-admitted key without layout inputs (route length missing -> null verdict)",
+   "source": "B03_certs_20261126/certs/b03_classical_path_hazard_blueboat_calm.json",
+   "source_sha256": "f965d7244066592dd92c95f1bd646ed1d4c2130020812b05468e54c52c57443a",
+   "task": "path_hazard"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 49.984004473306854,
+    "standard_time_s": 22.05176667940008,
+    "verdict": "late"
+   },
+   "header": {
+    "controller": "learned",
+    "evaluator_member": "scripts/eval_v6_frozen.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {
+       "appearing": 4
+      }
+     }
+    },
+    "task_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "ppo_iceberg_bb_appD4_late",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 88.21666666666667
+      }
+     }
+    },
+    "env": 7,
+    "ep": 0,
+    "episode_elapsed_s": 28.916666666666668,
+    "route_geodesic_m": 44.104400634765625,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 28.91666603088379
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "scratch_verify_gpt_20261121/packs/r38/q_sa1d_smoke_lx/certs/b_ppo_iceberg_blueboat_appearingD4.json",
+   "source_sha256": "be8a8872b068023f12789c98923afde9bf1b22d7bc24303ac82a4245281c6716",
+   "task": "iceberg"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 46.73546913629239,
+    "standard_time_s": 20.61858932483488,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "learned",
+    "evaluator_member": "scripts/eval_v6_frozen.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {
+       "appearing": 4
+      }
+     }
+    },
+    "task_id": "Isaac-USV-Iceberg-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "ppo_iceberg_bb_appD4_fail",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 82.48333333333333
+      }
+     }
+    },
+    "env": 12,
+    "ep": 0,
+    "episode_elapsed_s": 16.633333333333333,
+    "route_geodesic_m": 41.234127044677734,
+    "success": false,
+    "termination_reason": "collision",
+    "tts_s": null
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "scratch_verify_gpt_20261121/packs/r38/q_sa1d_smoke_lx/certs/b_ppo_iceberg_blueboat_appearingD4.json",
+   "source_sha256": "be8a8872b068023f12789c98923afde9bf1b22d7bc24303ac82a4245281c6716",
+   "task": "iceberg"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 29.355138489146608,
+    "standard_time_s": 16.935656820661503,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "learned",
+    "evaluator_member": null,
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-HazardScatter-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "ppo_scatter_bb_vnext_fail",
+   "note": null,
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 67.75
+      }
+     }
+    },
+    "env": 0,
+    "ep": 0,
+    "episode_elapsed_s": 1.6666666666666667,
+    "referee_vnext": {
+     "actual_time_s": 1.6666666666666667,
+     "late": false,
+     "on_time": false,
+     "success_vnext": false,
+     "task": "scatter"
+    },
+    "route_geodesic_m": 33.86897277832031,
+    "success": false,
+    "termination_reason": "timeout",
+    "tts_s": null
+   },
+   "shape": "hazard_nav: record success+tts_s",
+   "source": "scratch_a11_stage2/try_select_out_d1f2/scatter.json",
+   "source_sha256": "712c1e766a87e042dc078c52158cb0561f1ff57646b7a4fb6258f707e6439ff5",
+   "task": "scatter"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 22.179796916526392,
+    "standard_time_s": 14.911421297995995,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "test_controller",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-Dock-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "cpu_docking_fail",
+   "note": "CPU fixture certificate (test controller); header has no journal levels -> calm injected",
+   "record": {
+    "conditions": {},
+    "env": 1,
+    "ep": 0,
+    "episode_elapsed_s": 44.65,
+    "journal_contract": {
+     "journal_episode_results": {
+      "berth_contained": false,
+      "berth_entry_latched": false,
+      "berth_entry_time_s": null,
+      "berth_heading_rad": -0.7826617813078323,
+      "d7_exposure": "not_admitted",
+      "d7_not_admitted_reasons": [
+       [
+        0,
+        "nominal_plan_never_reaches_encounter_site",
+        0
+       ],
+       [
+        1,
+        "nominal_plan_never_reaches_encounter_site",
+        0
+       ],
+       [
+        2,
+        "nominal_plan_never_reaches_encounter_site",
+        0
+       ],
+       [
+        3,
+        "nominal_plan_never_reaches_encounter_site",
+        0
+       ],
+       [
+        4,
+        "nominal_plan_never_reaches_encounter_site",
+        0
+       ]
+      ],
+      "d7_requested_dose": 0,
+      "d7_run_dose": 0,
+      "deadline_s": 44.65,
+      "docking_heading_error_rad": 0.042656867965438994,
+      "docking_lateral_error_m": 2.5091060273772996,
+      "docking_level_table_in_force": "journal_plan",
+      "docking_longitudinal_error_m": -19.571789496421914,
+      "docking_max_valid_dwell_s": 0.0,
+      "docking_planar_speed_mps": 2.3210769598710415,
+      "docking_position_error_m": 19.731967898536432,
+      "docking_valid_dwell_s": 0.0,
+      "episode_path_length": 102.43294566850459,
+      "episode_success": false,
+      "full_episode_path_length_m": 102.43294566850459,
+      "integrated_squared_thrust_n2s": null,
+      "min_clearance_m": 7.201759196209805,
+      "nonfinite_seen": false,
+      "path_cross_track_error_integral_m_s": 0.0,
+      "path_length_valid_prefix_only": false,
+      "scenario_deadline_s": 44.65,
+      "success_prefix_path_length_m": null,
+      "task_episode": 0,
+      "termination_reason": 3,
+      "termination_reason_name": "timeout",
+      "time_to_success": null
+     }
+    },
+    "route_geodesic_m": null,
+    "success": false,
+    "termination_reason": "timeout",
+    "tts_s": null
+   },
+   "shape": "docking: journal_episode_results",
+   "source": "TRACE_A06_20261127/cpu/final_15aae15/docking_calm/off.certificate.json",
+   "source_sha256": "fc1fd49134548c4e689266e11f17e1a135f05d93c2fa43db5a5908af38d71129",
+   "task": "docking"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 68.01425300277818,
+    "standard_time_s": 41.354376732372025,
+    "verdict": "fail"
+   },
+   "header": {
+    "controller": "test_controller",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-HarbourMission-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "cpu_harbour_fail",
+   "note": "CPU fixture certificate (test controller); header has no journal levels -> calm injected",
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 150.43333333333334
+      }
+     }
+    },
+    "env": 0,
+    "ep": 0,
+    "episode_elapsed_s": 12.0,
+    "journal_contract": {
+     "journal_contract_record": {
+      "berth_contained": false,
+      "berth_entry_latched": false,
+      "berth_entry_time_s": null,
+      "contract_scope": "harbour_full_mission",
+      "d7_declared_stage": "departure",
+      "d7_exposure": "admitted",
+      "d7_not_admitted_reasons": [],
+      "d7_requested_dose": 0,
+      "d7_stage_exposure": "in_scope",
+      "deadline_s": 150.43333333333334,
+      "departure_gate_times_s": [
+       2.933333333333333,
+       7.5
+      ],
+      "departure_time_s": 7.5,
+      "docking_heading_error_rad": 6.9575744418845176e-06,
+      "docking_lateral_error_m": -4.1961669921875e-05,
+      "docking_longitudinal_error_m": -47.11273193359375,
+      "docking_planar_speed_mps": 2.1906435489755474,
+      "docking_position_error_m": 47.11273193361244,
+      "docking_valid_dwell_s": 0.0,
+      "episode_path_length": 24.900758493264963,
+      "episode_success": false,
+      "full_episode_path_length_m": 24.900758493264963,
+      "geometry_hash": "f38cbd45dc0f59d37e52537d0acca5627c0b5d5b7c6aefcedf1351147bb4b538",
+      "geometry_tier": 2,
+      "integrated_squared_thrust_n2s": [
+       7181.610876224221,
+       6862.054167146538
+      ],
+      "isolated_phase": false,
+      "layout_attempts": 1,
+      "layout_rejections": {},
+      "min_clearance_m": -0.015986482935842754,
+      "nominal_route_length_m": 72.71454675384389,
+      "nonfinite_seen": false,
+      "path_cross_track_error_integral_m_s": 0.0,
+      "path_length_valid_prefix_only": false,
+      "scenario_deadline_steps": 9026,
+      "spawn_phase": 0,
+      "stage_departure_complete": true,
+      "stage_transit_complete": false,
+      "success_prefix_path_length_m": null,
+      "task": "harbour_mission",
+      "termination_reason": 2,
+      "termination_reason_name": "collision",
+      "time_to_success": null,
+      "transit_time_s": null,
+      "vessel": "blueboat_v2"
+     }
+    },
+    "route_geodesic_m": null,
+    "success": false,
+    "termination_reason": "collision",
+    "tts_s": null
+   },
+   "shape": "harbour: journal_contract_record",
+   "source": "TRACE_A06_20261127/cpu/final_15aae15/harbour_calm/off.certificate.json",
+   "source_sha256": "184fd3c6789a6d0a515af3610f6f54d8878af5b154e47897b387a2160e1231e3",
+   "task": "harbour_mission"
+  },
+  {
+   "expected": {
+    "verdict": "invalid"
+   },
+   "header": {
+    "controller": "test_controller",
+    "evaluator_member": "scripts/classical_planner_pid.py",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-StationKeeping-BlueBoat-Journal-Direct-v1",
+    "vessel": "blueboat_v2"
+   },
+   "name": "cpu_station_v1_invalid",
+   "note": "CPU fixture certificate; a v1 station record carries no rule-1.2 fields -> the v-next verdict is invalid",
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 104.43333333333334
+      }
+     }
+    },
+    "env": 0,
+    "ep": 0,
+    "episode_elapsed_s": 104.43333333333334,
+    "journal_contract": {
+     "journal_episode_results": {
+      "deadline_s": 104.43333333333334,
+      "episode_path_length": 10.37222321406658,
+      "episode_success": true,
+      "full_episode_path_length_m": 10.37222321406658,
+      "integrated_squared_thrust_n2s": null,
+      "min_clearance_m": null,
+      "nonfinite_seen": false,
+      "path_cross_track_error_integral_m_s": 0.0,
+      "path_length_valid_prefix_only": false,
+      "station_final_window_coverage_fraction": 1.0,
+      "station_final_window_in_region_fraction": 1.0,
+      "station_final_window_longest_hold_s": 60.0,
+      "station_final_window_observed_s": 60.0,
+      "station_final_window_rms_error_m": 9.822845458984314e-05,
+      "station_late_interval_s": [
+       44.43333333333334,
+       104.43333333333334
+      ],
+      "station_longest_hold_s": 98.25,
+      "station_top_dose_start_s": 0.0,
+      "success_prefix_path_length_m": 10.37222321406658,
+      "termination_reason": 3,
+      "termination_reason_name": "timeout",
+      "time_to_success": 104.43333333333334
+     }
+    },
+    "route_geodesic_m": null,
+    "success": true,
+    "termination_reason": "timeout",
+    "tts_s": 104.43333435058594
+   },
+   "shape": "station keeping without station_vnext_* (v1 contract)",
+   "source": "TRACE_A06_20261127/cpu/final_15aae15/station_keeping_calm/off.certificate.json",
+   "source_sha256": "e24470ef39806a7176fda66ef7abcfb785f31002f39db523dfb9b887159ebaf4",
+   "task": "station_keeping"
+  },
+  {
+   "expected": {
+    "extreme_time_s": 169.16470153354635,
+    "standard_time_s": 97.59502011550751,
+    "verdict": "on_time"
+   },
+   "header": {
+    "controller": "mppi",
+    "evaluator_member": "local CPU replay (scratch_mppi_a07)",
+    "suite_presets": {
+     "journal_conditions": {
+      "combinations": [],
+      "levels": {}
+     }
+    },
+    "task_id": "Isaac-USV-HazardScatter-WAMVVRX-Journal-Direct-v1",
+    "vessel": "wamv_vrx_v2_opt1"
+   },
+   "name": "a07_replay_scatter_mppi",
+   "note": "replay summary converted to a record (cell suite [] -> calm levels); time also in outcome.time_to_finish_s = 90.36666870117188",
+   "record": {
+    "conditions": {},
+    "dynamic_hazards": {
+     "payload": {
+      "assignment": {
+       "deadline_s": 293.95
+      }
+     }
+    },
+    "env": 0,
+    "ep": 0,
+    "episode_elapsed_s": 90.36666666666666,
+    "route_geodesic_m": null,
+    "success": true,
+    "termination_reason": "success",
+    "tts_s": 90.36666870117188
+   },
+   "shape": "replay: record success+tts_s (+ outcome.time_to_finish_s)",
+   "source": "scratch_mppi_a07/replays/scatter0_v3/scatter0_v3.json",
+   "source_sha256": "69e123e6b51d497511bdcefb52faf1372e4cf3b2b4f65daccdad7dcb9d646ac1",
+   "task": "scatter"
+  }
+ ],
+ "schema": "usvbench.test_fixture.vnext_record_shapes/1"
+}

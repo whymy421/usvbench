@@ -1,0 +1,10 @@
+{
+ "folder": "<LOCAL>/harbour43_formal_4080_20261224",
+ "manifest": "d651428975e18165adcfc9b1c22cb100a090de10f453bcfad5d1a2242a2ab2e5",
+ "judge": "JUDGE_43_20261225T085911Z",
+ "files": {
+  "table.json": "1a419cfa5a18448ac1f1e4b0a4be6cfea6bf1ef0cbd54d209cd0226c4f9303b9",
+  "verdicts.csv": "c9b19cb79df0ea60d83eb368abba22ca3dbf477dd234311ae30ee4b557590602",
+  "job_list.csv": "d29b588c6defac176b6ee1af236e2345093fe0882e0751332a05b4958729930e"
+ }
+}

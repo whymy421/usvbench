@@ -1,0 +1,7 @@
+﻿条件,cell,voyages,on_time_5070ti,on_time_4080,late_5070ti,late_4080,not_finished_5070ti,not_finished_4080,danger_5070ti,danger_4080
+静水,calm,64,64,64,0,0,0,0,0,0
+推力封顶4,actcap_D4,64,0,0,63,63,0,0,1,1
+推力偏差3,actgain_D3,64,0,0,38,38,14,14,12,12
+定位偏差4,pbias_D4,64,39,39,0,0,0,0,25,25
+定位中断3,pdrop_D3,64,45,45,1,1,2,2,16,16
+风3,wind_D3,64,30,30,0,0,8,8,26,26

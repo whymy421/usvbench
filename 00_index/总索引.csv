@@ -25,7 +25,7 @@
 成绩,靠泊 PPO 43（补练后）,46 格，2943 局,小船,07_results/small/docking_43_retrained_voyages.csv；07_results/small/docking_43_retrained_cells.csv,DK43S,没放,122178e1,08_policies/small/docking_43_retrained,已考,浪 D4 的 56 号开局就坏，不计；RTX 4080 笔记本显卡
 成绩,靠泊 PPO 43（补练后），换样题,12 格，768 局,小船,07_results/small/docking_43_retrained_variants.csv,ppo,没放,606ec8a6,08_policies/small/docking_43_retrained,已考,静水，种子 21032；RTX 4080 笔记本显卡；补练前的同样 12 格在 07_results/small/dock_variants.csv 里 controller 是 ppo 的行
 成绩,靠泊 PPO 43，补练前后逐格对比,46 格加 12 格,小船,07_results/small/docking_43_before_after_cells.csv,,没放,,补练前 08_policies/small/docking_43；补练后 08_policies/small/docking_43_retrained,已考,按题一局对一局；补练前在 RTX 5070 Ti 笔记本显卡上考，补练后在 RTX 4080 笔记本显卡上考
-成绩,靠泊 PPO 43（补练前），换显卡重考,6 格，384 局,小船,没放,,没放,没核,08_policies/small/docking_43,已考，没放,同一批题在 RTX 4080 笔记本显卡上再考一遍，和 RTX 5070 Ti 笔记本显卡上的那次比；6 格是静水、推力封顶4、推力偏差3、定位偏差4、定位中断3、风3
+成绩,靠泊 PPO 43（补练前），换显卡重考,6 格，384 局,小船,07_results/small/docking_43_other_card_voyages.csv；07_results/small/docking_43_other_card_cells.csv,DK43V2C,没放,122178e1,08_policies/small/docking_43,已考,同一批题在 RTX 4080 笔记本显卡上再考一遍，和 RTX 5070 Ti 笔记本显卡上的那次并排放（那次是总表里 DK43V2C 的同样 6 格）；6 格是静水、推力封顶4、推力偏差3、定位偏差4、定位中断3、风3
 成绩,靠泊 PPO 44,没考,小船,没有,,没有,,没有,没学会,没有正式考过
 成绩,移动水域 PPO 42,逐格证书没取全,小船,待取,MW42M2,04_exam/moving_basin_42,e0bc76b2,08_policies/small/moving_basin_42,已考，待并表,打分表里的碰撞列不可信，等逐格证书取回重算
 成绩,移动水域 PPO 43,55 格,小船,07_results/small/cells.csv,MW43M2,04_exam/moving_basin_43,e0bc76b2,08_policies/small/moving_basin_43,已考,训练代码指纹 1d0c6e33
@@ -34,11 +34,11 @@
 成绩,带障循线 PPO 43,53 格,小船,07_results/small/cells.csv,PHT43M2_full,04_exam/path_hazard_43,213bd0c1,08_policies/small/path_hazard_43,已考,训练代码指纹 3d91c168
 成绩,带障循线 PPO 44,53 格,小船,07_results/small/cells.csv,PHT44M2_full,04_exam/path_hazard_44,213bd0c1,08_policies/small/path_hazard_44,已考,训练代码指纹 3d91c168
 成绩,港口 PPO 接力 42,46 格,小船,07_results/small/cells_with_harbour42.csv,港口 42,04_exam/harbour_42,没找到,到点 42、散布 42、靠泊 42 三颗接着开,已考,14 格和 32 格分在两台机器上考
-成绩,港口 PPO 接力 43,46 格，2942 局,小船,07_results/small/harbour_43_voyages.csv；07_results/small/harbour_43_cells.csv,HARB43,04_exam/harbour_43,b9b5a40f,到点 43、散布 43、补练后的靠泊 43 三颗接着开,已考,浪 D4 的 22、55 号开局就坏，不计；RTX 4080 笔记本显卡；靠泊用的存档是 08_policies/small/docking_43_retrained
-成绩,港口 PPO 接力 43（换回旧靠泊 43）,46 格，2942 局,小船,07_results/small/harbour_43_old_docking_voyages.csv；07_results/small/harbour_43_old_docking_cells.csv,HARB43OLD,没放,b9b5a40f,到点 43、散布 43、补练前的靠泊 43 三颗接着开,已考,准时 1674、迟到 280、没到位 238、危险 750；浪 D4 的 22、55 号开局就坏，不计；RTX 4080 笔记本显卡；靠泊用的存档是 08_policies/small/docking_43
-成绩,堡垒 PPO 43,46 格，2942 局,小船,07_results/small/fortress_43_voyages.csv；07_results/small/fortress_43_cells.csv,FORT43,04_exam/fortress,9f9bdc3f,08_policies/small/reach_43,已考,三段都由到点 43 开（第 32000 步，sha256 开头 761066a9），它没有为堡垒练过；路线带引路点，是手工给定的，不是学出来的；准时 2226、迟到 0、没到位 0、危险 716；浪 D4 的 14、47 号开局就坏，不计；RTX 4080 笔记本显卡；前 35 格用的就是 04_exam/fortress 里的程序，后 11 格的那版只放宽了重来的次数，没放
+成绩,港口 PPO 接力 43,46 格，2942 局,小船,07_results/small/harbour_43_voyages.csv；07_results/small/harbour_43_cells.csv,HARB43,04_exam/harbour_43,b9b5a40f,到点 43、散布 43、补练后的靠泊 43 三颗接着开,已考,浪 D4 的 22、55 号开局就坏，不计；RTX 4080 笔记本显卡；靠泊用的存档是 08_policies/small/docking_43_retrained；考试程序看 04_exam/harbour_43_old_docking，那份是换靠泊存档重考时用的，考法一样，多一步和这场逐局对照；任务代码在 01_tasks/harbour
+成绩,港口 PPO 接力 43（换回旧靠泊 43）,46 格，2942 局,小船,07_results/small/harbour_43_old_docking_voyages.csv；07_results/small/harbour_43_old_docking_cells.csv,HARB43OLD,04_exam/harbour_43_old_docking,b9b5a40f,到点 43、散布 43、补练前的靠泊 43 三颗接着开,已考,准时 1674、迟到 280、没到位 238、危险 750；浪 D4 的 22、55 号开局就坏，不计；RTX 4080 笔记本显卡；靠泊用的存档是 08_policies/small/docking_43；任务代码在 01_tasks/harbour
+成绩,堡垒 PPO 43,46 格，2942 局,小船,07_results/small/fortress_43_voyages.csv；07_results/small/fortress_43_cells.csv,FORT43,04_exam/fortress,9f9bdc3f,08_policies/small/reach_43,已考,三段都由到点 43 开（第 32000 步，sha256 开头 761066a9），它没有为堡垒练过；路线带引路点，是手工给定的，不是学出来的；准时 2226、迟到 0、没到位 0、危险 716；浪 D4 的 14、47 号开局就坏，不计；RTX 4080 笔记本显卡；前 35 格用的就是 04_exam/fortress 里的程序，后 11 格的那版在 04_exam/fortress/last_11_cells，只放宽了重来的次数；任务代码在 01_tasks/fortress
 成绩,窄门分档 30 格,三家，1920 局,小船,07_results/small/gate_width_voyages.csv；07_results/small/gate_width_cells.csv；07_results/small/gate_width_paired.csv,PID_fc、MPPI_fc、FCB42M2、FCB43M2、FCB44M2,04_exam/graded_gate30,没找到,窄门三颗,已考,静水，种子 21028，门宽 2.93、2.73、2.53、2.33、2.13、1.83 米；RTX 4080 笔记本显卡
-成绩,冰山分档 30 格,三家,小船,待考,,04_exam/graded_iceberg30,没找到,冰山三颗,待考,
+成绩,冰山分档 30 格,三家，1920 局,小船,07_results/small/iceberg_gap_voyages.csv；07_results/small/iceberg_gap_cells.csv；07_results/small/iceberg_gap_paired.csv,PID_ice、MPPI_ice、IB42M2、IB43M2、IB44M2,04_exam/graded_iceberg30,PPO 4073f062；PID 和 MPPI 131b021b,冰山三颗,已考,静水，种子 21026，最窄处是原题的 8 到 12 米、8.00、6.00、4.00、2.93、2.33 米；绕过去也算成功，但不说明会钻窄口，看 passage_cn 一栏；RTX 4080 笔记本显卡
 成绩,换样题 120 格,静水,小船,07_results/small/iceberg_gate_variants_voyages.csv,没核,04_exam/variants_120,没找到,窄门、冰山各三颗,已考,成绩所在的文件夹名里写着待查重，拷前要问清
 成绩,PID 和 MPPI，十题,每家 510 格,小船,07_results/small/cells.csv,D01,04_exam/classical,6cb67d4a；定点另有 81ed9a4c,不用策略,已考,参数在 06_controllers
 成绩,PID 和 MPPI，港口和堡垒,,小船,07_results/small/classical_rejudged.csv,没逐行核,04_exam/classical,没核,不用策略,已考,
@@ -48,7 +48,7 @@
 成绩,其余九题 PPO 42,每题一套,大船,待考,,04_exam/large_nine_tasks,没找到,还没练,待考,用大船时限表 65e58fe1 判
 成绩,港口和堡垒 PPO 42,每题 46 格,大船,待考,,04_exam/large_harbour；04_exam/large_fortress,没找到,还没练,待考,用大船时限表 65e58fe1 判
 图表,表 1,三种控制器在两条船上的成绩,两船,07_results/small/cells_with_harbour42.csv；07_results/small/classical_rejudged.csv；07_results/large/classical_rejudged_v2.csv；07_results/large/large_values.json,,05_scoring/fill_tables.py；05_scoring/compute_large_values.py,,各题策略,部分待考,缺大船 PPO；小船的移动水域 42、带障循线 42、港口 43、堡垒 43 已考，还没并进这张表
-图表,表 2,考过了能推出什么,不分船,没有成绩文件,,文字表,,,部分待考,“查的范围”有几格待考
+图表,表 2,考过了能推出什么,不分船,没有成绩文件,,文字表,,,部分待考,等的是大船 PPO，在第 1、2、6 行；小船部分都已考
 图表,补充表 1,小船十二题的场地几何,小船,没有成绩文件,,抄自任务代码,,,已写,
 图表,补充表 2,十一种常设干扰的档位和对应的实际情况,两船,没有成绩文件,,档位抄自任务代码，百分位由公开海况数据算出,,,已写,
 图表,补充表 3,港口做不到的局，危险收场时在哪个阶段,小船,07_results/small/infeasible.txt,,05_scoring/infeasible.py,,不用策略,已写,危险局数在这个文件里；分阶段的数里，MPPI 有 8 格没找到最新明细
@@ -79,7 +79,7 @@
 图表,图 4a（ex_q2_r17f）,窄门 PPO 42 的例子,小船,07_results/small/forced_crossing_cells.csv,,09_figures/examples.py,,窄门 42,已考,航迹来自原始记录，不放
 图表,图 4b（weak_small_r17h）,小船的弱点,小船,07_results/small/cells_with_harbour42.csv；07_results/small/classical_rejudged.csv；07_results/small/forced_crossing_cells.csv,,09_figures/weak_spots.py,,小船各策略,已考，图待更新,缺的同表 1 小船部分，都已考，还没画进图
 图表,图 5（ex_q3_r17f）,同一套训练，三颗种子，冰山,小船,07_results/small/iceberg_cells.csv,,09_figures/examples.py,,冰山三颗,已考,航迹来自原始记录，不放
-图表,图 6（q4_merged_r17h）,静水三道题，换个样再考,小船,a 同补充表 18；b 07_results/small/gate_width_cells.csv,,09_figures/fig6.py,,靠泊 43，窄门三颗，冰山三颗,已考，图待更新,b 窄门分档 30 格的成绩已放，这里的图还是旧版
+图表,图 6（q4_merged_r17h）,静水三道题，换个样再考,小船,a 同补充表 18；b 07_results/small/gate_width_cells.csv；07_results/small/iceberg_gap_cells.csv,,09_figures/fig6.py,,靠泊 43，窄门三颗，冰山三颗,已考，图待更新,b 窄门分档、冰山分档各 30 格的成绩都已放，这里的图还是旧版
 图表,图 7a（ex_q5_r17k）,港口三个策略接力，加考 64 局,小船,07_results/small/harbour_extra_64.jsonl,,09_figures/examples.py,,港口接力所用三颗,已考,航迹来自原始记录，不放
 图表,图 7b（q5b_handover_r17k）,港口第二次换手,小船,07_results/small/harbour_42_voyages.csv,,09_figures/fig7b.py,,到点 42、散布 42、靠泊 42,已考,
 图表,图 8（sea_r17e）,预测和实测海况对照,小船,07_results/small/sea_judge.json；07_results/small/sea_voyages.csv,,09_figures/fig8.py,,不用策略,已考,航迹来自原始记录，不放

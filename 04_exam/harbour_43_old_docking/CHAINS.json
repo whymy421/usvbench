@@ -1,0 +1,38 @@
+{
+ "schema": "usvbench.harbour_formal_chains/1",
+ "decided": "asked for by the controller, 2026-12-25: chain 43 as examined on 2026-12-25, with the docking policy of before the retraining; all three of training seed 43",
+ "chains": {
+  "43OLD": {
+   "reach": {
+    "run": "RE-BB-43M2",
+    "training_seed": 43,
+    "timestep": 32000,
+    "checkpoint": "chains/RE-BB-43M2/skrl/ppo_reach_blueboat_s43_mixture/checkpoints/agent_32000.pt",
+    "checkpoint_sha256": "761066a9559ca1f75cdcbdb4ad89d17ffefb7a21eb219265f2130c918559f145",
+    "training_record": "chains/RE-BB-43M2/training_record.json",
+    "training_record_sha256": "0ebd93929e1c3a1b084773d06085a39f6697c8bb59c3d3e2b1cf8d69734c0a6d",
+    "ppo_fix_sha256": "e61ce1dc8e5561467c983b29361f14df2ede70da241e65f05c2190b7439708e4"
+   },
+   "scatter": {
+    "run": "SC-BB-43M2",
+    "training_seed": 43,
+    "timestep": 25600,
+    "checkpoint": "chains/SC-BB-43M2/skrl/ppo_scatter_blueboat_s43_mixture/checkpoints/agent_25600.pt",
+    "checkpoint_sha256": "b313241aea5fc0a678a2d3c90e324819cce0e4a5b190f28efbc56ca350a8b603",
+    "training_record": "chains/SC-BB-43M2/training_record.json",
+    "training_record_sha256": "a360e9e0f95673c6d1012f01554ffb1706253621af815801c1cf234e70158baa",
+    "ppo_fix_sha256": "c72edbb5ab0032825d0c1bd26c0908b1bd89240f31c3761eee34c75b2a886e6f"
+   },
+   "docking": {
+    "run": "D02-DK-BB-43V2Cx3",
+    "training_seed": 43,
+    "timestep": 10800,
+    "checkpoint": "chains/D02-DK-BB-43V2Cx3/skrl/ppo_docking_blueboat_s43_mixture/checkpoints/agent_10800.pt",
+    "checkpoint_sha256": "16014efb98dde355ecfb8e0653fb35cc0efbfdd566de9393562d21a37e49a337",
+    "training_record": "chains/D02-DK-BB-43V2Cx3/training_record.json",
+    "training_record_sha256": "66eca54c2f29c320257efe3260d38a31e582db6b6719e787b9414568c1c75486",
+    "ppo_fix_sha256": "81849647b5c3ef71e8c6a2e8b25b6c4c79641fdca3dd65c0643697b6cf8d90e4"
+   }
+  }
+ }
+}
