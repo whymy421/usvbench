@@ -4,9 +4,9 @@
 
 **In English.** USVBench is a simulation benchmark for small unmanned surface vessels. It has twelve tasks, from reaching a point to docking, sailed by two vessels under eleven kinds of disturbance, and it compares three controllers: PPO, PID and MPPI. This branch holds the code, results, trained policies and figures behind the current paper. To trace a number, open `00_index/总索引.csv`, search for the table, figure or task, and read the row: it gives the result file, the examination program and the policy. In that file 成绩 means result, 图表 means table or figure, 已考 means examined, and 待考 means not examined yet. The folder names are in English.
 
-**状态（2026-12-24）：现在放了十道题的代码。港口和堡垒的代码等它们考完再补，已有的成绩先放着。这份代码没有在新机器上从头跑过。**
+**状态（2026-12-25）：现在放了十道题的代码。小船的港口和堡垒已经考完，成绩放了，代码还没放。这份代码没有在新机器上从头跑过。**
 
-**Status (24 December 2026).** The code of ten tasks is here. The code of the harbour and fortress tasks will follow once their examinations are finished. This copy of the code has not been run from scratch on a new machine.
+**Status (25 December 2026).** The code of ten tasks is here. The small vessel's harbour and fortress examinations are finished and their results are here; the code of these two tasks is not here yet. This copy of the code has not been run from scratch on a new machine.
 
 ## 想找什么，去哪找
 
@@ -85,7 +85,7 @@ python -B scripts/run_cell.py --task journal:reach --vessel blueboat --controlle
 
 ## 还没有的
 
-- 小船：堡垒、冰山分档、港口接力 43 换回旧靠泊的那 46 格还没考完。靠泊 43 补练后的成绩已经放了，存档还没放。圆环 42 没学会，它的静水正式考试还没做。
+- 小船：冰山分档还没考完。堡垒考完了，用的是到点 43，路线是手工给定的，不是学出来的，写在 `00_index/目录说明.md`。靠泊 43 有补练前、补练后两个存档，哪场用哪个写在 `00_index/目录说明.md`。圆环 42 没学会，它的静水正式考试还没做。
 - 大船：强化学习的正式成绩一格都没有。
 - 八个来源不明的模型没放进来，名单在 `10_docs/没放进来的.md`。
 - 每一步的逐拍记录不公开，这里只有每一局的结果和汇总表。
